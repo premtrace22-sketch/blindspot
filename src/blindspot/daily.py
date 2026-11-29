@@ -10,7 +10,7 @@ from __future__ import annotations
 import argparse
 from datetime import date, timedelta
 
-from blindspot import log
+from blindspot import digest, log
 from blindspot.backtest import classify, collect
 from blindspot.config import settings
 from blindspot.situations import brief, detect
@@ -34,11 +34,12 @@ def main(argv: list[str] | None = None) -> int:
                 ["--start", start.isoformat(), "--end", end.isoformat(), "--dir", "daily"]
             ),
         ),
-        ("classify", lambda: classify.main(["--dir", "daily"])),
+        ("classify", lambda: classify.main(["--dir", "daily", "--priority", "daily"])),
         ("detect", lambda: detect.main(["--events", "daily"])),
     ]
     if not args.no_briefs:
         steps.append(("brief", lambda: brief.main(["--events", "daily", "--max", "5"])))
+    steps.append(("digest", lambda: digest.main(["--events", "daily"])))
     failures = []
     for name, fn in steps:
         try:

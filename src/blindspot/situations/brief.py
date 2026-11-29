@@ -181,13 +181,24 @@ def main(argv: list[str] | None = None) -> int:
             )
         )
         logger.info("brief_written", company=s["company"], verdict=red.verdict)
-    with open(out_dir / "INDEX.md", "w") as fh:
-        fh.write(
-            "# Briefs\n\n| Company | Type | Red-team verdict | E[ret] % | Asymmetry | File |\n"
-            "|---|---|---|---|---|---|\n"
-        )
-        for c, k, v, e, a, n in index:
-            fh.write(f"| {c} | {k} | {v} | {e} | {a} | [{n}]({n}) |\n")
+    # Accumulate: keep earlier rows, replace rows for files rewritten in this run.
+    idx_path = out_dir / "INDEX.md"
+    header = (
+        "# Briefs\n\n| Company | Type | Red-team verdict | E[ret] % | Asymmetry | File |\n"
+        "|---|---|---|---|---|---|\n"
+    )
+    old_rows = []
+    if idx_path.exists():
+        names = {n for *_, n in index}
+        old_rows = [
+            ln
+            for ln in idx_path.read_text().splitlines()
+            if ln.startswith("| ")
+            and not ln.startswith("| Company")
+            and not any(f"[{n}]" in ln for n in names)
+        ]
+    new_rows = [f"| {c} | {k} | {v} | {e} | {a} | [{n}]({n}) |" for c, k, v, e, a, n in index]
+    idx_path.write_text(header + "\n".join(new_rows + old_rows) + "\n")
     print(f"{len(index)} briefs written to docs/briefs/")
     return 0
 

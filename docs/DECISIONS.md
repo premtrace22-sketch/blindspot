@@ -163,3 +163,10 @@ Event study on 607 classified filings (145 liquid French names, Sep–Nov 2026) 
 
 ### D-034 · 2026-11-29 · Claude CLI updated to 2.1.332
 Opus 5.5 briefs failed on CLI 2.1.138 ("version 2.1.280 or newer is required"). `claude update` installed 2.1.197 (npm tag lag), then `npm install -g @anthropic-ai/claude-code@2.1.332` (current `latest` tag). Auth status unchanged (logged in). Note: `claude auth status` now reports subscription type "pro" (it reported "max" on 2026-11-28); the call caps in config may need lowering if the plan changed.
+
+### D-035 · 2026-11-29 · Morning run = scheduled Claude task; prices via the IBKR connector
+The IBKR connector only works inside Claude sessions, so the unattended run is a scheduled Claude task (`blindspot-morning-run`, weekdays, cron 06:35 London ≈ 07:42 Zurich after the scheduler's load-balancing delay; the Mac's clock is on London time). It runs `blindspot.daily --no-briefs` (collect 3 days of AMF filings → Haiku classification on the daily allowance → detectors → digest), refreshes closes for A/B situations with read-only `get_price_snapshot` into `daily/prices_latest.csv`, reruns the detectors, writes Analyst/Red-team briefs (Opus) and the digest `docs/digest/<date>.md`. No IB Gateway needed; no new data source. Saved in Bypass permissions mode (this session's mode); its prompt forbids orders, emails, logins and code changes, and limits IBKR to read-only tools. Runs only while the Claude app is open (otherwise on next launch).
+Digest is a file, not an email: sending email on the user's behalf needs the user's explicit OK and no mail settings exist.
+
+### D-036 · 2026-11-29 · Detector fixes from the full-quarter board
+Offers whose latest filing reports results/closing are marked closed (C); partial buyback offers (OPRA / "rachat", e.g. Unify Group, Belgrano) are labelled as such and never treated as arbitrage spreads; holders at ≥ 90% are "squeeze-out threshold reached" (B), 80–90% by anyone but an asset manager is A; situations are deduplicated by (issuer, type, date). The remaining 195 late-November filings were classified on the daily allowance (755 events for the quarter).

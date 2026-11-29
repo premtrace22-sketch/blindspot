@@ -53,6 +53,19 @@ def last_close(px: dict[str, float]) -> tuple[str, float] | None:
     return d, px[d]
 
 
+CLOSED_WORDS = (
+    "résultat",
+    "resultat",
+    "result of",
+    "results of",
+    "clôture",
+    "closing",
+    "mise en œuvre du retrait",
+    "implementation of the squeeze",
+)
+PARTIAL_WORDS = ("rachat", "buyback", "opra", "share repurchase", "réduction de capital")
+
+
 def detect_offers(evs, prices) -> list[Situation]:
     out = []
     latest: dict[str, dict] = {}
@@ -63,6 +76,10 @@ def detect_offers(evs, prices) -> list[Situation]:
             latest[e["isin"]] = e
     for isin, e in latest.items():
         o = e.get("offer") or {}
+        title = (e.get("title") or "").lower()
+        kind_txt = (o.get("kind_as_written") or "").lower() + " " + title
+        closed = any(k in title for k in CLOSED_WORDS)
+        partial = any(k in kind_txt for k in PARTIAL_WORDS)
         price = euros(o.get("price_as_written"))
         lc = last_close(prices.get(isin, {}))
         spread = (price / lc[1] - 1) * 100 if price and lc else None
@@ -78,6 +95,16 @@ def detect_offers(evs, prices) -> list[Situation]:
             why += f" Expert range top ({er[1]:.2f}) is above the offer: grounds for a bump."
         if so == "yes":
             why += " Squeeze-out intended: offeror needs 90%, holdouts have leverage."
+        if partial:
+            prio = "B"
+            why = (
+                "Partial buyback offer: the gap to the offer price is NOT an arbitrage spread. "
+                "Return depends on the pro-rata fill and where the stock trades after the cash "
+                "leaves (see the Belgrano red-team brief)."
+            )
+        if closed:
+            prio = "C"
+            why = "Offer period closed (latest filing reports results/closing). " + why
         out.append(
             Situation(
                 e["name"],
@@ -125,11 +152,13 @@ def detect_control(evs, prices) -> list[Situation]:
         stake = percent(t.get("new_stake_as_written"))
         htype = t.get("holder_type") or "other"
         flags, prio = [], "C"
-        if (
-            stake is not None
-            and stake >= 80
-            and htype in ("family_or_founder", "private_equity", "industrial_or_strategic")
-        ):
+        if stake is not None and stake >= 90 and htype != "asset_manager":
+            flags.append(
+                f"holder at {stake:.1f}%: squeeze-out threshold reached; exit is at the "
+                "offer/expert price, little upside unless contested"
+            )
+            prio = "B"
+        elif stake is not None and stake >= 80 and htype != "asset_manager":
             flags.append(f"controlling holder at {stake:.1f}%: squeeze-out (90%) within reach")
             prio = "A"
         elif stake is not None and stake >= 50 and htype != "asset_manager":
@@ -384,6 +413,12 @@ def main(argv: list[str] | None = None) -> int:
         if x
     ]
     prices = load_prices(d / "backtest")
+    latest = d / "daily" / "prices_latest.csv"  # isin,date,close from the scheduled session
+    if latest.exists():
+        with open(latest) as fh:
+            for r in csv.DictReader(fh):
+                if r.get("isin") and r.get("close"):
+                    prices.setdefault(r["isin"], {})[r["date"]] = float(r["close"])
     with open(d / "phase2" / "caps.csv") as fh:
         caps = {r["isin"]: r for r in csv.DictReader(fh)}  # loaded before detectors
     sits = (
@@ -395,6 +430,10 @@ def main(argv: list[str] | None = None) -> int:
         + detect_promotional(evs)
         + detect_quiet_upgrades(evs, prices, float(cfg.get("strategy.entry.max_reaction_pct")))
     )
+    uniq: dict[tuple[str, str, str], Situation] = {}
+    for s_ in sits:
+        uniq.setdefault((s_.isin, s_.kind, s_.date), s_)
+    sits = list(uniq.values())
     for s in sits:
         c = caps.get(s.isin, {})
         s.facts["mcap_eur_m"] = c.get("mcap_eur_m")

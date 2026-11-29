@@ -102,6 +102,12 @@ def main(argv: list[str] | None = None) -> int:
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", default="backtest", help="data subdirectory with events.csv")
+    ap.add_argument(
+        "--priority",
+        default="background",
+        choices=["background", "daily"],
+        help="which daily call allowance to use (budget guard)",
+    )
     args = ap.parse_args(argv)
     cfg = settings()
     log.configure(cfg.path("paths.log_dir"))
@@ -146,7 +152,7 @@ def main(argv: list[str] | None = None) -> int:
                 cfg,
                 backend,
                 task="backtest_event_classify",
-                priority=Priority.BACKGROUND,
+                priority=Priority(args.priority),
                 role="cheap",
                 system=system,
                 user=user,
