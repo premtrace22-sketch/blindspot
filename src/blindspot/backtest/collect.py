@@ -13,6 +13,7 @@ import argparse
 import csv
 import tarfile
 from datetime import date
+from pathlib import Path
 
 from blindspot import db, log
 from blindspot.config import settings
@@ -42,12 +43,18 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--start", required=True)
     ap.add_argument("--end", required=True)
     ap.add_argument("--dir", default="backtest", help="data subdirectory for outputs")
+    ap.add_argument("--universe-file", help="CSV with isin,name columns (default: universe/fr.csv)")
     args = ap.parse_args(argv)
     cfg = settings()
     log.configure(cfg.path("paths.log_dir"))
     out = cfg.path("paths.data_dir") / args.dir
     (out / "texts").mkdir(parents=True, exist_ok=True)
-    with open(cfg.path("paths.data_dir") / "phase2" / "caps.csv") as fh:
+    uni_file = cfg.path("paths.data_dir") / "universe" / "fr.csv"  # D-037 widened universe
+    if args.universe_file:
+        uni_file = Path(args.universe_file)
+    elif not uni_file.exists():
+        uni_file = cfg.path("paths.data_dir") / "phase2" / "caps.csv"
+    with open(uni_file) as fh:
         universe = {r["isin"]: r["name"] for r in csv.DictReader(fh) if r["isin"].startswith("FR")}
     done_log = out / "batches_done.txt"
     done = set(done_log.read_text().split()) if done_log.exists() else set()

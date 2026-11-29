@@ -1,0 +1,48 @@
+# CLARIANE SE · offer · 2026-11-24
+
+_Analyst situation_brief.v2 + Red team situation_redteam.v1 (claude-opus-5-5), 2026-11-30 00:25. Numbers in 'Expected value' are computed in Python from the scenario anchors. Not investment advice: a brief for your own judgment._
+
+**Thesis.** On 24 Nov 2026 HLD (27.2%) and Crédit Agricole Assurances (25.9%) announced a planned concert, giving them 53.1% together. The concert would trigger a mandatory simplified tender offer led by HLD at €4.60, with no squeeze-out intended, a 38.3% premium and the board's preliminary positive reception (Clariane press release, 24 Nov 2026). The stock closed at €4.612 on 27 Nov, above the offer price (spread -0.26%), so the market is already paying for a price increase ("bump") that nothing in the filings supports. The asymmetry runs against a buyer: you collect nothing if the deal closes as announced, and the price could fall back to about €3.33 if it breaks or if you are left a minority holder with no dividends through 2028.
+
+**Why mispriced.** The price above the offer most likely reflects hopes of a bump, plus the presence of René Holeček/Leima Valeurs. He crossed 10% on 28 Sep 2026 (10.10%, 36.1m shares), bought on market and partly financed by a bank credit facility (threshold notice, 9 Oct 2026, published 3 Nov 2026). Several mechanics weaken his leverage:
+- This is a mandatory offer, not a conditional voluntary one, so there is no minimum acceptance threshold for him to block.
+- No squeeze-out is intended, so his stake cannot block a squeeze-out either.
+- HLD+CAA already hold 53.1% combined, so the bidders do not need minority shares to take control.
+- The concert commits to no dividends for FY2026–2028 (24 Nov 2026 release), so holding out means owning a non-dividend minority stake under PE/insurer control.
+These mechanics argue against a bump, not for one. The large mcap (€1.84bn) and active liquidity probably attract event-driven funds and retail buying a hoped-for bump rather than pricing the negative carry. The only structural lever for a bump is the Finexsi fairness opinion, which is still pending and has no published range.
+
+| Scenario | Prob. | Target € | Basis |
+|---|---|---|---|
+| bull: The Finexsi fairness work and pressure from Holeček (10.10%) push HLD to raise the price before the AMF files the offer. The size of any bump is unknown and no figure in the dossier anchors it. | 15% | - | No anchor in input; expert range unknown (Finexsi report pending) |
+| base: Regulatory approvals are obtained, Finexsi signs off on fairness, the board issues a favourable reasoned opinion and the offer closes at €4.60 unchanged. A buyer at €4.612 makes about -0.3% before costs and carry. | 65% | 4.6 | Offer price (24 Nov 2026 press release) |
+| bear: A condition fails: a required regulatory approval is refused, the board's opinion is unfavourable, or the standstill is not definitively lifted. The offer lapses and the stock reverts to its undisturbed level, with no dividends promised either way. | 20% | 3.33 | Pre-announcement close implied by €4.60 / 1.383 (38.3% premium, 24 Nov 2026 release) |
+
+**Catalysts:** Finexsi independent expert final report with fairness opinion (expert appointed 16 Nov 2026; delivery date unknown); Opinion of the Central Social and Economic Committee (CSE), a precondition to the board's reasoned opinion (date unknown); Board of Directors' reasoned opinion recommending tendering (date unknown); Receipt of required regulatory approvals (which authorities, and timing, unknown); Definitive lifting of the HLD standstill (capped at 29.99% until 5 Jul 2027 under the 17 May 2024 agreement; partially waived 23–24 Nov 2026); AMF filing of the offer and AMF conformity decision; offer opening and closing dates (unknown); Any new threshold filing or statement by René Holeček/Leima Valeurs (last notice: 10.10%, intent dated 9 Oct 2026, covering 6 months)
+
+**Thesis breakers:** (For avoiding a long position) HLD or the concert publicly raises the price above €4.60, or Finexsi publishes a valuation range whose midpoint is materially above €4.60; Stock trades back below €4.60 with a firm timetable, which would create a positive spread worth reassessing as pure arbitrage; Holeček/Leima declares concert with a third party or a counter-bid is filed with the AMF; The bear case gets more likely: a regulator refuses or imposes remedies, the CSE or board opinion is unfavourable, or the standstill is not definitively lifted; Older financings carry change-of-control triggers exceeding the €500m bridge and the €8.5m cost cover
+
+**Verify before acting:**
+- HLD's own 24 Nov 2026 press release and the concert agreement terms: offer conditions, expected timetable, any price-supplement or earn-out clause, and whether HLD/CAA can buy on market above €4.60 (which under AMF rules would force a price increase)
+- Share count: the threshold notice uses 357,540,852 shares (× €4.612 ≈ €1.65bn), which does not match the stated mcap of €1,841.4m. Reconcile using the latest total voting rights filing
+- Holeček/Leima's average entry price and any later threshold filings. Find out whether he is publicly positioning for a bump or plans to tender
+- Which regulatory approvals are required (foreign investment screening, competition, healthcare regulators across FR/DE/BE/NL/IT/ES) and their expected timing
+- Change-of-control clauses in Clariane's pre-2025 financings and the hybrid: what the €500m bridge covers. This also matters for any credit angle in the 6.875% 2032 senior notes (8 Sep 2026 release)
+- Live order book: confirm the 27 Nov close of €4.612 is not a stale print, and check the borrow situation if a short-side view is relevant (outside this long-only mandate, so treat as information only)
+
+## Red team: pass_to_investor
+**Strongest objection.** The Analyst's 'avoid' conclusion is right, but the scenario weights don't fit the market price. At 65% for €4.60 and 20% for €3.33, a €4.612 price only makes sense if the bull case pays about €6.37 (+38%), which nobody would expect, so the bear weight is too high and the market is pricing a near-certain close plus a modest bump. Either way the opportunity is already priced: the spread is negative, a 'bump' offers no edge because every holder can see the same public filings, and a long position risks about 28% on the downside to the ~€3.33 pre-announcement level.
+
+- The filing text is headed 'DARROIS PROJECT, NOVEMBER 22, 2026 – STRICTLY CONFIDENTIAL', so it is a pre-release draft. The price, conditions and standstill wording must be checked against the final published releases from Clariane and HLD before relying on any number.
+- The €3.33 bear anchor is shaky. The 38.7% premium over the 1-month VWAP implies about €3.32, but the 28% premium over the 3-month VWAP implies about €3.59. The stock was higher before the latest month, and Holeček was building a stake in September, so a reversion could land anywhere from about €3.3 to €3.6, and lower if leverage worries return.
+- The bear case is overweighted. The bidders are the two largest holders (53.1% together). The board set up an ad hoc committee and an expert, gave a preliminary positive reception and has already partially waived the standstill. A €500m bridge and €8.5m of cost cover are arranged. The only real open risks are regulatory approvals (unnamed) and the expert/CSE/board steps.
+- Timetable risk is unquantified. No dates are given for the regulatory approvals (operations in FR/DE/BE/NL/IT/ES), the Finexsi report, the CSE opinion or the AMF filing. Closing could slip well into 2027, close to the 5 Jul 2027 natural standstill expiry, and holders earn no dividend through FY2028 while they wait.
+- Holeček (10.10%) may have more leverage than the Analyst says. He has no acceptance threshold or squeeze-out to block, but as a large minority holder he can contest the fairness opinion or the AMF process. That is a delay risk, not a bump guarantee, and nothing in the dossier shows he has said he will do so.
+- Market cap doesn't reconcile: 357.5m shares × €4.612 ≈ €1.65bn versus the stated €1,841.4m. The share count, the offer's total cost and the size of the minority float are therefore uncertain.
+- Bull case is unanchored. No expert range is published and there is no price-supplement clause or evidence of HLD buying on market, so the 15% bull weight is a guess, the same guess the market is already making.
+- Liquidity of USD 1.3m–5m a day is fine for exiting a small position, but it falls away if the offer closes with no squeeze-out. Non-tendering holders are then left with a thin, PE/insurer-controlled, non-dividend stub.
+
+**Probability adjustments:** Bull 0.15 → 0.20: a price above the offer with no carry compensation implies the market assigns real bump odds (for example from Finexsi or Holeček pressure), though their size is still unanchored.; Base 0.65 → 0.72: the bidders control 53.1%, the board is friendly, the standstill is already partially waived and financing is arranged, so completion at €4.60 is the dominant outcome.; Bear 0.20 → 0.08: the main failure risk is a regulatory refusal or an adverse expert/CSE/board view, which is unlikely in a friendly deal led by the controlling holders. At 20%, the market price cannot be reconciled with any plausible bump.
+
+_Verdict reason: The 'no long position' conclusion holds even after reweighting: with a negative spread, no dividends, an open timetable and roughly 28% downside, there is no edge left for a buyer. The investor should still get the corrected probabilities and the caveats about the draft document and share count._
+
+Source: AMF filing 115176_20261124 (sha256 …)

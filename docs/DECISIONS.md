@@ -170,3 +170,15 @@ Digest is a file, not an email: sending email on the user's behalf needs the use
 
 ### D-036 · 2026-11-29 · Detector fixes from the full-quarter board
 Offers whose latest filing reports results/closing are marked closed (C); partial buyback offers (OPRA / "rachat", e.g. Unify Group, Belgrano) are labelled as such and never treated as arbitrage spreads; holders at ≥ 90% are "squeeze-out threshold reached" (B), 80–90% by anyone but an asset manager is A; situations are deduplicated by (issuer, type, date). The remaining 195 late-November filings were classified on the daily allowance (755 events for the quarter).
+
+### D-037 · 2026-11-30 · Universe widened to the D-026 liquidity rule: 224 French listings
+The daily run still used the 145-name list from the old €75k/day floor, although D-026 allows a position of one day's traded value (a €12.5k starter needs ~€12.5k/day). The IBKR screener added 106 listings averaging $20k–85k/day (≈ €10–15k median value). Matched to FIRDS: 224 French listings (186 core, 38 holding/property companies kept but tagged "special situations only", e.g. Belgrano). Banks, insurers, shells and non-French ISINs dropped. `universe/fr.csv` feeds the collector; the last month of filings was collected for the 81 new names (`seed_new`) so the board has their history.
+
+### D-038 · 2026-11-30 · Live board with memory
+`situations/board.py` merges situations from backtest, seed and daily runs into `data/board.csv` and `docs/BOARD.md`, keyed by (issuer, type): first seen, last event, days open, price change since first seen, latest brief, status open/closed/expired (TTL by type: offers 90d, control creep 120d, generic crossings 10d, orders 40d). The digest shows the open board, not only the last 3 days. Detector noise removed: threshold crossings by investment banks (hedging/stock lending) are ignored; offers whose parsed price is implausible vs the market are flagged "terms unclear" instead of scored.
+
+### D-039 · 2026-11-30 · Deep-dive dossiers for briefs
+`situations/dossier.py` assembles, per company, the decisive passages from the FULL text of its AMF filings in the raw store (offer documents, independent expert reports, threshold notices, recent inside information, results): keyword windows around offer price, expert range, valuation methods, stakes, intentions, conditions, timetable; FR/EN duplicates collapsed; ≤ 24k characters. Analyst prompt v2 cites the document for each figure. Briefs on board situations now come with this dossier.
+
+### D-040 · 2026-11-30 · Red-team verdict is about the trade; Python gate for "actionable"
+The Clariane deep-dive returned "pass_to_investor" while agreeing the opportunity was priced and the Analyst concluded "avoid": the model read the verdict as "the write-up is fit to show". Red-team prompt v2 defines the verdict on the trade (pass only if expected return ≥ ~5% after costs and upside > downside; "reject" when the Analyst itself says avoid). Independently, the digest lists a brief as actionable only if the red team passes it AND Python's expected return ≥ 5% AND asymmetry > 1. Deep-dive CLI timeout raised to 20 minutes.

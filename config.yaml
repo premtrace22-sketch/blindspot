@@ -210,7 +210,7 @@ llm:
     executable: claude                 # resolved on PATH; override with an absolute path
     # Full IDs on purpose: in CLI 2.1.138 the alias 'haiku' resolved to Haiku 4.5 (D-017).
     model_alias: {claude-haiku-5-5: claude-haiku-5-5, claude-opus-5-5: claude-opus-5-5}
-    timeout_seconds: 600
+    timeout_seconds: 1200               # deep-dive briefs with dossiers can exceed 10 min
     # Leave room for the user's own Claude use: cap automated calls per local day.
     max_calls_per_day: {daily: 400, background: 300}   # back to 300 after the Q3 backtest [D-030]
     parallel_calls: 3

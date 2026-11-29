@@ -19,6 +19,7 @@ from blindspot import log
 from blindspot.budget.guard import Priority
 from blindspot.config import settings
 from blindspot.llm import client as llm
+from blindspot.situations.dossier import build as build_dossier
 
 logger = log.get("situations.brief")
 PARIS = ZoneInfo("Europe/Paris")
@@ -72,23 +73,29 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--events", default="backtest")
     ap.add_argument("--max", type=int, default=8)
     ap.add_argument("--manual", help="CSV of hand-built situations (facts + context text)")
+    ap.add_argument("--priorities", default="A", help="which priorities to brief, e.g. AB")
+    ap.add_argument("--kinds", default="", help="comma list of kinds to brief (default all)")
     args = ap.parse_args(argv)
     cfg = settings()
     log.configure(cfg.path("paths.log_dir"))
     d = cfg.path("paths.data_dir") / args.events
     backend = llm.make_backend(cfg)
     sys_a, ver_a = llm.load_prompt("situation_brief")
-    sys_r, ver_r = llm.load_prompt("situation_redteam")
+    sys_r, ver_r = llm.load_prompt("situation_redteam")  # latest version (v2: trade verdict)
     src = args.manual or (d / "situations.csv")
     with open(src) as fh:
-        sits = [s for s in csv.DictReader(fh) if s["priority"] == "A"][: args.max]
+        sits = [s for s in csv.DictReader(fh) if s["priority"] in args.priorities][: args.max]
     out_dir = cfg.root / "docs" / "briefs"
     out_dir.mkdir(parents=True, exist_ok=True)
     index = []
     for s in sits:
         facts = json.loads(s["facts"])
         text_file = d / "texts" / f"{s['source_uid']}.txt"
-        doc = text_file.read_text()[:12000] if text_file.exists() else s.get("context", "")
+        doc = text_file.read_text()[:6000] if text_file.exists() else s.get("context", "")
+        if s.get("isin", "").startswith("FR"):
+            dossier = build_dossier(cfg, s["isin"])  # D-039 deep-dive from full filings
+            if dossier:
+                doc = f"{doc}\n\nDOSSIER (excerpts from the company's AMF filings):\n{dossier}"
         user = (
             f"Company: {s['company']} (ISIN {s['isin']})\nSituation type: {s['kind']}\n"
             f"Date: {s['date']}\nHeadline: {s['headline']}\nDetector reasoning: {s['why']}\n"

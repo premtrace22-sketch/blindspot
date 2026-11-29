@@ -1,6 +1,6 @@
 # Situations board (France)
 
-_Generated 2026-11-30 00:08 from 31 classified filings. Priority A = look now, B = worth a look, C = monitor. Facts are copied from AMF filings; numbers computed in Python; prices are IBKR closes (15-min delayed)._
+_Generated 2026-11-30 00:16 from 31 classified filings. Priority A = look now, B = worth a look, C = monitor. Facts are copied from AMF filings; numbers computed in Python; prices are IBKR closes (15-min delayed)._
 
 ### [A] LUMIBIRD · offer · 2026-11-27
 Thales entre en négociations exclusives en vue d'acquérir une participation majoritaire dans Lumibird et poser les fondations d'une plateforme européenne dans la photonique

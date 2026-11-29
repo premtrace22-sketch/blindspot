@@ -34,11 +34,18 @@ def main(argv: list[str] | None = None) -> int:
     new_b = [s for s in sits if s["priority"] == "B"]
     warns = [s for s in sits if s["priority"] == "W"]
     idx = cfg.root / "docs" / "briefs" / "INDEX.md"
-    passed = [
-        ln
-        for ln in (idx.read_text().splitlines() if idx.exists() else [])
-        if "pass_to_investor" in ln
-    ]
+
+    def actionable(ln: str) -> bool:
+        """Python gate (D-040): red-team pass AND E[ret] >= 5% AND asymmetry > 1."""
+        cells = [c.strip() for c in ln.split("|")]
+        if len(cells) < 7 or "pass_to_investor" not in cells[3]:
+            return False
+        try:
+            return float(cells[4]) >= 5.0 and float(cells[5]) > 1.0
+        except ValueError:
+            return False
+
+    passed = [ln for ln in (idx.read_text().splitlines() if idx.exists() else []) if actionable(ln)]
     n_events = 0
     if (d / "events.csv").exists():
         with open(d / "events.csv") as fh:
@@ -67,6 +74,23 @@ def main(argv: list[str] | None = None) -> int:
     out += ["", "## New priority-B situations"] + ([line(s) for s in new_b[:12]] or ["- None."])
     if len(new_b) > 12:
         out.append(f"- …and {len(new_b) - 12} more in docs/SITUATIONS.md")
+    board = cfg.path("paths.data_dir") / "board.csv"
+    if board.exists():
+        with open(board) as fh:
+            live = [
+                r
+                for r in csv.DictReader(fh)
+                if r["status"] == "open" and r["priority"] in ("A", "B")
+            ]
+        out += ["", f"## Live board: {len(live)} open A/B situations (docs/BOARD.md)"]
+        for r in live[:15]:
+            chg = r["change_since_first_pct"]
+            chg = f"{float(chg):+.1f}%" if chg else "n/a"
+            out.append(
+                f"- [{r['priority']}] **{r['company']}** · {r['kind']} · open "
+                f"{r['days_open']}d · price {chg} since first seen"
+                + (f" · brief {r['brief']}" if r["brief"] else "")
+            )
     out += ["", "## Warnings (avoid / exit if held)"]
     out += [f"- **{s['company']}** · {s['kind']} · {s['date']}" for s in warns[:10]] or ["- None."]
     out += [

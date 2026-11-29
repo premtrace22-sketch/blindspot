@@ -87,6 +87,14 @@ def detect_offers(evs, prices) -> list[Situation]:
         so = o.get("squeeze_out_intended")
         prio = "B"
         why = "Public offer: return is the spread to the offer price, plus bump optionality."
+        if spread is not None and not -40 <= spread <= 150:
+            prio = "B"
+            why = (
+                f"Offer terms unclear: parsed price {price} vs close {lc[1] if lc else None} "
+                "(implausible spread). Check the filing; possibly a dividend, an exchange "
+                "ratio or a misread figure."
+            )
+            spread = None
         if spread is not None and spread > 1.0:
             prio = "A"
             why = f"Price is {spread:.1f}% below the offer: arbitrage spread."
@@ -138,11 +146,46 @@ def detect_offers(evs, prices) -> list[Situation]:
     return out
 
 
+BANK_HOLDERS = (
+    "goldman",
+    "morgan stanley",
+    "jp morgan",
+    "jpmorgan",
+    "bank of america",
+    "bofa",
+    "citigroup",
+    "citi ",
+    "ubs",
+    "barclays",
+    "société générale",
+    "societe generale",
+    "bnp paribas sa",
+    "bnp paribas s.a",
+    "deutsche bank",
+    "hsbc",
+    "natixis",
+    "credit suisse",
+    "nomura",
+    "jefferies",
+    "merrill",
+)
+
+
+def is_bank_flow(holder: str | None) -> bool:
+    """Investment banks cross thresholds through hedging/stock lending: not stake-building."""
+    h = (holder or "").lower()
+    return any(b in h for b in BANK_HOLDERS) and "développement" not in h
+
+
 def detect_control(evs, prices) -> list[Situation]:
     by_isin = defaultdict(list)
     for e in evs:
         t = e.get("threshold") or {}
-        if e["event_type"] == "threshold_crossing" and t.get("direction") == "up":
+        if (
+            e["event_type"] == "threshold_crossing"
+            and t.get("direction") == "up"
+            and not is_bank_flow(t.get("holder"))
+        ):
             by_isin[e["isin"]].append(e)
     out = []
     for isin, items in by_isin.items():
