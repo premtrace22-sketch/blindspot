@@ -1,0 +1,12 @@
+#!/bin/zsh
+# Run a command in the project venv: `scripts/run pytest`, `scripts/run blindspot budget`.
+# Clears the macOS hidden flag uv puts on .venv, which makes Python skip the editable
+# install's .pth file (D-012).
+set -e
+cd "${0:A:h}/.."
+export PATH="$HOME/Library/Python/3.9/bin:$HOME/.local/bin:$PATH"
+# Environment lives outside the iCloud-synced folder (D-020); iCloud re-hides .pth files.
+export UV_PROJECT_ENVIRONMENT="$HOME/blindspot-local/venv"
+uv sync -q
+chflags nohidden "$UV_PROJECT_ENVIRONMENT"/lib/python3.12/site-packages/*.pth 2>/dev/null || true
+exec uv run --no-sync "$@"
