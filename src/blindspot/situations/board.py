@@ -24,7 +24,7 @@ TTL_DAYS = {
     "control_creep": 120,
     "forced_flow": 20,
     "big_order": 40,
-    "warning_dilution": 40,
+    "warning_dilution": 14,  # D-042: the replicated drift is days 2-5
     "warning_promotional": 90,
     "quiet_upgrade": 10,
 }

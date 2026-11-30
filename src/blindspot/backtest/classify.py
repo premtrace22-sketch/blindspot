@@ -20,6 +20,9 @@ from blindspot.llm.backends import LLMError
 
 logger = log.get("backtest.classify")
 SKIP_TYPES = {"013001", "013002", "013003", "013004", "013005", "013006", "013007"}
+# "Availability of document" notices (AGM papers, annual/half-year reports, URD, parity
+# forms): 61 of 73 were "other" in Q3 and the rest repeated an earlier release (D-042).
+SKIP_TYPES |= {"002001", "002002", "002003", "002009", "008000"}
 MAX_CHARS = 9000
 YN = Literal["yes", "no", "not_stated"]
 
@@ -117,7 +120,8 @@ def main(argv: list[str] | None = None) -> int:
     with open(d / "events.csv") as fh:
         events = list(csv.DictReader(fh))
     out_path = d / "events_classified.jsonl"
-    done = set()
+    done: set[str] = set()
+    seen: set[tuple[str, str]] = set()  # (isin, minute): FR and EN versions of one release
     if out_path.exists():
         for x in out_path.read_text().splitlines():
             if not x:
@@ -126,7 +130,7 @@ def main(argv: list[str] | None = None) -> int:
             # 'other' from an older prompt is re-read with the current one (new types, D-032)
             if not (rec.get("event_type") == "other" and rec.get("prompt") != version):
                 done.add(rec["uid"])
-    seen: set[tuple[str, str]] = set()
+                seen.add((rec["isin"], rec["published"][:16]))
     todo = []
     for e in events:
         key = (e["isin"], e["published"][:16])  # FR and EN versions share the timestamp

@@ -109,9 +109,26 @@ def summarise(vals: list[float]) -> dict:
     }
 
 
-def main() -> int:
+def excess(vals: list[float], ctrl: list[float]) -> dict:
+    """Event mean minus random-day mean, with a two-sample (Welch) t-stat."""
+    n, m = len(vals), len(ctrl)
+    if n < 2 or m < 2:
+        return {"n": n}
+    diff = st.fmean(vals) - st.fmean(ctrl)
+    se = math.sqrt(st.variance(vals) / n + st.variance(ctrl) / m)
+    return {"n": n, "excess_pct": round(diff * 100, 2), "t": round(diff / se, 2) if se else None}
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dir", default="backtest", help="data subdir with events and prices")
+    args = ap.parse_args(argv)
     cfg = settings()
-    d = cfg.path("paths.data_dir") / "backtest"
+    d = cfg.path("paths.data_dir") / args.dir
+    from blindspot.situations.detect import is_bank_flow
+
     px = load_prices(d)
     bench = load_benchmark(d)
     from blindspot.situations.parse import load_events
@@ -145,6 +162,9 @@ def main() -> int:
                 attention(e["published"], busy, not e.get("headline_has_key_fact", True))
             ),
             "holder_type": (e.get("threshold") or {}).get("holder_type") or "",
+            "holder": (e.get("threshold") or {}).get("holder") or "",
+            "direction": (e.get("threshold") or {}).get("direction") or "",
+            "bank_flow": is_bank_flow((e.get("threshold") or {}).get("holder")),
             "intends_control": (e.get("threshold") or {}).get("intends_control") or "",
         }
         for k, (a, z) in WINDOWS.items():
@@ -182,8 +202,30 @@ def main() -> int:
                 if rs is not None and rb is not None and not has_jump(s_, i0 + a - 1, i0 + z):
                     control[k].append(rs - rb)
 
+    def threshold_group(r) -> list[str]:
+        if r["event_type"] != "threshold_crossing":
+            return []
+        who = "bank" if r["bank_flow"] else (r["holder_type"] or "unknown")
+        strategic = who not in ("bank", "asset_manager")
+        return [f"{r['direction'] or '?'}|{who}"] + (
+            [f"{r['direction'] or '?'}|strategic (not bank, not asset manager)"]
+            if strategic
+            else []
+        )
+
+    def excess_table(group_key) -> dict:
+        groups = defaultdict(lambda: defaultdict(list))
+        for r in rows:
+            for g in group_key(r):
+                for k in WINDOWS:
+                    if r[k] is not None:
+                        groups[g][k].append(r[k])
+        return {g: {k: excess(v, control[k]) for k, v in ks.items()} for g, ks in groups.items()}
+
     report = {
         "n_events_with_prices": len(rows),
+        "excess_vs_control_by_event_type": excess_table(lambda r: [r["event_type"]]),
+        "excess_vs_control_threshold": excess_table(threshold_group),
         "control_random_days": {k: summarise(v) for k, v in control.items()},
         "by_event_type": table(lambda r: [r["event_type"]]),
         "by_attention": table(lambda r: r["attention"].split("+")),
@@ -205,6 +247,9 @@ def main() -> int:
         ),
     }
     (d / "event_study.json").write_text(json.dumps(report, indent=1))
+    (d / "control_returns.json").write_text(
+        json.dumps({k: [round(x, 6) for x in v] for k, v in control.items()})
+    )
     print(
         json.dumps({k: v for k, v in report.items() if k != "threshold_by_holder"}, indent=1)[:6000]
     )

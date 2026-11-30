@@ -101,3 +101,75 @@ def test_amount_with_currency_and_fx():
     assert amount_with_currency("a minimum of $53 million") == (53e6, "USD")
     assert amount_with_currency("au moins 50 millions d'euros") == (50e6, "EUR")
     assert to_eur(53e6, "USD", {"USD": 1.0957}) == pytest.approx(53e6 / 1.0957)
+
+
+def test_bank_flow_filter_catches_dotted_names():
+    from blindspot.situations.detect import is_bank_flow
+
+    assert is_bank_flow("J.P. Morgan Chase & Co.")
+    assert is_bank_flow("JP Morgan Chase & Co.")
+    assert is_bank_flow("The Goldman Sachs Group, Inc.")
+    assert is_bank_flow("BNP Paribas")
+    assert is_bank_flow("UBS Group AG")
+    assert not is_bank_flow("BNP Paribas Développement")
+    assert not is_bank_flow("BNP Paribas Asset Management")
+    assert not is_bank_flow("Subsidiary holding of the founder")  # "ubs" inside a word
+    assert not is_bank_flow("Concert familial Nonancourt")
+    assert not is_bank_flow(None)
+
+
+def test_excess_vs_control():
+    from blindspot.backtest.event_study import excess
+
+    r = excess([0.05, 0.07, 0.06], [0.0, 0.01, -0.01, 0.0])
+    assert r["n"] == 3 and r["excess_pct"] == 6.0 and r["t"] > 5
+    assert excess([0.05], [0.0, 0.0]) == {"n": 1}
+
+
+def test_price_json_checks(tmp_path):
+    import json
+
+    from blindspot.backtest.prices_json import parse
+
+    ok = tmp_path / "1.json"
+    ok.write_text(
+        json.dumps(
+            {
+                "time": ["2026-06-01T07:00:00Z", "2026-06-02T07:00:00Z"],
+                "close": [2.5, 2.6],
+                "volume": [10, 20],
+            }
+        )
+    )
+    bars, ca, err = parse(ok)
+    assert err is None and bars == [("2026-06-01", 2.5, "10"), ("2026-06-02", 2.6, "20")]
+    bad = tmp_path / "2.json"
+    bad.write_text(json.dumps({"time": ["2026-06-01T07:00:00Z"], "close": [2.5, 2.6]}))
+    assert parse(bad)[2].startswith("array lengths differ")
+    unordered = tmp_path / "3.json"
+    unordered.write_text(
+        json.dumps(
+            {
+                "time": ["2026-06-02T07:00:00Z", "2026-06-01T07:00:00Z"],
+                "close": [2.5, 2.6],
+                "volume": [1, 1],
+            }
+        )
+    )
+    assert parse(unordered)[2] == "dates not strictly increasing"
+
+
+def test_equal_weight_benchmark():
+    from blindspot.backtest.prices_json import equal_weight
+
+    rows = [
+        ("a", "2026-06-01", 10.0, ""),
+        ("a", "2026-06-02", 11.0, ""),  # +10%
+        ("b", "2026-06-01", 20.0, ""),
+        ("b", "2026-06-02", 19.0, ""),  # -5%
+        ("c", "2026-06-01", 5.0, ""),
+        ("c", "2026-06-02", 50.0, ""),  # +900%: corporate action, left out
+    ]
+    out = equal_weight(rows)
+    assert out[0] == ("2026-06-01", 100.0)
+    assert out[1] == ("2026-06-02", 102.5)

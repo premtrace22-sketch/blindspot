@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 from collections import defaultdict
 from dataclasses import asdict, dataclass, field
 from datetime import datetime
@@ -174,9 +175,15 @@ BANK_HOLDERS = (
 
 
 def is_bank_flow(holder: str | None) -> bool:
-    """Investment banks cross thresholds through hedging/stock lending: not stake-building."""
-    h = (holder or "").lower()
-    return any(b in h for b in BANK_HOLDERS) and "développement" not in h
+    """Investment banks cross thresholds through hedging/stock lending: not stake-building.
+    Matched with dots and spaces removed, so "J.P. Morgan Chase & Co." is caught (D-042)."""
+    h = (holder or "").lower().replace(".", "")
+    if "développement" in h or "developpement" in h or "asset management" in h:
+        return False
+    return any(
+        re.search(r"\b" + re.escape(b.replace(".", "").strip()) + r"\b", h)
+        for b in (*BANK_HOLDERS, "bnp paribas")
+    )
 
 
 def detect_control(evs, prices) -> list[Situation]:
@@ -224,11 +231,9 @@ def detect_control(evs, prices) -> list[Situation]:
         if t.get("intends_more_buying") == "yes":
             flags.append("says it may keep buying")
         if not flags and htype != "asset_manager":
-            flags.append("upward crossing: +3.3% vs control on days 2-5 in the Q3 backtest")
-            prio = "B"
-        if not flags and htype not in ("asset_manager",):
-            flags.append("upward crossing: +3.3% vs control on days 2-5 in the Q3 backtest")
-            prio = "B"
+            # D-042: no drift after generic crossings in Jun-Aug or Sep-Nov 2026 (any holder)
+            flags.append("upward crossing, no other trigger: monitor (no drift in backtests)")
+            prio = "C"
         if not flags:
             continue
         out.append(
@@ -286,9 +291,9 @@ def detect_capital(evs) -> list[Situation]:
                 },
                 "Discounted placement: possible post-placement reversal."
                 if forced
-                else "WARNING (D-033): after capital raises these stocks drifted a further "
-                "-10.6% vs control over 20 days (Q3 backtest). Avoid or exit; revisit "
-                "sponsor-backed recapitalisations after ~40 trading days.",
+                else "WARNING (D-042): after capital raises these stocks fell a further "
+                "~4% vs random days over days 2-5, in both Jun-Aug and Sep-Nov 2026. "
+                "Do not buy into the first week; the longer drift was not consistent.",
                 [
                     "Use of proceeds; pro-forma net debt and maturities",
                     "Who is selling / subscribing; lock-ups",
@@ -344,7 +349,8 @@ def detect_orders(evs, prices, caps) -> list[Situation]:
         )
         if ratio is None or ratio < 0.05:
             continue
-        prio = "A" if ratio >= 0.10 and firm else "B"
+        # D-042: orders were priced on day 0-1 in both quarters (+2.9%), no drift after
+        prio = "B" if ratio >= 0.10 and firm else "C"
         out.append(
             Situation(
                 e["name"],

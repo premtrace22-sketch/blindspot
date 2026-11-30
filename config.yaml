@@ -212,7 +212,7 @@ llm:
     model_alias: {claude-haiku-5-5: claude-haiku-5-5, claude-opus-5-5: claude-opus-5-5}
     timeout_seconds: 1200               # deep-dive briefs with dossiers can exceed 10 min
     # Leave room for the user's own Claude use: cap automated calls per local day.
-    max_calls_per_day: {daily: 400, background: 300}   # back to 300 after the Q3 backtest [D-030]
+    max_calls_per_day: {daily: 400, background: 300}   # back to 300 after the Q2 backfill [D-030, D-042]
     parallel_calls: 3
   # USD per million tokens, checked against Anthropic docs 2026-11-28. Verify before changing.
   prices:
