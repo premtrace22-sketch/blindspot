@@ -1,18 +1,17 @@
-# Live board · 2026-11-30 14:36
+# Live board · 2026-12-01 00:57
 
 _49 open situations across 45 companies. A = look now, B = worth a look, W = warning (avoid/exit). Closed and expired ones stay in data/board.csv._
 
-## A · look now (1)
-- **LUMIBIRD** · offer · since 2026-11-27 (3d, 2 filings) · price +1.1% since first seen · brief: [2026-11-27_lumibird.md](briefs/2026-11-27_lumibird.md)
-  Price is 3.2% below the offer: arbitrage spread. Squeeze-out intended: offeror needs 90%, holdouts have leverage. {'offer_price_eur': 30.1, 'spread_pct': 3.17}
+## A · look now (0)
+- None.
 
-## B · worth a look (12)
+## B · worth a look (13)
 - **VOYAGEURS DU MONDE** · control_creep · since 2026-09-21 (70d, 1 filings) · price +0.2% since first seen
   holder at 90.4%: squeeze-out threshold reached; exit is at the offer/expert price, little upside unless contested {'holder': "le concert, composé de la société Avantage, des fondateurs associés d'Avantage, de Certares Enrico S.à.r.l., Crédit Mutuel Equity SCR, du FPCI Kairos-Alpha, de BNP Paribas Développement et des fonds FPS France Investissement Tourisme 2 et FPS Nov Tourisme Actions Non Cotées Assureurs – Caisse de Dépôt Relance Durable France", 'stake_pct': 90.4}
 - **UBISOFT ENTERTAINMENT** · control_creep · since 2026-09-21 (70d, 1 filings) · price -43.2% since first seen · brief: [2026-09-21_ubisoft-entertainment.md](briefs/2026-09-21_ubisoft-entertainment.md)
   25.2%: just under the 30% mandatory-bid threshold; says it may keep buying {'holder': 'le concert composé du groupe familial Guillemot, et de la société de droit hong-kongais Tencent Mobility Limited', 'stake_pct': 25.22}
 - **EUROBIO-SCIENTIFIC** · offer · since 2026-10-27 (34d, 1 filings) · price +0.0% since first seen · brief: [2026-10-27_eurobio-scientific.md](briefs/2026-10-27_eurobio-scientific.md)
-  Public offer: return is the spread to the offer price, plus bump optionality. Squeeze-out intended: offeror needs 90%, holdouts have leverage. {'offer_price_eur': 26.55, 'spread_pct': 0.57}
+  Price is 0.6% below the offer: thin spread (median at entry in Jun-Nov 2026 was 1.4%); worth it only with bump optionality (D-044). Squeeze-out intended: offeror needs 90%, holdouts have leverage. {'offer_price_eur': 26.55, 'spread_pct': 0.57}
 - **LAURENT-PERRIER** · control_creep · since 2026-11-03 (27d, 1 filings) · price +5.6% since first seen · brief: [2026-11-03_laurent-perrier.md](briefs/2026-11-03_laurent-perrier.md)
   majority holder rising to 67.1% {'holder': 'Concert familial Nonancourt', 'stake_pct': 67.13}
 - **UNIFY GROUP** · offer · since 2026-11-12 (18d, 1 filings) · price -5.5% since first seen · brief: [2026-11-12_unify-group.md](briefs/2026-11-12_unify-group.md)
@@ -22,13 +21,15 @@ _49 open situations across 45 companies. A = look now, B = worth a look, W = war
 - **CARMILA** · offer · since 2026-11-16 (14d, 1 filings) · price +4.8% since first seen
   Offer terms unclear: parsed price 0.31 vs close 15.54 (implausible spread). Check the filing; possibly a dividend, an exchange ratio or a misread figure. {'offer_price_eur': 0.31}
 - **VOYAGEURS DU MONDE** · offer · since 2026-11-19 (11d, 1 filings) · price +0.2% since first seen
-  Public offer: return is the spread to the offer price, plus bump optionality. Squeeze-out intended: offeror needs 90%, holdouts have leverage. {'offer_price_eur': 180.0, 'spread_pct': 0.0}
+  Trades at the offer price: no spread left; only a bump would pay. Squeeze-out intended: offeror needs 90%, holdouts have leverage. {'offer_price_eur': 180.0, 'spread_pct': 0.0}
 - **CLARIANE SE** · offer · since 2026-11-24 (6d, 1 filings) · price +2.7% since first seen · brief: [2026-11-24_clariane-se.md](briefs/2026-11-24_clariane-se.md)
-  Public offer: return is the spread to the offer price, plus bump optionality. {'offer_price_eur': 4.6, 'spread_pct': -0.04}
+  Trades at the offer price: no spread left; only a bump would pay. {'offer_price_eur': 4.6, 'spread_pct': -0.04}
 - **FNAC DARTY SA** · offer · since 2026-11-26 (4d, 2 filings) · price -3.8% since first seen
   Public offer: return is the spread to the offer price, plus bump optionality. 
 - **NORTH ATLANTIC ENERGIES** · offer · since 2026-11-26 (4d, 2 filings) · price +2.1% since first seen
-  Public offer: return is the spread to the offer price, plus bump optionality. {'offer_price_eur': 75.0, 'spread_pct': -0.73}
+  Trades 0.7% ABOVE the offer: the market expects a higher price (bump or counter-bid). Buying is a bet on that, with downside to the offer price or below if the deal fails. {'offer_price_eur': 75.0, 'spread_pct': -0.73}
+- **LUMIBIRD** · offer · since 2026-11-27 (3d, 2 filings) · price +1.1% since first seen · brief: [2026-11-27_lumibird.md](briefs/2026-11-27_lumibird.md)
+  Price is 3.2% below the offer: thin spread (median at entry in Jun-Nov 2026 was 1.4%); worth it only with bump optionality (D-044). Squeeze-out intended: offeror needs 90%, holdouts have leverage. {'offer_price_eur': 30.1, 'spread_pct': 3.17}
 - **VALNEVA SE** · big_order · since 2026-11-30 (0d, 1 filings) · price +0.0% since first seen · brief: [2026-11-30_valneva-se.md](briefs/2026-11-30_valneva-se.md)
   Order worth 11% of market cap. {'order_to_mcap_pct': 10.7}
 

@@ -127,6 +127,9 @@ costs:
 # ---------------------------------------------------------------- strategy [D-024, docs/STRATEGY.md]
 # Quality-Value decides WHAT to watch; events decide WHEN; exits keep it nimble.
 strategy:
+  offers:                      # [D-044] deal table Jun-Nov 2026: median spread at entry 1.4%
+    look_now_spread_pct: 4.0   # A (look now) only if the offer is >= 4% above the price...
+                               # ...or the independent expert's range tops the offer (bump)
   qv_is_hard_gate: false       # [D-025] QV is a lens; special situations may pass without it
   qv_gate:                     # reported figures, latest annual report, no adjustments
     min_roe: 0.10              # quality: ROE >= 10%

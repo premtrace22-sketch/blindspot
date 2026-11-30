@@ -31,7 +31,7 @@ You decide; the tool finds, reads, computes and argues both sides. Everything is
 - Quiet upgrades / orders: exit at re-rating target, on a negative release, or after 120 trading days without progress (STRATEGY.md).
 
 ## Learning loop (what keeps the edge honest)
-Every situation, acted on or not, is scored afterwards (returns at 5/20/40 days vs control). The backtest event study is rerun monthly on the latest quarter. A situation type survives only if it beats the random-day control after costs over at least 20 cases.
+Every situation, acted on or not, is scored afterwards (returns at 5/20/40 days vs control). The backtest event study is rerun monthly on the latest quarter (`backtest.event_study`, then `backtest.compare` across quarters), and the offer deal table with it (`backtest.offers`), which also refreshes the base rates the briefs receive. A situation type survives only if it beats the random-day control after costs over at least 20 cases.
 
 ## Sources, in order of trust (D-031)
 AMF regulated filings → company IR (decks, reports, coverage page, calendar) → call transcripts (public replays transcribed locally) → IBKR prices → everything else (aggregators, social media) as context only.

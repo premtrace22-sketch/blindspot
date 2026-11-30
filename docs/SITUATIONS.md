@@ -1,13 +1,6 @@
 # Situations board (France)
 
-_Generated 2026-11-30 14:36 from 32 classified filings. Priority A = look now, B = worth a look, C = monitor. Facts are copied from AMF filings; numbers computed in Python; prices are IBKR closes (15-min delayed)._
-
-### [A] LUMIBIRD · offer · 2026-11-27
-Thales entre en négociations exclusives en vue d'acquérir une participation majoritaire dans Lumibird et poser les fondations d'une plateforme européenne dans la photonique
-- **Why:** Price is 3.2% below the offer: arbitrage spread. Squeeze-out intended: offeror needs 90%, holdouts have leverage.
-- **Facts:** offeror=Thales, kind=offre publique d'achat simplifiée obligatoire, offer_price_eur=30.1, last_close=29.175, last_close_date=2026-11-30, spread_pct=3.17, premium_as_written=+24,7 %, squeeze_out_intended=yes, mcap_eur_m=649.3, liquidity_band_usd=450k-1.3m
-- **Check:** Offer timetable (AMF conformity, closing, reopening) and conditions; Offeror's current stake vs 90% squeeze-out threshold; Independent expert report: method, range, peer multiples; Minority contest (CIAM/activists) or appeal risk; downside if offer fails
-- Source: AMF filing 082460_20261127 (sha256 168b6f79a30e…)
+_Generated 2026-12-01 00:57 from 32 classified filings. Priority A = look now, B = worth a look, C = monitor. Facts are copied from AMF filings; numbers computed in Python; prices are IBKR closes (15-min delayed)._
 
 ### [B] FNAC DARTY SA · offer · 2026-11-26
 Fnac Darty: Final results after the reopening, EP Group holds 71.02 % of the capital of Fnac Darty
@@ -18,10 +11,17 @@ Fnac Darty: Final results after the reopening, EP Group holds 71.02 % of the cap
 
 ### [B] NORTH ATLANTIC ENERGIES · offer · 2026-11-26
 NORTH ATLANTIC ENERGIES : Communiqué normé - Dépôt du projet de note en réponse
-- **Why:** Public offer: return is the spread to the offer price, plus bump optionality.
+- **Why:** Trades 0.7% ABOVE the offer: the market expects a higher price (bump or counter-bid). Buying is a bet on that, with downside to the offer price or below if the deal fails.
 - **Facts:** offeror=North Atlantic France, kind=offre publique d'achat simplifiée obligatoire, offer_price_eur=75.0, last_close=75.55, last_close_date=2026-11-30, spread_pct=-0.73, squeeze_out_intended=no, liquidity_band_usd=450k-1.3m
 - **Check:** Offer timetable (AMF conformity, closing, reopening) and conditions; Offeror's current stake vs 90% squeeze-out threshold; Independent expert report: method, range, peer multiples; Minority contest (CIAM/activists) or appeal risk; downside if offer fails
 - Source: AMF filing 135704_20261126 (sha256 14dd2e381cf6…)
+
+### [B] LUMIBIRD · offer · 2026-11-27
+Thales entre en négociations exclusives en vue d'acquérir une participation majoritaire dans Lumibird et poser les fondations d'une plateforme européenne dans la photonique
+- **Why:** Price is 3.2% below the offer: thin spread (median at entry in Jun-Nov 2026 was 1.4%); worth it only with bump optionality (D-044). Squeeze-out intended: offeror needs 90%, holdouts have leverage.
+- **Facts:** offeror=Thales, kind=offre publique d'achat simplifiée obligatoire, offer_price_eur=30.1, last_close=29.175, last_close_date=2026-11-30, spread_pct=3.17, premium_as_written=+24,7 %, squeeze_out_intended=yes, mcap_eur_m=649.3, liquidity_band_usd=450k-1.3m
+- **Check:** Offer timetable (AMF conformity, closing, reopening) and conditions; Offeror's current stake vs 90% squeeze-out threshold; Independent expert report: method, range, peer multiples; Minority contest (CIAM/activists) or appeal risk; downside if offer fails
+- Source: AMF filing 082460_20261127 (sha256 168b6f79a30e…)
 
 ### [B] VALNEVA SE · big_order · 2026-11-30
 Valneva Announces New IXIARO® Supply Contract with the U.S. Government Worth a Minimum of $53 Million

@@ -69,7 +69,7 @@ CLOSED_WORDS = (
 PARTIAL_WORDS = ("rachat", "buyback", "opra", "share repurchase", "réduction de capital")
 
 
-def detect_offers(evs, prices) -> list[Situation]:
+def detect_offers(evs, prices, look_now_spread: float = 4.0) -> list[Situation]:
     out = []
     latest: dict[str, dict] = {}
     for e in evs:
@@ -98,9 +98,22 @@ def detect_offers(evs, prices) -> list[Situation]:
                 "ratio or a misread figure."
             )
             spread = None
-        if spread is not None and spread > 1.0:
+        if spread is not None and spread >= look_now_spread:
             prio = "A"
             why = f"Price is {spread:.1f}% below the offer: arbitrage spread."
+        elif spread is not None and abs(spread) < 0.25:
+            why = "Trades at the offer price: no spread left; only a bump would pay."
+        elif spread is not None and spread > 0:
+            why = (
+                f"Price is {spread:.1f}% below the offer: thin spread (median at entry in "
+                "Jun-Nov 2026 was 1.4%); worth it only with bump optionality (D-044)."
+            )
+        elif spread is not None and spread <= 0:
+            why = (
+                f"Trades {-spread:.1f}% ABOVE the offer: the market expects a higher price "
+                "(bump or counter-bid). Buying is a bet on that, with downside to the offer "
+                "price or below if the deal fails."
+            )
         if er and price and er[1] > price * 1.02:
             prio = "A"
             why += f" Expert range top ({er[1]:.2f}) is above the offer: grounds for a bump."
@@ -481,7 +494,7 @@ def main(argv: list[str] | None = None) -> int:
     with open(d / "phase2" / "caps.csv") as fh:
         caps = {r["isin"]: r for r in csv.DictReader(fh)}  # loaded before detectors
     sits = (
-        detect_offers(evs, prices)
+        detect_offers(evs, prices, float(cfg.get("strategy.offers.look_now_spread_pct")))
         + detect_control(evs, prices)
         + detect_capital(evs)
         + detect_listing(evs)

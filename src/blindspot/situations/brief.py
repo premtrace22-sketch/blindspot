@@ -19,6 +19,7 @@ from blindspot import log
 from blindspot.budget.guard import Priority
 from blindspot.config import settings
 from blindspot.llm import client as llm
+from blindspot.situations import base_rates
 from blindspot.situations.dossier import build as build_dossier
 
 logger = log.get("situations.brief")
@@ -96,11 +97,14 @@ def main(argv: list[str] | None = None) -> int:
             dossier = build_dossier(cfg, s["isin"])  # D-039 deep-dive from full filings
             if dossier:
                 doc = f"{doc}\n\nDOSSIER (excerpts from the company's AMF filings):\n{dossier}"
+        rates = base_rates.block(cfg, s["kind"])  # D-044 priors from our own backtests
         user = (
             f"Company: {s['company']} (ISIN {s['isin']})\nSituation type: {s['kind']}\n"
             f"Date: {s['date']}\nHeadline: {s['headline']}\nDetector reasoning: {s['why']}\n"
             f"Facts (computed in Python from the filing and IBKR prices): "
-            f"{json.dumps(facts, ensure_ascii=False)}\n\nFiling text (first pages):\n{doc}"
+            f"{json.dumps(facts, ensure_ascii=False)}\n\n"
+            + (f"{rates}\n\n" if rates else "")
+            + f"Filing text (first pages):\n{doc}"
         )
         try:
             brief = llm.call_with_sessions(

@@ -206,3 +206,14 @@ def test_open_entry_measures():
     assert round(m["gap_missed"], 6) == 0.1  # 10 -> 11 at the open
     assert round(m["open_to_close_d0"], 6) == 0.1  # 11 -> 12.1
     assert m["open_to_close_d5"] is None  # beyond the data
+
+
+def test_self_tender_detection():
+    from blindspot.backtest.offers import is_self_tender
+
+    own = [{"offer": {"offeror": "Unify Group"}}]
+    parent = [{"offer": {"offeror": "North Atlantic France"}}]
+    assert is_self_tender("UNIFY GROUP", own)
+    assert not is_self_tender("NORTH ATLANTIC ENERGIES", parent)
+    assert not is_self_tender("LUMIBIRD", [{"offer": {"offeror": "Thales"}}])
+    assert not is_self_tender("LUMIBIRD", [{"offer": None}])
