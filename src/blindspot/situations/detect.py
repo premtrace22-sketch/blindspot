@@ -26,7 +26,9 @@ from zoneinfo import ZoneInfo
 
 from blindspot.backtest.event_study import day0_index, load_prices
 from blindspot.config import settings
-from blindspot.situations.parse import amount_eur, euro_range, euros, percent
+from blindspot.situations.parse import amount_with_currency, euro_range, euros, percent
+from blindspot.sources.ecb import rates as ecb_rates
+from blindspot.sources.ecb import to_eur
 
 PARIS = ZoneInfo("Europe/Paris")
 
@@ -326,7 +328,13 @@ def detect_orders(evs, prices, caps) -> list[Situation]:
         if e["event_type"] != "contract_or_order":
             continue
         o = e.get("order") or {}
-        amt = amount_eur(o.get("amount_as_written"))
+        raw_amt, ccy = amount_with_currency(o.get("amount_as_written"))
+        amt = raw_amt
+        if raw_amt is not None and ccy != "EUR":
+            try:
+                amt = to_eur(raw_amt, ccy, ecb_rates(settings()))
+            except Exception:  # noqa: BLE001 - no FX: leave the order unsized
+                amt = None
         mcap = caps.get(e["isin"], {}).get("mcap_eur_m")
         mcap = float(mcap) * 1e6 if mcap else None
         ratio = amt / mcap if amt and mcap else None
@@ -347,7 +355,9 @@ def detect_orders(evs, prices, caps) -> list[Situation]:
                 e["headline"],
                 {
                     "customer": o.get("customer"),
-                    "amount_eur": amt,
+                    "amount_eur": round(amt) if amt else None,
+                    "amount_as_written": o.get("amount_as_written"),
+                    "currency": ccy,
                     "order_to_mcap_pct": round(ratio * 100, 1),
                     "duration": o.get("duration_as_written"),
                     "firmness": o.get("firmness_as_written"),

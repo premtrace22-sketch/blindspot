@@ -182,3 +182,8 @@ The daily run still used the 145-name list from the old €75k/day floor, althou
 
 ### D-040 · 2026-11-30 · Red-team verdict is about the trade; Python gate for "actionable"
 The Clariane deep-dive returned "pass_to_investor" while agreeing the opportunity was priced and the Analyst concluded "avoid": the model read the verdict as "the write-up is fit to show". Red-team prompt v2 defines the verdict on the trade (pass only if expected return ≥ ~5% after costs and upside > downside; "reject" when the Analyst itself says avoid). Independently, the digest lists a brief as actionable only if the red team passes it AND Python's expected return ≥ 5% AND asymmetry > 1. Deep-dive CLI timeout raised to 20 minutes.
+
+### D-041 · 2026-11-30 · First scheduled run stalled on a full disk; FX via ECB; disk warning
+The 30 Nov 06:55 run lasted ~1.5 h and wrote nothing: the Mac had ~4 GB free (98% full), so macOS kept offloading/re-downloading iCloud files and I/O crawled; it also competed with the overnight seed download. Run by hand at 09:10 the same chain took 4 seconds. Project footprint is ~1.2 GB (raw filings 812 MB, venv 138 MB, uv cache ~230 MB after prune); the rest of the disk is the user's own data. The digest now shows free disk space and a warning below 5 GB.
+Orders in foreign currency were sized as euros (Valneva $53m read as €53m; the red team caught it). Amounts now carry their currency and are converted at the ECB euro reference rate (free official API, cached daily in `data/fx_<date>.csv`).
+The new-names seed completed: 91 filings classified for the 81 added issuers (Belgrano etc. now on the board).

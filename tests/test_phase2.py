@@ -92,3 +92,12 @@ def test_amount_eur():
     assert amount_eur("300 M€") == 300e6
     assert amount_eur("2,5 milliards d'euros") == 2.5e9
     assert amount_eur("50") is None
+
+
+def test_amount_with_currency_and_fx():
+    from blindspot.situations.parse import amount_with_currency
+    from blindspot.sources.ecb import to_eur
+
+    assert amount_with_currency("a minimum of $53 million") == (53e6, "USD")
+    assert amount_with_currency("au moins 50 millions d'euros") == (50e6, "EUR")
+    assert to_eur(53e6, "USD", {"USD": 1.0957}) == pytest.approx(53e6 / 1.0957)

@@ -1,25 +1,32 @@
 # Situations board (France)
 
-_Generated 2026-11-30 00:16 from 31 classified filings. Priority A = look now, B = worth a look, C = monitor. Facts are copied from AMF filings; numbers computed in Python; prices are IBKR closes (15-min delayed)._
+_Generated 2026-11-30 10:10 from 32 classified filings. Priority A = look now, B = worth a look, C = monitor. Facts are copied from AMF filings; numbers computed in Python; prices are IBKR closes (15-min delayed)._
 
 ### [A] LUMIBIRD · offer · 2026-11-27
 Thales entre en négociations exclusives en vue d'acquérir une participation majoritaire dans Lumibird et poser les fondations d'une plateforme européenne dans la photonique
-- **Why:** Price is 4.2% below the offer: arbitrage spread. Squeeze-out intended: offeror needs 90%, holdouts have leverage.
-- **Facts:** offeror=Thales, kind=offre publique d'achat simplifiée obligatoire, offer_price_eur=30.1, last_close=28.900000000000002, last_close_date=2026-11-29, spread_pct=4.15, premium_as_written=+24,7 %, squeeze_out_intended=yes, mcap_eur_m=649.3, liquidity_band_usd=450k-1.3m
+- **Why:** Price is 3.2% below the offer: arbitrage spread. Squeeze-out intended: offeror needs 90%, holdouts have leverage.
+- **Facts:** offeror=Thales, kind=offre publique d'achat simplifiée obligatoire, offer_price_eur=30.1, last_close=29.175, last_close_date=2026-11-30, spread_pct=3.17, premium_as_written=+24,7 %, squeeze_out_intended=yes, mcap_eur_m=649.3, liquidity_band_usd=450k-1.3m
 - **Check:** Offer timetable (AMF conformity, closing, reopening) and conditions; Offeror's current stake vs 90% squeeze-out threshold; Independent expert report: method, range, peer multiples; Minority contest (CIAM/activists) or appeal risk; downside if offer fails
 - Source: AMF filing 082460_20261127 (sha256 168b6f79a30e…)
+
+### [A] VALNEVA SE · big_order · 2026-11-30
+Valneva Announces New IXIARO® Supply Contract with the U.S. Government Worth a Minimum of $53 Million
+- **Why:** Order worth 11% of market cap.
+- **Facts:** customer=United States Department of Defense (DoD), amount_eur=48370904, amount_as_written=a minimum of $53 million and up to $75 million, currency=USD, order_to_mcap_pct=10.7, duration=over a period of 18 months, firmness=the DoD will procure a minimum of $53 million and up to $75 million, quote=today announced the signing of a new contract with the United States Department of Defense (DoD) valued at a minimum of $53 million, mcap_eur_m=452.5, liquidity_band_usd=1.3m-5m, exclusion_flag=biotech_check
+- **Check:** Margin profile of the contract (revenue is not profit); Firm vs framework/conditional; delivery schedule; Price reaction so far vs order size; dilution needs to fund it
+- Source: AMF filing 115910_20261130 (sha256 997fb3885b07…)
 
 ### [B] FNAC DARTY SA · offer · 2026-11-26
 Fnac Darty: Final results after the reopening, EP Group holds 71.02 % of the capital of Fnac Darty
 - **Why:** Public offer: return is the spread to the offer price, plus bump optionality.
-- **Facts:** offeror=EP FR HOLDCo, kind=Tender Offer, last_close=33.45, last_close_date=2026-11-29, squeeze_out_intended=not_stated, mcap_eur_m=383.9, liquidity_band_usd=200k-450k
+- **Facts:** offeror=EP FR HOLDCo, kind=Tender Offer, last_close=32.5, last_close_date=2026-11-30, squeeze_out_intended=not_stated, mcap_eur_m=383.9, liquidity_band_usd=200k-450k
 - **Check:** Offer timetable (AMF conformity, closing, reopening) and conditions; Offeror's current stake vs 90% squeeze-out threshold; Independent expert report: method, range, peer multiples; Minority contest (CIAM/activists) or appeal risk; downside if offer fails
 - Source: AMF filing 115690_20261126 (sha256 46d5751fd51c…)
 
 ### [B] NORTH ATLANTIC ENERGIES · offer · 2026-11-26
 NORTH ATLANTIC ENERGIES : Communiqué normé - Dépôt du projet de note en réponse
 - **Why:** Public offer: return is the spread to the offer price, plus bump optionality.
-- **Facts:** offeror=North Atlantic France, kind=offre publique d'achat simplifiée obligatoire, offer_price_eur=75.0, last_close=75.4, last_close_date=2026-11-29, spread_pct=-0.53, squeeze_out_intended=no, liquidity_band_usd=450k-1.3m
+- **Facts:** offeror=North Atlantic France, kind=offre publique d'achat simplifiée obligatoire, offer_price_eur=75.0, last_close=75.55, last_close_date=2026-11-30, spread_pct=-0.73, squeeze_out_intended=no, liquidity_band_usd=450k-1.3m
 - **Check:** Offer timetable (AMF conformity, closing, reopening) and conditions; Offeror's current stake vs 90% squeeze-out threshold; Independent expert report: method, range, peer multiples; Minority contest (CIAM/activists) or appeal risk; downside if offer fails
 - Source: AMF filing 135704_20261126 (sha256 14dd2e381cf6…)
 

@@ -2,8 +2,9 @@
 
 | Company | Type | Red-team verdict | E[ret] % | Asymmetry | File |
 |---|---|---|---|---|---|
+| LUMIBIRD | offer | reject | 1.9 | 0.69 | [2026-11-27_lumibird.md](2026-11-27_lumibird.md) |
+| VALNEVA SE | big_order | reject | None | None | [2026-11-30_valneva-se.md](2026-11-30_valneva-se.md) |
 | CLARIANE SE | offer | pass_to_investor | None | None | [2026-11-24_clariane-se.md](2026-11-24_clariane-se.md) |
-| LUMIBIRD | offer | needs_more_work | 3.3 | 0.79 | [2026-11-27_lumibird.md](2026-11-27_lumibird.md) |
 | UBISOFT ENTERTAINMENT | control_creep | reject | None | None | [2026-09-21_ubisoft-entertainment.md](2026-09-21_ubisoft-entertainment.md) |
 | EUROBIO-SCIENTIFIC | offer | reject | -0.1 | 0.03 | [2026-10-27_eurobio-scientific.md](2026-10-27_eurobio-scientific.md) |
 | LAURENT-PERRIER | control_creep | reject | None | None | [2026-11-03_laurent-perrier.md](2026-11-03_laurent-perrier.md) |

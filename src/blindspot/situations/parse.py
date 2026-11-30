@@ -115,3 +115,16 @@ def load_events(path) -> list[dict]:
             seen.add(key)
             out.append(rec)
     return sorted(out, key=lambda r: r["published"])
+
+
+def amount_with_currency(text: str | None) -> tuple[float | None, str]:
+    """Amount (in units, see amount_eur) and the currency written next to it."""
+    v = amount_eur(text)
+    low = (text or "").lower()
+    if "$" in low or "usd" in low or "dollar" in low:
+        return v, "USD"
+    if "£" in low or "gbp" in low or "sterling" in low:
+        return v, "GBP"
+    if "chf" in low or "franc" in low:
+        return v, "CHF"
+    return v, "EUR"

@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import shutil
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -93,9 +94,16 @@ def main(argv: list[str] | None = None) -> int:
             )
     out += ["", "## Warnings (avoid / exit if held)"]
     out += [f"- **{s['company']}** · {s['kind']} · {s['date']}" for s in warns[:10]] or ["- None."]
+    free_gb = shutil.disk_usage(str(cfg.path("paths.data_dir"))).free / 1e9
+    if free_gb < 5:  # D-041: a nearly full disk stalled the 30 Nov morning run
+        out[2:2] = [
+            f"> **Disk almost full: {free_gb:.1f} GB free.** macOS slows down and offloads "
+            "iCloud files, so runs can stall. Free space on the Mac.",
+            "",
+        ]
     out += [
         "",
-        f"_Health: {n_events} filings in the last {args.days} days; "
+        f"_Health: disk {free_gb:.1f} GB free; {n_events} filings in the last {args.days} days; "
         f"{len(sits)} situations (A {len(new_a)}, B {len(new_b)}, W {len(warns)})._",
     ]
     path = cfg.root / "docs" / "digest" / f"{today:%Y-%m-%d}.md"
