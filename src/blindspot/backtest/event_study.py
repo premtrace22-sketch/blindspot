@@ -175,6 +175,14 @@ def main(argv: list[str] | None = None) -> int:
                 rec[k + "_excluded"] = "possible corporate action (>30% day move)"
         rows.append(rec)
 
+    # One observation per issuer, event type and day 0 (D-043): FR/EN copies and a release
+    # plus its regulatory twin share the same price path, so they are not independent.
+    uniq: dict[tuple, dict] = {}
+    for r in rows:
+        k = (r["isin"], r["event_type"], r["day0"], r["direction"], r["bank_flow"])
+        uniq.setdefault(k, r)
+    rows = list(uniq.values())
+
     with open(d / "event_returns.csv", "w", newline="") as fh:
         fields = list(dict.fromkeys(k for r in rows for k in r)) if rows else ["uid"]
         w = csv.DictWriter(fh, fieldnames=fields)

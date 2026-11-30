@@ -6,55 +6,55 @@ Excess return = return vs the benchmark in each folder's benchmark.csv (equal-we
 
 | Engine | backtest_q2 | backtest_q3 | pooled |
 |---|---|---|---|
-| Capital increase | -4.1% (t -2.8, n=25) ** | -4.3% (t -3.0, n=30) ** | -4.2% (t -4.1, n=55) ** |
-| Takeover offer (any filing) | +4.0% (t +1.7, n=15) | +3.1% (t +2.5, n=26) ** | +3.4% (t +3.0, n=41) ** |
-| Large order / contract | +4.3% (t +2.0, n=23) | +1.8% (t +2.0, n=28) ** | +2.9% (t +2.7, n=51) ** |
-| Guidance raised | +4.0% (t +3.1, n=24) ** | +4.0% (t +1.7, n=23) | +4.0% (t +3.1, n=47) ** |
-| Guidance lowered | -10.9% (n=6, too few) | -19.7% (n=2, too few) | -13.1% (t -3.8, n=8) ** |
-| Results, no guidance change | +0.9% (t +1.3, n=127) | -0.6% (t -1.2, n=182) | -0.0% (t -0.1, n=309) |
-| Other news (all) | -0.0% (t -0.0, n=169) | -0.0% (t -0.1, n=220) | -0.0% (t -0.1, n=389) |
-| Promotional issuer (>= 6 news items) | +0.4% (t +0.4, n=72) | +0.4% (t +0.6, n=63) | +0.4% (t +0.7, n=135) |
-| Crossing up, bank (hedging/lending) | +2.4% (t +2.7, n=28) ** | -1.2% (t -1.0, n=34) | +0.4% (t +0.5, n=62) |
-| Crossing down, bank | +1.7% (t +1.6, n=17) | +1.6% (t +1.7, n=18) | +1.7% (t +2.4, n=35) ** |
+| Capital increase | -3.5% (t -2.5, n=24) ** | -4.8% (t -3.1, n=28) ** | -4.2% (t -4.1, n=52) ** |
+| Takeover offer (any filing) | +4.0% (t +1.7, n=15) | +3.4% (t +2.5, n=24) ** | +3.6% (t +3.0, n=39) ** |
+| Large order / contract | +3.3% (t +1.5, n=20) | +1.9% (t +2.0, n=26) ** | +2.5% (t +2.4, n=46) ** |
+| Guidance raised | +3.7% (t +2.8, n=18) ** | +2.9% (t +1.2, n=20) | +3.3% (t +2.4, n=38) ** |
+| Guidance lowered | -11.3% (n=5, too few) | -19.7% (n=2, too few) | -13.7% (n=7, too few) |
+| Results, no guidance change | +0.9% (t +1.1, n=106) | -0.6% (t -1.0, n=157) | -0.0% (t -0.0, n=263) |
+| Other news (all) | -0.1% (t -0.2, n=153) | -0.2% (t -0.4, n=211) | -0.1% (t -0.4, n=364) |
+| Promotional issuer (>= 6 news items) | -0.4% (t -0.5, n=43) | -0.2% (t -0.3, n=57) | -0.3% (t -0.5, n=100) |
+| Crossing up, bank (hedging/lending) | +0.4% (t +0.5, n=18) | -0.1% (t -0.1, n=27) | +0.1% (t +0.1, n=45) |
+| Crossing down, bank | +0.7% (t +0.7, n=14) | +1.3% (t +1.1, n=15) | +1.0% (t +1.3, n=29) |
 | Crossing up, asset manager | +1.6% (t +1.2, n=8) | -1.5% (n=5, too few) | +0.4% (t +0.3, n=13) |
-| Crossing up, strategic holder | +1.1% (t +0.9, n=15) | +0.4% (n=7, too few) | +0.9% (t +1.0, n=22) |
-| Crossing down, strategic holder | -0.1% (t -0.1, n=11) | -0.3% (n=7, too few) | -0.1% (t -0.3, n=18) |
+| Crossing up, strategic holder | +1.2% (t +0.9, n=14) | +0.4% (n=7, too few) | +0.9% (t +1.0, n=21) |
+| Crossing down, strategic holder | -0.3% (t -0.4, n=10) | -0.3% (n=7, too few) | -0.3% (t -0.6, n=17) |
 
 ## Window drift_2_5
 
 | Engine | backtest_q2 | backtest_q3 | pooled |
 |---|---|---|---|
-| Capital increase | -3.0% (t -2.2, n=25) ** | -5.1% (t -2.4, n=29) ** | -4.2% (t -3.2, n=54) ** |
-| Takeover offer (any filing) | -0.6% (t -0.8, n=15) | +1.2% (t +2.6, n=22) ** | +0.5% (t +1.1, n=37) |
-| Large order / contract | -2.2% (t -1.8, n=23) | +1.2% (t +0.5, n=26) | -0.4% (t -0.3, n=49) |
-| Guidance raised | +0.3% (t +0.3, n=24) | -0.3% (t -0.3, n=23) | -0.0% (t -0.0, n=47) |
-| Guidance lowered | +0.5% (n=7, too few) | -7.2% (n=3, too few) | -1.8% (t -1.1, n=10) |
-| Results, no guidance change | +0.1% (t +0.1, n=126) | -0.3% (t -0.5, n=175) | -0.1% (t -0.4, n=301) |
-| Other news (all) | -1.0% (t -2.4, n=169) ** | -0.7% (t -1.6, n=207) | -0.8% (t -2.7, n=376) ** |
-| Promotional issuer (>= 6 news items) | -0.8% (t -1.1, n=73) | -0.2% (t -0.2, n=59) | -0.6% (t -1.0, n=132) |
-| Crossing up, bank (hedging/lending) | +0.6% (t +0.5, n=28) | +1.2% (t +1.0, n=34) | +0.9% (t +1.1, n=62) |
-| Crossing down, bank | +1.1% (t +0.8, n=17) | +2.2% (t +1.3, n=18) | +1.7% (t +1.5, n=35) |
+| Capital increase | -3.3% (t -2.5, n=24) ** | -5.3% (t -2.3, n=27) ** | -4.4% (t -3.2, n=51) ** |
+| Takeover offer (any filing) | -0.6% (t -0.8, n=15) | +1.3% (t +2.6, n=21) ** | +0.5% (t +1.1, n=36) |
+| Large order / contract | -1.8% (t -1.2, n=20) | +1.4% (t +0.5, n=25) | -0.0% (t -0.0, n=45) |
+| Guidance raised | +0.7% (t +0.5, n=18) | -0.1% (t -0.1, n=20) | +0.3% (t +0.3, n=38) |
+| Guidance lowered | -0.0% (n=6, too few) | -7.2% (n=3, too few) | -2.4% (t -1.5, n=9) |
+| Results, no guidance change | +0.1% (t +0.2, n=105) | -0.3% (t -0.6, n=151) | -0.1% (t -0.4, n=256) |
+| Other news (all) | -0.9% (t -2.0, n=153) ** | -0.6% (t -1.4, n=197) | -0.7% (t -2.3, n=350) ** |
+| Promotional issuer (>= 6 news items) | -0.6% (t -0.7, n=43) | +0.2% (t +0.2, n=53) | -0.2% (t -0.3, n=96) |
+| Crossing up, bank (hedging/lending) | -2.2% (t -1.7, n=18) | +0.1% (t +0.1, n=27) | -0.8% (t -0.9, n=45) |
+| Crossing down, bank | +0.4% (t +0.3, n=14) | +0.5% (t +0.3, n=15) | +0.5% (t +0.4, n=29) |
 | Crossing up, asset manager | +5.5% (t +1.8, n=8) | -0.4% (n=5, too few) | +3.3% (t +1.6, n=13) |
-| Crossing up, strategic holder | +0.0% (t +0.0, n=15) | +7.9% (n=7, too few) | +2.5% (t +1.0, n=22) |
-| Crossing down, strategic holder | -0.6% (t -0.9, n=11) | +2.1% (n=7, too few) | +0.4% (t +0.5, n=18) |
+| Crossing up, strategic holder | -0.2% (t -0.1, n=14) | +7.9% (n=7, too few) | +2.5% (t +0.9, n=21) |
+| Crossing down, strategic holder | -0.7% (t -0.9, n=10) | +2.1% (n=7, too few) | +0.4% (t +0.5, n=17) |
 
 ## Window drift_2_20
 
 | Engine | backtest_q2 | backtest_q3 | pooled |
 |---|---|---|---|
-| Capital increase | +1.6% (t +0.3, n=25) | -10.4% (t -1.9, n=24) | -4.2% (t -1.1, n=49) |
-| Takeover offer (any filing) | -1.2% (t -1.9, n=15) | +1.4% (t +0.9, n=15) | +0.1% (t +0.1, n=30) |
-| Large order / contract | -4.1% (t -1.6, n=23) | +4.0% (t +0.7, n=15) | -0.9% (t -0.3, n=38) |
-| Guidance raised | -2.9% (t -1.9, n=24) | -0.2% (t -0.1, n=20) | -1.7% (t -1.2, n=44) |
-| Guidance lowered | -1.0% (n=7, too few) | -9.7% (n=3, too few) | -3.6% (t -2.0, n=10) ** |
-| Results, no guidance change | +0.1% (t +0.1, n=125) | +0.6% (t +0.6, n=151) | +0.4% (t +0.5, n=276) |
-| Other news (all) | -3.3% (t -4.1, n=168) ** | -2.5% (t -2.4, n=170) ** | -2.9% (t -4.4, n=338) ** |
-| Promotional issuer (>= 6 news items) | -4.1% (t -2.3, n=70) ** | -0.2% (t -0.1, n=46) | -2.5% (t -2.0, n=116) |
-| Crossing up, bank (hedging/lending) | -0.6% (t -0.3, n=28) | -3.1% (t -1.0, n=16) | -1.5% (t -0.9, n=44) |
-| Crossing down, bank | -1.0% (t -0.4, n=17) | -4.5% (n=6, too few) | -1.9% (t -0.9, n=23) |
+| Capital increase | +2.0% (t +0.4, n=24) | -8.3% (t -1.4, n=22) | -2.9% (t -0.8, n=46) |
+| Takeover offer (any filing) | -1.2% (t -1.9, n=15) | +1.1% (t +0.7, n=14) | -0.1% (t -0.1, n=29) |
+| Large order / contract | -4.1% (t -1.4, n=20) | +3.8% (t +0.6, n=14) | -0.8% (t -0.3, n=34) |
+| Guidance raised | -1.7% (t -0.9, n=18) | +0.7% (t +0.3, n=17) | -0.5% (t -0.3, n=35) |
+| Guidance lowered | -1.2% (n=6, too few) | -9.7% (n=3, too few) | -4.0% (t -2.1, n=9) ** |
+| Results, no guidance change | +0.7% (t +0.6, n=104) | +0.5% (t +0.5, n=128) | +0.6% (t +0.8, n=232) |
+| Other news (all) | -3.1% (t -3.5, n=152) ** | -2.6% (t -2.4, n=161) ** | -2.8% (t -4.0, n=313) ** |
+| Promotional issuer (>= 6 news items) | -5.1% (t -3.2, n=42) ** | +0.2% (t +0.1, n=41) | -2.5% (t -1.9, n=83) |
+| Crossing up, bank (hedging/lending) | -0.6% (t -0.2, n=18) | -1.1% (t -0.3, n=14) | -0.8% (t -0.4, n=32) |
+| Crossing down, bank | -0.7% (t -0.2, n=14) | -4.5% (n=6, too few) | -1.9% (t -0.8, n=20) |
 | Crossing up, asset manager | +5.6% (t +1.2, n=8) | +2.9% (n=5, too few) | +4.6% (t +1.2, n=13) |
-| Crossing up, strategic holder | -0.1% (t -0.1, n=15) | +3.4% (n=2, too few) | +0.3% (t +0.2, n=17) |
-| Crossing down, strategic holder | +0.5% (t +0.3, n=11) | +9.9% (n=4, too few) | +3.0% (t +1.5, n=15) |
+| Crossing up, strategic holder | -0.4% (t -0.3, n=14) | +3.4% (n=2, too few) | +0.1% (t +0.1, n=16) |
+| Crossing down, strategic holder | +0.6% (t +0.3, n=10) | +9.9% (n=4, too few) | +3.3% (t +1.5, n=14) |
 
-- backtest_q2: 649 events with prices; random-day control mean react_0_1 -0.0%, drift_2_5 -0.0%, drift_2_20 +0.1%
-- backtest_q3: 755 events with prices; random-day control mean react_0_1 -0.0%, drift_2_5 -0.0%, drift_2_20 +0.1%
+- backtest_q2: 562 events with prices; random-day control mean react_0_1 -0.0%, drift_2_5 -0.0%, drift_2_20 +0.1%
+- backtest_q3: 692 events with prices; random-day control mean react_0_1 -0.0%, drift_2_5 -0.0%, drift_2_20 +0.1%

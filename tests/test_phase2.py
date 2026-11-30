@@ -173,3 +173,36 @@ def test_equal_weight_benchmark():
     out = equal_weight(rows)
     assert out[0] == ("2026-06-01", 100.0)
     assert out[1] == ("2026-06-02", 102.5)
+
+
+def test_open_entry_feed_timing_buckets():
+    from blindspot.backtest.open_entry import batch_time, bucket
+
+    # batch names carry UTC time
+    assert batch_time("amf-gz_30112026_0700.tar.gz").isoformat() == "2026-11-30T07:00:00+00:00"
+    # evening release, batch at 21:00 UTC the day before: visible to the 07:42 run
+    assert (
+        bucket("2026-11-26T17:45:00+01:00", "amf-gz_26112026_2100.tar.gz", "2026-11-27")
+        == "in feed by 07:40"
+    )
+    # 07:00 Paris release, batch at 07:00 UTC = 08:00 Paris: too late for the run
+    assert (
+        bucket("2026-11-27T07:00:00+01:00", "amf-gz_27112026_0700.tar.gz", "2026-11-27")
+        == "before open, feed too late"
+    )
+    # intraday release: excluded
+    assert bucket("2026-11-27T11:00:00+01:00", "amf-gz_27112026_1300.tar.gz", "2026-11-27") is None
+
+
+def test_open_entry_measures():
+    from blindspot.backtest.open_entry import measures
+
+    dates = ["d0", "d1", "d2"]
+    series = {"d0": (10.0, 10.0), "d1": (11.0, 12.1), "d2": (12.1, 12.1)}
+    oc = {"d0": 0.0, "d1": 0.0, "d2": 0.0}
+    cc = {"d0": 0.0, "d1": 0.0, "d2": 0.0}
+    gap = {"d0": 0.0, "d1": 0.0, "d2": 0.0}
+    m = measures(series, dates, 1, oc, cc, gap)
+    assert round(m["gap_missed"], 6) == 0.1  # 10 -> 11 at the open
+    assert round(m["open_to_close_d0"], 6) == 0.1  # 11 -> 12.1
+    assert m["open_to_close_d5"] is None  # beyond the data
