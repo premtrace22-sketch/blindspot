@@ -1,0 +1,22 @@
+company: SYNERGIE SA
+isin: FR0000032658
+checked_at: '2026-12-01T00:21:39+00:00'
+website: synergie.com
+website_evidence: cited 13x in 11 filings
+ir_page: https://www.synergie.com/fr/informations-financieres/etre-actionnaire
+pages:
+  press_releases: https://www.synergie.com/fr/informations-financieres/communiques
+  reports: https://www.synergie.com/fr/informations-financieres/publications-rapports-financiers
+  presentations: https://www.synergie.com/fr/informations-financieres/presentations
+  calendar: https://www.synergie.com/fr/informations-financieres/calendrier-publication-annonces-financieres
+  governance: https://www.synergie.com/fr/le-groupe/gouvernance
+rss: []
+webcast_links:
+- https://www.youtube.com/@synergiefrance
+- https://www.youtube.com/channel/UCVeCbQj7lbAs_XjabngHs1w/feed
+platforms: []
+pdf_links_seen: 40
+needs_js: false
+notes: []
+requests: 7
+manual: {}

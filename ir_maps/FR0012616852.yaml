@@ -1,0 +1,23 @@
+company: ABIONYX PHARMA SA
+isin: FR0012616852
+checked_at: '2026-12-01T00:03:59+00:00'
+website: abionyx.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://www.abionyx.com/en/investors/shareholder-meeting
+pages:
+  press_releases: https://www.abionyx.com/en/media-en/press-releases
+  reports: https://www.abionyx.com/en/investors/regulated-information
+  presentations: https://www.abionyx.com/en/investors/investor-presentations
+  calendar: https://www.abionyx.com/en/investors/financial-calendar
+  webcasts: https://www.abionyx.com/images/video/abionyx_AG_28-novembre-2024.mp4
+  governance: https://www.abionyx.com/images/video/2026-06-30_CEST_ABIONYX_Pharma___ASSEMBLEE_GENERALE.mp4
+rss:
+- https://www.abionyx.com/en/media-en/press-releases?format=feed&type=rss
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 620
+needs_js: false
+notes: []
+requests: 8
+manual: {}

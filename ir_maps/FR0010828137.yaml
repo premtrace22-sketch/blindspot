@@ -1,0 +1,23 @@
+company: CARMILA
+isin: FR0010828137
+checked_at: '2026-12-01T00:05:48+00:00'
+website: carmila.com
+website_evidence: cited 46x in 19 filings
+ir_page: https://www.carmila.com/investisseurs
+pages:
+  press_releases: https://www.carmila.com/actualites
+  reports: https://www.carmila.com/publications
+  presentations: https://www.carmila.com/capital-markets-day
+  calendar: https://www.carmila.com/calendrier-financier
+  webcasts: https://www.carmila.com/capital-markets-day
+  governance: https://www.carmila.com/gouvernance
+rss: []
+webcast_links:
+- https://www.youtube.com/c/Carmila
+platforms:
+- investis
+pdf_links_seen: 73
+needs_js: false
+notes: []
+requests: 8
+manual: {}

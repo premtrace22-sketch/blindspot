@@ -1,0 +1,21 @@
+company: MANITOU BF
+isin: FR0000038606
+checked_at: '2026-12-01T00:51:45+00:00'
+website: manitou-group.com
+website_evidence: cited 9x in 21 filings
+ir_page: https://www.manitou-group.com/fr/investisseurs/
+pages:
+  press_releases: https://www.manitou-group.com/fr/actualites/
+  calendar: https://www.manitou-group.com/fr/investisseurs/agenda-financier/
+  shareholding: https://www.manitou-group.com/fr/investisseurs/actionnariat/
+  governance: https://www.manitou-group.com/fr/investisseurs/assemblee-generale/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCA_6nITJ8ta5b64APlSvQdg
+platforms:
+- investis
+pdf_links_seen: 1
+needs_js: false
+notes: []
+requests: 5
+manual: {}

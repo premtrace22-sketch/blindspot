@@ -1,0 +1,21 @@
+company: DBT
+isin: FR001400LO86
+checked_at: '2026-12-01T00:42:25+00:00'
+website: dbt.fr
+website_evidence: cited 9x in 9 filings
+ir_page: https://www.dbt.fr/investir/
+pages:
+  press_releases: https://www.dbt.fr/actualites/
+  reports: https://www.dbt.fr/app/uploads/2026/06/original-A4A7D0FC-965B-4C10-9EA2-14F5523AE2EA.jpeg
+  governance: https://www.dbt.fr/le-groupe-dbt-renouvelle-son-conseil-dadministration-et-accueille-nicolas-bassiere-et-raphael-robil-pour-renforcer-sa-gouvernance/
+rss:
+- https://www.dbt.fr/comments/feed/
+- https://www.dbt.fr/feed/
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 432
+needs_js: false
+notes: []
+requests: 5
+manual: {}

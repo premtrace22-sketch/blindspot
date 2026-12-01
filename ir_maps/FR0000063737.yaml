@@ -1,0 +1,27 @@
+company: AUBAY
+isin: FR0000063737
+checked_at: '2026-12-01T00:05:01+00:00'
+website: aubay.com
+website_evidence: cited 14x in 22 filings
+ir_page: https://aubay.com/investisseurs/informations-financieres/
+pages:
+  press_releases: https://aubay.com/investisseurs/communiques-financiers/#section8
+  reports: https://aubay.com/investisseurs/informations-financieres/
+  calendar: https://aubay.com/investisseurs/agenda/
+  shareholding: https://aubay.com/investisseurs/actionnariat/
+  governance: https://aubay.com/investisseurs/gouvernance/
+rss:
+- https://aubay.com/comments/feed/
+- https://aubay.com/feed/
+webcast_links:
+- https://www.youtube.com/user/aubaytv
+- https://youtu.be/KBDrRs7j4ec
+- https://youtu.be/QYWGaBtrMeU?feature=shared%20
+- https://youtu.be/tjQQPTe-8ck?si=QrxfE7XShpTukTgy
+platforms:
+- investis
+pdf_links_seen: 4
+needs_js: false
+notes: []
+requests: 7
+manual: {}

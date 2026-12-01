@@ -1,0 +1,23 @@
+company: ASSYSTEM
+isin: FR0000074148
+checked_at: '2026-12-01T00:04:42+00:00'
+website: assystem.com
+website_evidence: cited 12x in 11 filings
+ir_page: https://www.assystem.com/fr/investisseurs/
+pages:
+  press_releases: https://www.assystem.com/fr/newsroom/
+  reports: https://www.assystem.com/fr/investisseurs/information-reglementee/
+  presentations: https://www.assystem.com/fr/investisseurs/cours-de-l-action/#presentation
+  calendar: https://www.assystem.com/fr/communiques-financiers/#agenda
+  analyst_coverage: https://www.assystem.com/fr/investisseurs/cours-de-l-action/#presentation
+  governance: https://www.assystem.com/fr/investisseurs/gouvernance/
+rss: []
+webcast_links:
+- https://youtu.be/3giddmpnBvo
+platforms:
+- investis
+pdf_links_seen: 28
+needs_js: false
+notes: []
+requests: 7
+manual: {}

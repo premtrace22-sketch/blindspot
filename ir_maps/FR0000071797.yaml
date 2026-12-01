@@ -1,0 +1,19 @@
+company: INFOTEL
+isin: FR0000071797
+checked_at: '2026-12-01T00:13:10+00:00'
+website: infotel.com
+website_evidence: cited 51x in 31 filings
+ir_page: https://infotel.com/investisseurs/
+pages:
+  press_releases: https://infotel.com/actualites/
+  reports: https://infotel.com/rapports-et-documents-de-reference/
+  presentations: https://infotel.com/actualites/resultats-2025-ambitions-2030/
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 24
+needs_js: false
+notes: []
+requests: 7
+manual: {}

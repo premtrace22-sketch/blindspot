@@ -1,0 +1,17 @@
+company: THX PHARMA SACA
+isin: FR0013286259
+checked_at: '2026-12-01T00:22:22+00:00'
+website: thxpharma.com
+website_evidence: cited 27x in 21 filings
+ir_page: https://www.thxpharma.com/actionnaires
+pages: {}
+rss:
+- https://www.thxpharma.com/blog-feed.xml
+webcast_links: []
+platforms:
+- actusnews
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 3
+manual: {}

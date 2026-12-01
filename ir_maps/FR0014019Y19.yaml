@@ -1,0 +1,23 @@
+company: CAPITAL B
+isin: FR0014019Y19
+checked_at: '2026-12-01T00:41:35+00:00'
+website: cptlb.com
+website_evidence: cited 12x in 10 filings (domain does not contain the company name)
+ir_page: https://cptlb.com/investors/news-financial-information/
+pages:
+  press_releases: https://cptlb.com/investors/news-financial-information/
+  reports: https://cptlb.com/investors/news-financial-information/
+  governance: https://cptlb.com/annual-general-meeting/agm-2026/
+rss:
+- https://cptlb.com/feed/
+webcast_links:
+- https://www.youtube.com/@ALCPB
+platforms: []
+pdf_links_seen: 29
+needs_js: false
+notes:
+- 'https://cptlb.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://cptlb.com/investisseurs/''
+
+  For more'
+requests: 8
+manual: {}

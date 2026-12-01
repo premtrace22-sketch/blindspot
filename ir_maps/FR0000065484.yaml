@@ -1,0 +1,32 @@
+company: LECTRA
+isin: FR0000065484
+checked_at: '2026-12-01T00:14:43+00:00'
+website: lectra.com
+website_evidence: cited 116x in 53 filings
+ir_page: https://www.lectra.com/en/investors
+pages:
+  press_releases: https://www.lectra.com/en/investors/financial-information/financial-news
+  reports: https://www.lectra.com/en/investors/financial-information/publications/annual-financial-reports
+  presentations: https://www.lectra.com/en/investors/results-and-presentations/presentations
+  calendar: https://www.lectra.com/en/investors/financial-information/financial-calendar
+  webcasts: https://www.lectra.com/en/financial-information-meeting-02-2026
+  governance: https://www.lectra.com/en/investors/corporate-governance/code-of-corporate-governance
+rss: []
+webcast_links:
+- https://channel.royalcast.com/landingpage/lectrafr/20250425_2/
+- https://www.lectra.com/en/media/oembed?url=https%3A//youtu.be/OpMg7a-vyuA&max_width=0&max_height=0&hash=7KQ6iDUKkX7EEFXsM9FaEud_7GvEG5HNJk433px1qAM
+- https://www.lectra.com/en/q3-and-9m-2026-financial-results-webcast
+- https://www.lectra.com/sites/default/files/investors_files/Lectra%20Webcast_Q1%202026%20Financial%20results%20%281%29.pdf
+- https://www.lectra.com/sites/default/files/investors_files/Lectra%20Webcast_Q2%20H1%202026%20Financial%20results.pdf
+- https://www.lectra.com/sites/default/files/investors_files/Lectra%20Webcast_Q2%20H1%202026%20Financial%20results_0.pdf
+- https://www.lectra.com/sites/default/files/investors_files/Webcast_Q1%202026%20Financial%20results.pdf
+- https://www.youtube.com/Lectra
+- https://www.youtube.com/iframe_api
+platforms:
+- cision
+- investis
+pdf_links_seen: 71
+needs_js: false
+notes: []
+requests: 8
+manual: {}

@@ -1,0 +1,29 @@
+company: CROSSJECT
+isin: FR0011716265
+checked_at: '2026-12-01T00:42:14+00:00'
+website: crossject.com
+website_evidence: cited 2x in 10 filings
+ir_page: https://crossject.com/fr/
+pages:
+  press_releases: https://crossject.com/fr/nos-actualites/
+  reports: https://crossject.com/fr/rapport-financier/
+  presentations: https://crossject.com/fr/presentation-dentreprise/
+  calendar: https://crossject.com/fr/profil-agenda-financier-2/
+  analyst_coverage: https://crossject.com/fr/couverture-analystes/
+  governance: https://crossject.com/fr/gouvernance-2/
+  email_alerts: https://crossject.com/fr/newsletter-2/
+rss:
+- https://crossject.com/fr/feed/
+webcast_links:
+- https://crossject.com/fr/actualite-2024/replay-du-webcast-du-6-fevrier-2024-sur-la-strategie-commerciale-de-crossject/
+- https://crossject.com/fr/actualite-2024/webcast-annual-global-investment-conference-de-h-c-wainwright/
+- https://crossject.com/fr/actualite-2024/webcast-du-28-o4-2024-resultats-annuels-2023-et-strategie-de-developpement/
+- https://crossject.com/fr/actualite-2024/webcast-resultats-financiers-du-1er-semestre-2024/
+- https://www.youtube.com/channel/UC0a_enJsu3rE19iayE8dMbA
+platforms:
+- investis
+pdf_links_seen: 23
+needs_js: false
+notes: []
+requests: 7
+manual: {}

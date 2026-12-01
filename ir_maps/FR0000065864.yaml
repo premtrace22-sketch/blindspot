@@ -1,0 +1,20 @@
+company: SOGECLAIR
+isin: FR0000065864
+checked_at: '2026-12-01T00:20:39+00:00'
+website: sogeclair.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://sogeclair.com/fr/informations-reglementees/assemblee-generale-des-actionnaires
+pages:
+  press_releases: https://sogeclair.com/fr/informations-reglementees/communiques-de-presse-et-presentations-financieres
+  reports: https://sogeclair.com/fr/informations-reglementees/document-denregistrement-universel-rapports-semestriels
+  presentations: https://sogeclair.com/fr/informations-reglementees/communiques-de-presse-et-presentations-financieres
+  calendar: https://sogeclair.com/fr/sog-news/evenements
+  governance: https://sogeclair.com/fr/informations-reglementees/assemblee-generale-des-actionnaires
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 8
+manual: {}

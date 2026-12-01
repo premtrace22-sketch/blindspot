@@ -1,0 +1,22 @@
+company: WALLIX GROUP
+isin: FR0010131409
+checked_at: '2026-12-01T00:24:06+00:00'
+website: wallix.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://www.wallix.com/solutions/solutions-by-industry/finance/
+pages:
+  press_releases: https://www.wallix.com/company/newsroom/
+  reports: https://www.wallix.com/resources/research-reports/
+  calendar: https://www.wallix.com/company/events/
+  email_alerts: https://www.wallix.com/support-services/alerts/
+rss:
+- https://www.wallix.com/feed/
+webcast_links:
+- https://www.youtube.com/@wallix
+- https://www.youtube.com/c/wallix
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 6
+manual: {}

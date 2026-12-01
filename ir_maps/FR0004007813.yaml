@@ -1,0 +1,41 @@
+company: KAUFMAN & BROAD SA
+isin: FR0004007813
+checked_at: '2026-12-01T12:47:13+00:00'
+website: null
+website_evidence: cited 24x in 14 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.kaufmanbroad.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.kaufmanbroad.fr/''
+
+  For more inf'
+- 'https://kaufmanbroad.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.kaufmanbroad.fr/''
+
+  For more inf'
+- 'https://www.kaufman.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.kaufmanbroad.fr/''
+
+  For more inf'
+- 'https://kaufman.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.kaufmanbroad.fr/''
+
+  For more inf'
+- 'https://www.kaufmanbroad.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.kaufmanbroad.fr/''
+
+  For more inf'
+- 'https://kaufmanbroad.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.kaufmanbroad.fr/''
+
+  For more inf'
+- 'https://www.kaufman-broad.com/: ConnectTimeout timed out'
+- 'https://kaufman-broad.com/: ConnectTimeout timed out'
+- 'https://www.kaufman-broad.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.kaufmanbroad.fr/''
+
+  For more inf'
+- 'https://kaufman-broad.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.kaufmanbroad.fr/''
+
+  For more inf'
+- 'no verified website: review by hand'
+manual: {}

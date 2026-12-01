@@ -1,0 +1,31 @@
+company: ERAMET
+isin: FR0000131757
+checked_at: '2026-12-01T00:07:47+00:00'
+website: eramet.com
+website_evidence: cited 24x in 19 filings
+ir_page: https://www.eramet.com/en/investors/shareholders-general-meeting-2026/
+pages:
+  press_releases: https://www.eramet.com/en/medias/press-releases/
+  reports: https://www.eramet.com/en/medias/publications-and-documents/
+  presentations: https://www.eramet.com/en/news/type/investors-presentation/
+  calendar: https://www.eramet.com/en/investors/calendrier-financier/
+  shareholding: https://www.eramet.com/en/news/eramet-launches-a-c-e500-million-share-capital-increase-with-preferential-subscription-rights/
+  governance: https://www.eramet.com/en/investors/shareholders-general-meeting-2026/
+rss:
+- https://www.eramet.com/en/comments/feed/
+- https://www.eramet.com/en/feed/
+- https://www.eramet.com/en/news/type/investors-presentation/feed/
+webcast_links:
+- https://edge.media-server.com/mmc/p/qnznhomy
+- https://www.youtube.com/@erametgroup
+platforms:
+- investis
+pdf_links_seen: 25
+needs_js: false
+notes:
+- 'https://www.eramet.com/en/medias/press-releases/: HTTPStatusError Client error ''404 Not Found'' for
+  url ''https://www.eramet.com/en/medias/press-rel'
+- 'https://www.eramet.com/en/medias/publications-and-documents/: HTTPStatusError Client error ''404 Not
+  Found'' for url ''https://www.eramet.com/en/medias/publicati'
+requests: 7
+manual: {}

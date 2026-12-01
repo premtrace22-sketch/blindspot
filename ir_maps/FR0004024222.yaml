@@ -1,0 +1,23 @@
+company: INTERPARFUMS SA
+isin: FR0004024222
+checked_at: '2026-12-01T00:13:26+00:00'
+website: interparfums-finance.fr
+website_evidence: cited 10x in 12 filings
+ir_page: https://www.interparfums-finance.fr/informations-financieres/
+pages:
+  press_releases: https://www.interparfums-finance.fr/engagements-rse/actualites-rse/
+  reports: https://www.interparfums-finance.fr/informations-financieres/publications-rapports/rapports/
+  calendar: https://www.interparfums-finance.fr/informations-financieres/agenda/
+  analyst_coverage: https://www.interparfums-finance.fr/bourse/profil/#consensus
+  shareholding: https://www.interparfums-finance.fr/bourse/actionnariat/
+  governance: https://www.interparfums-finance.fr/le-groupe/gouvernance/
+rss:
+- https://www.interparfums-finance.fr/comments/feed/
+- https://www.interparfums-finance.fr/feed/
+webcast_links: []
+platforms: []
+pdf_links_seen: 21
+needs_js: false
+notes: []
+requests: 6
+manual: {}

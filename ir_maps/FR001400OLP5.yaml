@@ -1,0 +1,22 @@
+company: BIOPHYTIS
+isin: FR001400OLP5
+checked_at: '2026-12-01T00:05:32+00:00'
+website: biophytis.com
+website_evidence: cited 20x in 13 filings
+ir_page: https://www.biophytis.com/lettre-aux-actionnaires/
+pages:
+  press_releases: https://www.biophytis.com/communiques-de-presse/
+  reports: https://www.biophytis.com/posters-scientifiques-et-publications/
+  presentations: https://www.biophytis.com/presentation-institutionnelle/
+rss: []
+webcast_links:
+- https://www.biophytis.com/biophytis-organise-un-webcast-sur-les-resultats-de-l-etude-cova-de-phase-2-3-de-sarconeos-bio101/
+- https://www.biophytis.com/webcast-du-17-janvier-2024-sur-nos-ambitions-avec-ruvembri-dans-les-infections-virales-respiratoires/
+platforms:
+- cision
+- investis
+pdf_links_seen: 52
+needs_js: false
+notes: []
+requests: 6
+manual: {}

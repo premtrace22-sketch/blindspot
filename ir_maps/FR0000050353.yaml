@@ -1,0 +1,23 @@
+company: LISI
+isin: FR0000050353
+checked_at: '2026-12-01T00:14:59+00:00'
+website: lisi-group.com
+website_evidence: cited 3x in 9 filings
+ir_page: https://www.lisi-group.com/fr/lettres-aux-actionnaires.html
+pages:
+  press_releases: https://www.lisi-group.com/fr/communiques-de-presse.html
+  reports: https://www.lisi-group.com/fr/rapport-integre-deu.html
+  presentations: https://www.lisi-group.com/fr/index.html
+  calendar: https://www.lisi-group.com/fr/agenda.html
+  webcasts: https://www.lisi-group.com/fr/index.html
+  shareholding: https://www.lisi-group.com/fr/information-reglementee.html
+  governance: https://www.lisi-group.com/fr/gouvernance.html
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 452
+needs_js: false
+notes: []
+requests: 8
+manual: {}

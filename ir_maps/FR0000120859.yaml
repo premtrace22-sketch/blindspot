@@ -1,0 +1,28 @@
+company: IMERYS SA
+isin: FR0000120859
+checked_at: '2026-12-01T12:46:46+00:00'
+website: null
+website_evidence: no website in filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.imerys.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.imerys.com/''
+
+  For more informat'
+- 'https://imerys.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.imerys.com/''
+
+  For more informat'
+- 'https://www.imerys.fr/: ConnectError (''“*.dnsmadeeasy.com” certificate name does not match input'',)'
+- 'https://imerys.fr/: ConnectError (''“*.dnsmadeeasy.com” certificate name does not match input'',)'
+- 'https://www.groupe-imerys.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-imerys.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.imerys-group.com/: ConnectError (''“*.dnsmadeeasy.com” certificate name does not match
+  input'',)'
+- 'https://imerys-group.com/: ConnectError (''“*.dnsmadeeasy.com” certificate name does not match input'',)'
+- 'no verified website: review by hand'
+manual: {}

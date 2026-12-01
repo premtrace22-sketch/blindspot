@@ -1,0 +1,23 @@
+company: DEKUPLE
+isin: FR0000062978
+checked_at: '2026-12-01T00:06:56+00:00'
+website: dekuple.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://investor.dekuple.com/
+pages:
+  press_releases: https://investor.dekuple.com/investisseurs/actualites-documents-presentations/
+  presentations: https://investor.dekuple.com/investisseurs/actualites-documents-presentations/
+  calendar: https://dekuple.com/expertise/event/
+  governance: https://dekuple.com/gouvernance/
+  email_alerts: https://investor.dekuple.com/#alert
+rss: []
+webcast_links:
+- http://www.youtube.com/channel/UCzpAYPsSoHnd-mMleYgLHMg
+- https://www.youtube.com/channel/UCeDmpnt6n0bnnJGGvpoqaOw
+platforms:
+- investis
+pdf_links_seen: 543
+needs_js: false
+notes: []
+requests: 8
+manual: {}

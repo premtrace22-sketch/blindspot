@@ -217,3 +217,87 @@ def test_self_tender_detection():
     assert not is_self_tender("NORTH ATLANTIC ENERGIES", parent)
     assert not is_self_tender("LUMIBIRD", [{"offer": {"offeror": "Thales"}}])
     assert not is_self_tender("LUMIBIRD", [{"offer": None}])
+
+
+def test_ir_website_scoring_prefers_company_domain():
+    from blindspot.sources.ir.websites import registrable, score_domains
+
+    texts = [
+        "Contacts presse: www.communications.group. Plus d'informations sur www.figeac-aero.com",
+        "www.figeac-aero.com - investisseurs: invest.figeac-aero.com; www.actusnews.com",
+        "Agence: communications.group",
+    ]
+    ranked = score_domains("FIGEAC-AERO", texts)
+    assert ranked[0][0] == "figeac-aero.com"
+    assert all("actusnews" not in d for d, *_ in ranked)
+    assert registrable("invest.quadient.com") == "quadient.com"
+
+
+def test_ir_link_scoring_whole_words():
+    from blindspot.sources.ir.mapper import has_word, link_score, parse
+
+    assert has_word("finance", "espace finance")
+    assert not has_word("finance", "financement libyen")
+    assert has_word("shareholder", "our shareholders")
+    html = (
+        "<html><title>Acme SA</title><a href='/investisseurs/'>Investisseurs</a>"
+        "<a href='/news/financement-libyen'>Financement</a><a href='mailto:x@y.z'>m</a></html>"
+    )
+    p = parse(html, "https://www.acme.fr/")
+    assert ("https://www.acme.fr/investisseurs/", "Investisseurs") in p.links
+    assert all(not u.startswith("mailto") for u, _ in p.links)
+    words = ("investisseur", "finance")
+    assert link_score("https://www.acme.fr/investisseurs/", "Investisseurs", words) >= 3
+    assert link_score("https://www.acme.fr/news/financement-libyen", "Financement", words) == 0
+
+
+def test_ir_guesses_and_strict_name_check():
+    from blindspot.sources.ir.mapper import guesses, names_company_strictly, parse
+
+    g = guesses("FIGEAC-AERO")
+    assert "figeac-aero.com" in g and "figeacaero.com" in g
+    hi = parse("<title>HighCo - activation marketing</title>", "https://highco.com/")
+    assert names_company_strictly(hi, "HIGH CO")
+    other = parse("<title>Drones et loisirs</title>", "https://tonner.com/")
+    assert not names_company_strictly(other, "TONNER DRONES")  # both tokens must be in title
+    # a guessed site passing the name check must still show an IR page (map_company)
+
+
+def test_find_ir_uses_finance_host_and_link_text():
+    from blindspot.sources.ir.mapper import find_ir, parse
+
+    class FakeSite:
+        def __init__(self, domain):
+            self.domain = domain
+
+        def fetch(self, url):
+            return None
+
+    home = parse("<a href='/fr/p/12'>Finance</a>", "https://www.acme.fr/")
+    assert (
+        find_ir(FakeSite("acme.fr"), "https://www.acme.fr/", home, [])
+        == "https://www.acme.fr/fr/p/12"
+    )
+    fin = parse("<a href='/x'>x</a>", "https://www.boironfinance.fr/")
+    assert find_ir(FakeSite("boironfinance.fr"), "https://www.boironfinance.fr/", fin, []) == (
+        "https://www.boironfinance.fr/"
+    )
+    assert (
+        find_ir(
+            FakeSite("vente-unique.com"),
+            "https://www.vente-unique.com/",
+            fin,
+            ["bourse.vente-unique.com"],
+        )
+        == "https://bourse.vente-unique.com/"
+    )
+
+
+def test_http_no_retry_on_unknown_host():
+    import httpx
+
+    from blindspot.sources.http import _transient
+
+    assert not _transient(httpx.ConnectError("[Errno 8] nodename nor servname provided"))
+    assert _transient(httpx.ConnectError("[Errno 54] Connection reset by peer"))
+    assert _transient(httpx.ReadTimeout("timed out"))

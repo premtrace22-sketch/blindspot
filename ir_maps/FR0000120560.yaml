@@ -1,0 +1,23 @@
+company: QUADIENT SA
+isin: FR0000120560
+checked_at: '2026-12-01T00:18:33+00:00'
+website: quadient.com
+website_evidence: cited 82x in 53 filings
+ir_page: https://invest.quadient.com/
+pages:
+  press_releases: https://invest.quadient.com/fr/newsroom
+  reports: https://invest.quadient.com/fr/publications
+  calendar: https://invest.quadient.com/fr/agenda
+  webcasts: https://edge.media-server.com/mmc/p/tmbzeq2w/
+  shareholding: https://invest.quadient.com/fr/actionnariat
+  governance: https://invest.quadient.com/fr/assemblees-generales
+rss: []
+webcast_links:
+- https://edge.media-server.com/mmc/p/tmbzeq2w/
+- https://www.youtube.com/c/Quadient
+platforms: []
+pdf_links_seen: 4
+needs_js: false
+notes: []
+requests: 7
+manual: {}

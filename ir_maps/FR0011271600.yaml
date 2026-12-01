@@ -1,0 +1,17 @@
+company: FERMENTALG
+isin: FR0011271600
+checked_at: '2026-12-01T00:08:34+00:00'
+website: fermentalg.com
+website_evidence: cited 2x in 2 filings
+ir_page: https://www.fermentalg.com/investors
+pages:
+  press_releases: https://www.fermentalg.com/news-insights
+rss: []
+webcast_links: []
+platforms:
+- actusnews
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 4
+manual: {}

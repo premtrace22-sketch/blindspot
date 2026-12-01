@@ -1,0 +1,22 @@
+company: GUERBET
+isin: FR0000032526
+checked_at: '2026-12-01T00:11:00+00:00'
+website: guerbet.com
+website_evidence: cited 4x in 3 filings
+ir_page: https://www.guerbet.com/investors
+pages:
+  press_releases: https://www.guerbet.com/news/revenue-30-september-2026
+  reports: https://www.guerbet.com/investors/presentations-reports-regulated-information
+  presentations: https://www.guerbet.com/investors/presentations-reports-regulated-information
+  calendar: https://www.guerbet.com/agenda
+  webcasts: https://guerbet.engagestream.euronext.com/assemblee-generale-2026/register
+  governance: https://www.guerbet.com/our-group/corporate-governance
+rss: []
+webcast_links:
+- https://www.youtube.com/user/guerbetgroup
+platforms: []
+pdf_links_seen: 8
+needs_js: false
+notes: []
+requests: 7
+manual: {}

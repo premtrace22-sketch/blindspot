@@ -1,0 +1,20 @@
+company: BASSAC SA
+isin: FR0004023208
+checked_at: '2026-12-01T00:41:13+00:00'
+website: bassac.fr
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://bassac.fr/cours
+pages:
+  press_releases: https://bassac.fr/rapports
+  reports: https://bassac.fr/rapports
+  shareholding: https://bassac.fr/actionnariat
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 22
+needs_js: false
+notes:
+- 'https://www.bassac.com/: ConnectError [Errno 61] Connection refused'
+- 'https://bassac.com/: ConnectError [Errno 61] Connection refused'
+requests: 6
+manual: {}

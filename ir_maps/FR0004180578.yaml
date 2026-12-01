@@ -1,0 +1,35 @@
+company: SWORD GROUP
+isin: FR0004180578
+checked_at: '2026-12-01T12:54:59+00:00'
+website: null
+website_evidence: cited 17x in 10 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.sword-group.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.sword-group.com/''
+
+  For more inf'
+- 'https://sword-group.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''http://www.sword-group.com/''
+
+  For more info'
+- 'https://www.sword.com/: HTTPStatusError Client error ''429 Too Many Requests'' for url ''https://www.sword.com/''
+
+  For more i'
+- 'https://sword.com/: HTTPStatusError Client error ''429 Too Many Requests'' for url ''https://sword.com/''
+
+  For more infor'
+- 'https://www.sword.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.sword-group.com/''
+
+  For more inf'
+- 'https://sword.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.sword-group.com/''
+
+  For more inf'
+- 'https://www.groupe-sword.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-sword.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

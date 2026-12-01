@@ -1,0 +1,20 @@
+company: OPMOBILITY
+isin: FR0000124570
+checked_at: '2026-12-01T00:17:36+00:00'
+website: opmobility.com
+website_evidence: cited 22x in 23 filings
+ir_page: https://www.opmobility.com/en/finance/individual-shareholders/
+pages:
+  press_releases: https://www.opmobility.com/en/media/press-releases/
+  reports: https://www.opmobility.com/wp-content/uploads/documents/opmobility-integrated-report-2025-en/
+  calendar: https://www.opmobility.com/en/media/events/
+  governance: https://www.opmobility.com/en/group/governance/
+rss: []
+webcast_links:
+- https://youtube.com/@OPmobilityGroup
+platforms: []
+pdf_links_seen: 4
+needs_js: false
+notes: []
+requests: 6
+manual: {}

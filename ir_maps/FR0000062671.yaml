@@ -1,0 +1,19 @@
+company: EXAIL TECHNOLOGIES
+isin: FR0000062671
+checked_at: '2026-12-01T00:08:06+00:00'
+website: exail-technologies.com
+website_evidence: cited 20x in 42 filings
+ir_page: https://www.exail-technologies.com/shareholders/
+pages:
+  press_releases: https://www.exail-technologies.com/news/
+  reports: https://www.exail-technologies.com/informations/
+  calendar: https://www.exail-technologies.com/agenda-presentations/
+  governance: https://www.exail-technologies.com/governance/
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 7
+needs_js: false
+notes: []
+requests: 6
+manual: {}

@@ -1,0 +1,23 @@
+company: FLEURY MICHON SA
+isin: FR0000074759
+checked_at: '2026-12-01T12:44:44+00:00'
+website: null
+website_evidence: no website in filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.fleurymichon.com/: ConnectTimeout timed out'
+- 'https://fleurymichon.com/: ConnectTimeout timed out'
+- 'https://www.fleury-michon.com/: ConnectTimeout timed out'
+- 'https://fleury-michon.com/: ConnectTimeout timed out'
+- 'https://www.fleury-michon.fr/: ConnectTimeout timed out'
+- 'https://fleury-michon.fr/: ConnectTimeout timed out'
+- 'https://www.groupe-fleury.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-fleury.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

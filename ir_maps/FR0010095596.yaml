@@ -1,0 +1,19 @@
+company: VALERIO TX
+isin: FR0010095596
+checked_at: '2026-12-01T12:55:48+00:00'
+website: null
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.valeriotherapeutics.com/: ConnectError (''“*.dynadot.com” certificate name does not match
+  input'',)'
+- 'https://valeriotherapeutics.com/: ConnectTimeout timed out'
+- 'valerio.com (weak evidence: name not in domain, or a guess) has no investor-relations page: probably
+  not the corporate site; review by hand'
+manual: {}

@@ -1,0 +1,22 @@
+company: ATON SA
+isin: FR0004153930
+checked_at: '2026-12-01T00:04:48+00:00'
+website: aton-group.com
+website_evidence: cited 8x in 7 filings
+ir_page: https://www.aton-group.com/shareholder-webinar/
+pages:
+  press_releases: https://www.aton-group.com/insights-news/
+  calendar: https://www.aton-group.com/insights-news/events/
+rss:
+- https://www.aton-group.com/comments/feed/
+- https://www.aton-group.com/feed/
+- https://www.aton-group.com/insights-news/events/feed/
+- https://www.aton-group.com/shareholder-webinar/feed/
+webcast_links:
+- https://www.youtube.com/watch?v=QOtWeVH8fBU
+platforms: []
+pdf_links_seen: 1
+needs_js: false
+notes: []
+requests: 5
+manual: {}

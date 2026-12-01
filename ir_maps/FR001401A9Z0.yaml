@@ -1,0 +1,22 @@
+company: SENSORION SA
+isin: FR001401A9Z0
+checked_at: '2026-12-01T00:20:02+00:00'
+website: sensorion.com
+website_evidence: cited 6x in 6 filings
+ir_page: https://www.sensorion.com/investisseurs/
+pages:
+  press_releases: https://www.sensorion.com/investisseurs/#onglet_2
+  reports: https://www.sensorion.com/investisseurs/#onglet_4
+  presentations: https://www.sensorion.com/investisseurs/#onglet_1
+  calendar: https://www.sensorion.com/investisseurs/#onglet_3
+  webcasts: https://sensorion-en.engagestream.euronext.com/sens-601-program-day
+  governance: https://www.sensorion.com/investisseurs/#onglet_5
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 6
+needs_js: false
+notes: []
+requests: 7
+manual: {}

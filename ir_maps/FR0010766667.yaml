@@ -1,0 +1,20 @@
+company: VENTE-UNIQUE.COM SA
+isin: FR0010766667
+checked_at: '2026-12-01T00:23:29+00:00'
+website: vente-unique.com
+website_evidence: cited 27x in 12 filings
+ir_page: https://bourse.vente-unique.com/fr/societe
+pages:
+  press_releases: https://bourse.vente-unique.com/fr/document-communique
+  reports: https://bourse.vente-unique.com/fr/document-communique
+  governance: https://bourse.vente-unique.com/fr/assemblee-generale
+  email_alerts: https://www.actusnews.com/clients/abonnement/VENTEUNIQUECOM
+rss: []
+webcast_links: []
+platforms:
+- actusnews
+pdf_links_seen: 56
+needs_js: false
+notes: []
+requests: 6
+manual: {}

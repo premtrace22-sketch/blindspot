@@ -1,0 +1,21 @@
+company: ABC ARBITRAGE
+isin: FR0004040608
+checked_at: '2026-12-01T00:03:59+00:00'
+website: abc-arbitrage.com
+website_evidence: cited 15x in 12 filings
+ir_page: https://www.abc-arbitrage.com/shareholders/
+pages:
+  press_releases: https://www.abc-arbitrage.com/september-22-20262026-interim-results/
+  reports: https://www.abc-arbitrage.com/publications/
+  calendar: https://www.abc-arbitrage.com/calendar/
+  shareholding: https://www.abc-arbitrage.com/shareholders/
+  governance: https://www.abc-arbitrage.com/corporate-governance-2/chief-executive-officers-and-board-members/
+rss:
+- https://www.abc-arbitrage.com/september-22-20262026-interim-results/feed/
+webcast_links: []
+platforms: []
+pdf_links_seen: 10
+needs_js: false
+notes: []
+requests: 6
+manual: {}

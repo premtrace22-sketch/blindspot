@@ -1,0 +1,22 @@
+company: ELECTRICITE DE STRASBOURG-RG
+isin: FR0000035719
+checked_at: '2026-12-01T00:07:22+00:00'
+website: eem-group.com
+website_evidence: cited 6x in 8 filings (domain does not contain the company name)
+ir_page: https://www.eem-group.com/espace-investisseurs/la-bourse
+pages:
+  press_releases: https://www.eem-group.com/espace-investisseurs/communiques-de-presse/
+  reports: https://www.eem-group.com/espace-investisseurs/rapports-financiers/
+  calendar: https://www.eem-group.com/espace-investisseurs/agenda-financier/
+  shareholding: https://www.eem-group.com/images/content/espace-investisseurs/la-bourse/eem-la-bourse-repartition-du-capital.png
+  governance: https://www.eem-group.com/gouvernance
+rss: []
+webcast_links: []
+platforms:
+- actusnews
+- investis
+pdf_links_seen: 10
+needs_js: false
+notes: []
+requests: 6
+manual: {}

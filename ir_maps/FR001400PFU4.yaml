@@ -1,0 +1,31 @@
+company: PLANISWARE SA
+isin: FR001400PFU4
+checked_at: '2026-12-01T00:18:07+00:00'
+website: planisware.com
+website_evidence: cited 13x in 18 filings
+ir_page: https://planisware.com/investors/investor-relations
+pages:
+  press_releases: https://planisware.com/investors/publication-events#finres
+  reports: https://planisware.com/investors/regulated-information#regdoc
+  presentations: https://planisware.com/investors/regulated-information#roadshow
+  calendar: https://planisware.com/investors/publication-events#fincal
+  webcasts: https://edge.media-server.com/mmc/p/fh42i2av
+  analyst_coverage: https://planisware.com/analyst-recognition
+  governance: https://planisware.com/investors/2026-annual-general-meeting
+  email_alerts: https://planisware.com/streamline
+rss: []
+webcast_links:
+- https://edge.media-server.com/mmc/p/2bwan8wj
+- https://edge.media-server.com/mmc/p/eb4q8fb4
+- https://edge.media-server.com/mmc/p/fh42i2av
+- https://edge.media-server.com/mmc/p/nt44xjbp
+- https://planisware.com/media/oembed?url=https%3A//vimeo.com/705786295&max_width=0&max_height=0&hash=NdjAei8o0uwg07mZoWbxlgjIG4JIzoSDMXnu_5xBFQU
+- https://player.vimeo.com/video/1200098619?title=0&byline=0&portrait=0&transparent=1
+- https://www.youtube.com/c/Planisware
+platforms:
+- investis
+pdf_links_seen: 135
+needs_js: false
+notes: []
+requests: 8
+manual: {}

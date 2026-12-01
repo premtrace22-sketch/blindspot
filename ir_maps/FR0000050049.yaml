@@ -1,0 +1,20 @@
+company: VIEL ET COMPAGNIE
+isin: FR0000050049
+checked_at: '2026-12-01T00:23:50+00:00'
+website: viel.com
+website_evidence: cited 6x in 5 filings
+ir_page: https://www.viel.com/espace-actionnaires/
+pages:
+  reports: https://www.viel.com/publications/
+  calendar: https://www.viel.com/publications/agenda-financier/
+  governance: https://www.viel.com/espace-actionnaires/assemblee-generale/
+rss:
+- https://www.viel.com/feed/
+webcast_links: []
+platforms:
+- tradingview
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 5
+manual: {}

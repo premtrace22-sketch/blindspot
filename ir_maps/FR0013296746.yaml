@@ -1,0 +1,30 @@
+company: ADVICENNE
+isin: FR0013296746
+checked_at: '2026-12-01T12:43:09+00:00'
+website: advicenne.com
+website_evidence: cited 6x in 5 filings
+ir_page: null
+pages:
+  press_releases: https://advicenne.com/fr/investisseurs/communiques-de-presse/
+  reports: https://advicenne.com/wp-content/uploads/2025/04/PR_ADVIC_URD-FY24.docx
+  presentations: https://advicenne.com/investors/events-presentations/
+  calendar: https://advicenne.com/wp-content/uploads/2023/12/CP_ADVIC_-financial-calendar-2024.docx
+  analyst_coverage: https://advicenne.com/investors/analyst-coverage/
+rss:
+- https://advicenne.com/comments/feed/
+- https://advicenne.com/feed/
+webcast_links: []
+platforms:
+- cision
+- investis
+pdf_links_seen: 144
+needs_js: false
+notes:
+- 'https://advicenne.com/investors/: HTTPStatusError Server error ''503 Service Unavailable'' for url
+  ''https://advicenne.com/investors/'
+- 'https://advicenne.com/fr/investisseurs/communiques-de-presse/: HTTPStatusError Server error ''503 Service
+  Unavailable'' for url ''https://advicenne.com/fr/investi'
+- 'https://advicenne.com/investors/events-presentations/: HTTPStatusError Server error ''503 Service Unavailable''
+  for url ''https://advicenne.com/investors/'
+requests: 19
+manual: {}

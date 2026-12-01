@@ -1,0 +1,26 @@
+company: DBV TECHNOLOGIES SA
+isin: FR0010417345
+checked_at: '2026-12-01T00:06:48+00:00'
+website: dbv-technologies.com
+website_evidence: cited 28x in 60 filings
+ir_page: https://dbv-technologies.com/press_releases/dbv-technologies-to-participate-in-upcoming-november-investor-conferences/
+pages:
+  press_releases: https://dbv-technologies.com/press_releases/dbv-technologies-to-participate-in-upcoming-november-investor-conferences/#content
+  reports: https://dbv-technologies.com/our-science/scientific-publications-and-presentations/
+  presentations: https://dbv-technologies.com/our-science/scientific-publications-and-presentations/
+  calendar: https://dbv-technologies.com/investor-overview/events/
+  governance: https://dbv-technologies.com/investor-overview/events/annual-general-meetings/
+rss:
+- https://dbv-technologies.com/comments/feed/
+- https://dbv-technologies.com/feed/
+webcast_links:
+- https://event.summitcast.com/view/44hp2DVKg4qChWJ2ijomvj/guest_book?session_id=nFjWwthWPv5SeXqM69BCwc
+- https://event.summitcast.com/view/CsEGTu3FNuLKibW4oW2xmU/guest_book?session_id=DwV2Gk8rB6nX2DGjZ3fVBd
+- https://event.summitcast.com/view/oVDtKqmPn2tPc7VV7WsLAC/guest_book?session_id=QEfmiAjnVzL3u8nBKrm3Pb
+platforms:
+- globenewswire
+pdf_links_seen: 14
+needs_js: false
+notes: []
+requests: 8
+manual: {}

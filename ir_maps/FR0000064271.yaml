@@ -1,0 +1,22 @@
+company: STEF
+isin: FR0000064271
+checked_at: '2026-12-01T00:21:16+00:00'
+website: stef.com
+website_evidence: cited 7x in 6 filings
+ir_page: https://www.stef.com/corporate/en/finance/financial-results
+pages:
+  press_releases: https://www.stef.com/united-kingdom/newsroom
+  reports: https://www.stef.com/corporate/en/finance/reports-and-publications
+  calendar: https://www.stef.com/corporate/en/finance/financial-calendar
+  shareholding: https://www.stef.com/corporate/en/our-csr-commitments/our-commitments-our-teams/employee-shareholding
+  governance: https://www.stef.com/corporate/en/our-group/governance
+rss: []
+webcast_links:
+- https://www.youtube.com/@STEFgroup
+- https://www.youtube.com/embed/9SWHSGx1zn0?controls=0&autoplay=1&playlist=9SWHSGx1zn0&mute=1&loop=1&playlist=9SWHSGx1zn0&playsinline=1
+platforms: []
+pdf_links_seen: 32
+needs_js: false
+notes: []
+requests: 6
+manual: {}

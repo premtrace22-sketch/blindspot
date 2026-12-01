@@ -1,0 +1,19 @@
+company: THERACLION
+isin: FR0010120402
+checked_at: '2026-12-01T00:59:54+00:00'
+website: theraclion.com
+website_evidence: cited 4x in 4 filings
+ir_page: https://www.theraclion.com/investors/#shareholders
+pages:
+  press_releases: https://www.theraclion.com/investors/#press-releases
+  reports: https://www.theraclion.com/investors/#financial
+  calendar: https://www.theraclion.com/investors/#events
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 199
+needs_js: false
+notes: []
+requests: 6
+manual: {}

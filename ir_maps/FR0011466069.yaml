@@ -1,0 +1,25 @@
+company: EKINOPS
+isin: FR0011466069
+checked_at: '2026-12-01T00:07:17+00:00'
+website: ekinops.com
+website_evidence: cited 16x in 15 filings
+ir_page: https://www.ekinops.com/company/shareholders
+pages:
+  press_releases: https://www.ekinops.com/news
+  reports: https://myconnect.ekinops.com/
+  calendar: https://www.ekinops.com/events
+rss:
+- https://www.ekinops.com/comments/feed
+- https://www.ekinops.com/feed
+webcast_links:
+- https://player.vimeo.com/video/1087107033?color&autopause=0&loop=0&muted=0&title=0&portrait=0&byline=0#t=
+- https://player.vimeo.com/video/1150317442?color&autopause=0&loop=0&muted=0&title=0&portrait=0&byline=0#t=
+- https://player.vimeo.com/video/1199332892?color&autopause=0&loop=0&muted=0&title=0&portrait=0&byline=0#t=
+- https://www.youtube.com/@ekinops
+platforms:
+- investis
+pdf_links_seen: 345
+needs_js: false
+notes: []
+requests: 7
+manual: {}

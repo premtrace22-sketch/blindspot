@@ -1,0 +1,19 @@
+company: LIGHTON SAS
+isin: FR0013230950
+checked_at: '2026-12-01T00:14:47+00:00'
+website: lighton.ai
+website_evidence: cited 31x in 33 filings
+ir_page: https://www.lighton.ai/investors
+pages:
+  press_releases: https://www.lighton.ai/investors/press-releases
+  reports: https://www.lighton.ai/investors/regulated-information
+  governance: https://www.lighton.ai/investors#governance
+rss:
+- https://lighton.ai/investors/feed.xml
+webcast_links: []
+platforms: []
+pdf_links_seen: 53
+needs_js: false
+notes: []
+requests: 5
+manual: {}

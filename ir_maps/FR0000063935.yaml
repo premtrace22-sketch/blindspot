@@ -1,0 +1,24 @@
+company: BONDUELLE SCA
+isin: FR0000063935
+checked_at: '2026-12-01T00:05:38+00:00'
+website: bonduelle.com
+website_evidence: cited 38x in 12 filings
+ir_page: https://www.bonduelle.com/fr/investisseurs/actionnaires/
+pages:
+  press_releases: https://www.bonduelle.com/fr/relations-medias/communiques-de-presse/
+  reports: https://www.bonduelle.com/fr/rapport-rse-2025-2026/
+  calendar: https://www.bonduelle.com/fr/relations-medias/evenements/
+  analyst_coverage: https://www.bonduelle.com/fr/investisseurs/actionnaires/analystes-financiers/
+  shareholding: https://www.bonduelle.com/fr/investisseurs/actionnaires/composition-actionnariat/
+  governance: https://www.bonduelle.com/fr/groupe/gouvernance/
+rss: []
+webcast_links:
+- https://www.youtube.com/embed/Ugg7egkAfr4?si=IOns6JMBQ7SV6ldB
+- https://www.youtube.com/user/GroupeBonduelle
+platforms:
+- investis
+pdf_links_seen: 18
+needs_js: false
+notes: []
+requests: 6
+manual: {}

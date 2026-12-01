@@ -1,0 +1,22 @@
+company: POXEL SA
+isin: FR0012432516
+checked_at: '2026-12-01T00:18:15+00:00'
+website: poxelpharma.com
+website_evidence: cited 7x in 10 filings
+ir_page: https://www.poxelpharma.com/en_us/investors
+pages:
+  press_releases: https://www.poxelpharma.com/en_us/news-media/press-releases
+  reports: https://www.poxelpharma.com/en_us/scientific-approach/publications
+  presentations: https://www.poxelpharma.com/en_us/pipeline/publications-scientific-presentations
+  calendar: https://www.poxelpharma.com/en_us/investors/shareholder-information/financial-calendar
+  shareholding: https://www.poxelpharma.com/en_us/investors/shareholder-information/shareholder-structure
+  governance: https://www.poxelpharma.com/en_us/investors/shareholder-information/annual-general-meeting-documents
+  email_alerts: https://www.poxelpharma.com/en_us/investors/news-events/email-alerts
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 36
+needs_js: false
+notes: []
+requests: 7
+manual: {}

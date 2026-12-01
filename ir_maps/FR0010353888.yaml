@@ -1,0 +1,20 @@
+company: MGI DIGITAL GRAPHIC TECHNOLO
+isin: FR0010353888
+checked_at: '2026-12-01T00:16:04+00:00'
+website: mgi-fr.com
+website_evidence: cited 1x in 1 filings
+ir_page: https://mgi-fr.com/societe/investisseurs/
+pages:
+  press_releases: https://mgi-fr.com/actualites/communiques/
+  calendar: https://mgi-fr.com/actualites/agenda/
+rss:
+- https://mgi-fr.com/comments/feed/
+- https://mgi-fr.com/feed/
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 6
+manual: {}

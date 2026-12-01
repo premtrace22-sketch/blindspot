@@ -1,0 +1,18 @@
+company: ARTMARKET.COM
+isin: FR0000074783
+checked_at: '2026-12-01T00:04:36+00:00'
+website: artmarket.com
+website_evidence: cited 10x in 1 filings
+ir_page: https://www.artmarket.com/press-investors/
+pages:
+  press_releases: https://serveur.serveur.com/artmarket/press-release/en/
+  reports: https://serveur.serveur.com/artmarket/information-reglementee/
+rss: []
+webcast_links: []
+platforms:
+- actusnews
+pdf_links_seen: 2
+needs_js: false
+notes: []
+requests: 3
+manual: {}

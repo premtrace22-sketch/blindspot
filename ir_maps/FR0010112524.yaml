@@ -1,0 +1,33 @@
+company: NEXITY
+isin: FR0010112524
+checked_at: '2026-12-01T12:52:08+00:00'
+website: null
+website_evidence: cited 14x in 15 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.nexity.group/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.nexity.group/''
+
+  For more inform'
+- 'https://nexity.group/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://nexity.group/''
+
+  For more informatio'
+- 'https://www.nexity.com/: ConnectError [Errno 61] Connection refused'
+- 'https://nexity.com/: ConnectError [Errno 61] Connection refused'
+- 'https://www.nexity.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.nexity.fr/''
+
+  For more informati'
+- 'https://nexity.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://nexity.fr/''
+
+  For more information c'
+- 'https://www.groupe-nexity.com/: ConnectTimeout timed out'
+- 'https://groupe-nexity.com/: ConnectTimeout timed out'
+- 'https://www.nexity-group.com/: ConnectTimeout timed out'
+- 'https://nexity-group.com/: ConnectTimeout timed out'
+- 'no verified website: review by hand'
+manual: {}

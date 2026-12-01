@@ -1,0 +1,32 @@
+company: ALTEN SA
+isin: FR0000071946
+checked_at: '2026-12-01T00:04:17+00:00'
+website: alten.com
+website_evidence: cited 22x in 39 filings
+ir_page: https://www.alten.com/investors/
+pages:
+  press_releases: https://www.alten.com/newsroom/
+  reports: https://www.alten.com/newsroom/publications/
+  presentations: https://www.alten.com/#altens-presentation
+  calendar: https://www.alten.com/investors/#agenda-financier
+  webcasts: https://www.alten.com/wp-content/uploads/2026/07/Audio-Conference-EN-Alten28072026.mp3
+  analyst_coverage: https://www.alten.com/services/amoa-business-analyst/
+  governance: https://www.alten.com/investors/#gouvernance
+rss:
+- https://www.alten.com/comments/feed/
+- https://www.alten.com/feed/
+webcast_links:
+- https://player.vimeo.com/video/1187677348
+- https://player.vimeo.com/video/1187730910
+- https://player.vimeo.com/video/1234321435?share=copy
+- https://player.vimeo.com/video/1241202612?share=copy
+- https://player.vimeo.com/video/1241207971?share=copy
+- https://vimeo.com/altengroup/q22026results?share=copy&fl=sv&fe=ci
+- https://www.youtube.com/user/altenfrance
+platforms:
+- investis
+pdf_links_seen: 46
+needs_js: false
+notes: []
+requests: 8
+manual: {}

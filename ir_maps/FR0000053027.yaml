@@ -1,0 +1,22 @@
+company: AKWEL
+isin: FR0000053027
+checked_at: '2026-12-01T00:04:12+00:00'
+website: akwel-automotive.com
+website_evidence: cited 4x in 2 filings
+ir_page: https://akwel-automotive.com/finance/investisseurs/
+pages:
+  press_releases: https://akwel-automotive.com/actualites/
+  reports: https://akwel-automotive.com/wp-content/uploads/2026/04/AKWEL_Rapport_annuel_2025_ESEF.zip
+  calendar: https://akwel-automotive.com/finance/agenda/
+  governance: https://akwel-automotive.com/groupe/gouvernance/
+  email_alerts: https://akwel-automotive.com/engagements/procedure-dalerte/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCKvVm2AaPnjpAArPCUfROQQ
+platforms:
+- investis
+pdf_links_seen: 71
+needs_js: false
+notes: []
+requests: 7
+manual: {}

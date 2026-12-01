@@ -1,0 +1,28 @@
+company: DELFINGEN
+isin: FR0000054132
+checked_at: '2026-12-01T00:42:32+00:00'
+website: delfingen.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://delfingen.com/en/publications/
+pages:
+  press_releases: https://delfingen.com/les-actualites/
+  reports: https://delfingen.com/en/publications/
+  calendar: https://delfingen.com/agenda/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCYo5HyvIHYogx0kII9sAUsQ
+- https://www.youtube.com/watch?v=Bj1V_PpAfus
+- https://www.youtube.com/watch?v=ylTSbX78gF4&list=PLbwPZzg7zgXwfEE-jxWnYACqEBexKxpr7
+platforms:
+- investis
+pdf_links_seen: 97
+needs_js: false
+notes:
+- 'https://delfingen.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://delfingen.com/investisseurs/''
+
+  For '
+- 'https://delfingen.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://delfingen.com/investors/''
+
+  For more'
+requests: 10
+manual: {}

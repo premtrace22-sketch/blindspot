@@ -1,0 +1,26 @@
+company: VICAT
+isin: FR0000031775
+checked_at: '2026-12-01T00:23:44+00:00'
+website: vicat.com
+website_evidence: cited 2x in 11 filings
+ir_page: https://www.vicat.com/investisseurs/actionnaires
+pages:
+  press_releases: https://www.vicat.com/investisseurs/actualites
+  presentations: https://www.vicat.com/investisseurs/communiques-presentations-financieres
+  calendar: https://www.vicat.com/accueil-investisseurs#agenda-financier
+  webcasts: https://www.vicat.com/actualites/invitation-conference-telephonique-chiffre-daffaires-du-3eme-trimestre-2026
+  analyst_coverage: https://www.vicat.com/analystes-et-consensus
+  shareholding: https://www.vicat.com/investisseurs/actionnaires#structure-actionnariat
+  governance: https://www.vicat.com/investisseurs/gouvernance
+  email_alerts: https://www.vicat.com/a-propos-de-nous/vision/lancer-une-alerte
+rss: []
+webcast_links:
+- https://www.vicat.com/sites/default/files/2026-10/20261026_Webcast_invitation_Chiffre%20d%27affaires%20T3%202026_Vicat.pdf
+- https://www.youtube.com/VicatGroupe/
+platforms:
+- investis
+pdf_links_seen: 154
+needs_js: false
+notes: []
+requests: 7
+manual: {}

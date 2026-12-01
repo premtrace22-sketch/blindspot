@@ -1,0 +1,39 @@
+company: REMY COINTREAU
+isin: FR0000130395
+checked_at: '2026-12-01T00:56:19+00:00'
+website: remy-cointreau.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://www.remy-cointreau.com/fr/finance/
+pages:
+  press_releases: https://news.remy-cointreau.com/fr/?lang=fra
+  reports: https://www.remy-cointreau.com/fr/finance/publications/
+  calendar: https://www.remy-cointreau.com/fr/finance/agenda/
+  analyst_coverage: https://www.remy-cointreau.com/fr/finance/couverture-analystes/
+rss:
+- https://news.remy-cointreau.com/feed/
+webcast_links:
+- https://edge.media-server.com/mmc/p/5nrabfiv/
+- https://edge.media-server.com/mmc/p/kods3cof
+- https://register-conf.media-server.com/register/BI481957313a45410f9afef002c3589044
+- https://www.youtube.com/channel/UCB5nx7QbNu2OLNn5LqbfyBQ/featured
+- https://www.youtube.com/embed/DBmulKhXPQM?autoplay=1&mute=1
+platforms:
+- cision
+pdf_links_seen: 68
+needs_js: false
+notes:
+- 'https://www.cointreau.com/: HTTPStatusError Client error ''429 Too Many Requests'' for url ''https://www.cointreau.com/''
+
+  For mo'
+- 'https://cointreau.com/: HTTPStatusError Client error ''429 Too Many Requests'' for url ''https://cointreau.com/''
+
+  For more i'
+- 'https://www.remy.com/: ConnectError [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)'
+- 'https://remy.com/: ConnectError [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)'
+- 'https://www.remy.fr/: ConnectError [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)'
+- 'https://remy.fr/: ConnectError [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)'
+- 'https://www.remycointreau.com/: ConnectError [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name
+  (_ssl.c:1011)'
+- 'https://remycointreau.com/: ConnectError [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)'
+requests: 17
+manual: {}

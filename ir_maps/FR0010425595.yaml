@@ -1,0 +1,33 @@
+company: CELLECTIS
+isin: FR0010425595
+checked_at: '2026-12-01T00:06:14+00:00'
+website: cellectis.com
+website_evidence: cited 22x in 22 filings
+ir_page: https://www.cellectis.com/en/investors/shareholders-meetings/
+pages:
+  press_releases: https://www.cellectis.com/en/investors/shareholders-meetings/
+  reports: https://www.cellectis.com/en/investors/shareholders-meetings/
+  presentations: https://www.cellectis.com/en/investors/shareholders-meetings/
+  calendar: https://www.cellectis.com/en/investors/events-and-webcasts/
+  webcasts: https://www.cellectis.com/en/press/cellectis-to-host-conference-call-and-webcast-on-september-14-to-provide-a-business-update/
+  shareholding: https://www.cellectis.com/en/investors/voting-rights-share-capital/
+  governance: https://www.cellectis.com/en/investors/shareholders-meetings/
+  email_alerts: https://www.cellectis.com/en/investors/shareholders-meetings/#modal-subscribe
+rss: []
+webcast_links:
+- https://viavid.webcasts.com/starthere.jsp?ei=1747993&tp_key=8aa72cea7f
+- https://viavid.webcasts.com/starthere.jsp?ei=1775356&tp_key=7d1d05c480
+- https://viavid.webcasts.com/starthere.jsp?ei=1775361&tp_key=2968b7b0ca
+- https://viavid.webcasts.com/starthere.jsp?ei=1780016&tp_key=925efa50d7
+- https://www.cellectis.com/en/investors/events-and-webcasts/
+- https://www.cellectis.com/en/press/cellectis-to-host-conference-call-and-webcast-on-september-14-to-provide-a-business-update/
+- https://www.cellectis.com/fr/investisseurs/evenements-webcasts/
+- https://www.cellectis.com/fr/presse/cellectis-organise-une-conference-telephonique-et-un-webcast-le-14-septembre-pour-presenter-un-point-dactivite/
+platforms:
+- euroland
+- investis
+pdf_links_seen: 13
+needs_js: false
+notes: []
+requests: 8
+manual: {}

@@ -1,0 +1,16 @@
+company: L.D.C. SA
+isin: FR001400SF56
+checked_at: '2026-12-01T12:48:29+00:00'
+website: null
+website_evidence: cited 4x in 9 filings (domain does not contain the company name)
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- ldc.fr (from filings) does not name the company on its home page
+- 'no verified website: review by hand'
+manual: {}

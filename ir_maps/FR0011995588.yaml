@@ -1,0 +1,23 @@
+company: VOLTALIA SA- REGR
+isin: FR0011995588
+checked_at: '2026-12-01T12:56:21+00:00'
+website: null
+website_evidence: cited 14x in 19 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.voltalia.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.voltalia.com/''
+
+  For more inform'
+- 'https://voltalia.com/: ConnectTimeout timed out'
+- 'https://www.groupe-voltalia.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-voltalia.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.voltalia-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://voltalia-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

@@ -1,0 +1,21 @@
+company: LUMIBIRD
+isin: FR0000038242
+checked_at: '2026-12-01T00:15:11+00:00'
+website: lumibird.com
+website_evidence: cited 20x in 20 filings
+ir_page: https://www.lumibird.com/finance-laction-lumibird/
+pages:
+  press_releases: https://www.lumibird.com/actualites/
+  calendar: https://www.lumibird.com/finance-agenda/
+  analyst_coverage: https://www.lumibird.com/finance-consensus-analystes/
+rss:
+- https://www.lumibird.com/comments/feed/
+- https://www.lumibird.com/feed/
+webcast_links: []
+platforms:
+- lumibird
+pdf_links_seen: 2
+needs_js: false
+notes: []
+requests: 5
+manual: {}

@@ -1,0 +1,30 @@
+company: STIF SA
+isin: FR001400MDW2
+checked_at: '2026-12-01T12:54:32+00:00'
+website: stifnet.com
+website_evidence: cited 5x in 11 filings
+ir_page: null
+pages:
+  press_releases: https://www.stifnet.com/actualites/
+  reports: https://www.stifnet.com/documentations/
+rss:
+- https://www.stifnet.com/feed/
+webcast_links:
+- https://www.youtube.com/channel/UC-SJ1k4jjc1uQxBY1lxDdBw
+platforms:
+- euroland
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://www.stifnet.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.stifnet.com/investisseurs/''
+
+  Fo'
+- 'https://www.stifnet.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.stifnet.com/investors/''
+
+  For mo'
+- 'https://www.stifnet.com/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.stifnet.com/finance/''
+
+  For more'
+requests: 8
+manual: {}

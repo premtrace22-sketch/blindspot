@@ -1,0 +1,19 @@
+company: BOIRON SA
+isin: FR0000061129
+checked_at: '2026-12-01T00:41:26+00:00'
+website: boironfinance.fr
+website_evidence: cited 5x in 8 filings
+ir_page: https://www.boironfinance.fr/
+pages:
+  press_releases: https://www.boironfinance.fr/communiques
+  reports: https://www.boironfinance.fr/files/zip/Rapport Financier Annuel 2025.zip
+  calendar: https://www.boironfinance.fr/files/Autres communiqués/Calendrier prévisionnel des prochaines
+    publications et évènements 2027
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 6
+needs_js: false
+notes: []
+requests: 5
+manual: {}

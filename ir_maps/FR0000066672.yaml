@@ -1,0 +1,22 @@
+company: GL EVENTS
+isin: FR0000066672
+checked_at: '2026-12-01T00:10:16+00:00'
+website: gl-events.com
+website_evidence: cited 6x in 12 filings
+ir_page: https://www.gl-events.com/fr/relation-investisseurs
+pages:
+  press_releases: https://www.gl-events.com/fr/actualites-0#News
+  reports: https://www.gl-events.com/fr/relation-investisseurs#Reportsandpublications
+  presentations: https://www.gl-events.com/fr/venues#Presentation
+  calendar: https://www.gl-events.com/fr/agenda
+  governance: https://www.gl-events.com/fr/groupe#Governance
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCG8psj_PNhvRwHlMq7uh6ug
+platforms:
+- investis
+pdf_links_seen: 8
+needs_js: false
+notes: []
+requests: 7
+manual: {}

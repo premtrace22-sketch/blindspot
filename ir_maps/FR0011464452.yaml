@@ -1,0 +1,24 @@
+company: SPINEGUARD SA
+isin: FR0011464452
+checked_at: '2026-12-01T00:21:03+00:00'
+website: spineguard.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://www.spineguard.com/investors/investor-contact/
+pages:
+  press_releases: https://www.spineguard.com/newsroom/press-releases/
+  reports: https://www.spineguard.com/investors/documentation/
+  calendar: https://www.spineguard.com/events/
+rss:
+- https://www.spineguard.com/comments/feed/
+- https://www.spineguard.com/feed/
+- https://www.spineguard.com/newsroom/press-releases/feed/
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 166
+needs_js: false
+notes:
+- 'https://www.spineguard.fr/: ConnectError [Errno 61] Connection refused'
+- 'https://spineguard.fr/: ConnectError [Errno 61] Connection refused'
+requests: 6
+manual: {}

@@ -1,0 +1,20 @@
+company: IDI
+isin: FR0000051393
+checked_at: '2026-12-01T00:48:12+00:00'
+website: idi.fr
+website_evidence: cited 1x in 1 filings
+ir_page: https://www.idi.fr/investisseurs
+pages:
+  reports: https://www.idi.fr/fr/investisseurs/information-reglementee
+  calendar: https://www.idi.fr/fr/investisseurs/agenda
+  governance: https://www.idi.fr/fr/le-groupe-idi/gouvernance
+rss: []
+webcast_links: []
+platforms:
+- investis
+- labrador
+pdf_links_seen: 946
+needs_js: false
+notes: []
+requests: 6
+manual: {}

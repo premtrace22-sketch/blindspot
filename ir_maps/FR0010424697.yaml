@@ -1,0 +1,27 @@
+company: ETHERO
+isin: FR0010424697
+checked_at: '2026-12-01T12:44:07+00:00'
+website: null
+website_evidence: 'weak: entreparticuliers.com cited 1x, name not in domain'
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.ethero.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.ethero.com/''
+
+  For more informat'
+- 'https://ethero.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://ethero.com/''
+
+  For more information '
+- 'https://www.ethero.fr/: ConnectError [Errno 61] Connection refused'
+- 'https://ethero.fr/: ConnectError [Errno 61] Connection refused'
+- 'https://www.groupe-ethero.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-ethero.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.ethero-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://ethero-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

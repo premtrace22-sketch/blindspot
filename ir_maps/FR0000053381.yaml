@@ -1,0 +1,17 @@
+company: DERICHEBOURG
+isin: FR0000053381
+checked_at: '2026-12-01T12:43:40+00:00'
+website: derichebourg.com
+website_evidence: cited 13x in 13 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'derichebourg.com: home page did not show the name (cookie wall or script)'
+- no investor-relations link found on the home page
+requests: 6
+manual: {}

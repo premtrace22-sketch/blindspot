@@ -1,0 +1,32 @@
+company: THERMADOR GROUPE
+isin: FR0013333432
+checked_at: '2026-12-01T00:22:19+00:00'
+website: thermador-groupe.fr
+website_evidence: cited 5x in 24 filings
+ir_page: https://www.thermador-groupe.fr/evenement/reunion-des-actionnaires-a-paris-2027/
+pages:
+  press_releases: https://www.thermador-groupe.fr/groupe/communiques-de-presse/
+  reports: https://www.thermador-groupe.fr/evenement/publication-du-chiffre-daffaires-annuel-2026/
+  presentations: https://www.thermador-groupe.fr/evenement/analystes-et-investisseurs-presentation-des-resultats-annuels-2026/
+  calendar: https://www.thermador-groupe.fr/nos-evenements/
+  webcasts: https://www.thermador-groupe.fr/diapositives-et-presentations/
+  analyst_coverage: https://www.thermador-groupe.fr/evenement/analystes-et-investisseurs-presentation-des-resultats-annuels-2026/
+  governance: https://www.thermador-groupe.fr/gouvernance/
+  email_alerts: https://www.thermador-groupe.fr/sinscrire-a-la-newsletter/
+rss:
+- https://www.thermador-groupe.fr/comments/feed/
+- https://www.thermador-groupe.fr/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCdAPIQ_mFXxYos13mq_CgpQ
+- https://www.youtube.com/watch?v=ixRhvyeXmaE
+- https://youtu.be/8jRKZLf8cUk?si=UTDSuc8T1UKpUa3L
+- https://youtu.be/GtORhtxOR_A?si=Sb-u6ES1OAGbJPfq
+- https://youtu.be/tuY1bDUR_Bw
+- https://youtu.be/v98JMsbe9TI?si=NX9YYvtIWBP04bQi
+platforms:
+- investis
+pdf_links_seen: 6
+needs_js: false
+notes: []
+requests: 8
+manual: {}

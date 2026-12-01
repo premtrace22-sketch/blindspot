@@ -1,0 +1,27 @@
+company: LE SLIP FRANCAIS SA
+isin: FR0014018Y10
+checked_at: '2026-12-01T12:48:49+00:00'
+website: leslipfrancais.fr
+website_evidence: cited 4x in 4 filings
+ir_page: null
+pages:
+  calendar: https://www.leslipfrancais.fr/pages/calendrier
+  email_alerts: https://www.leslipfrancais.fr/pages/inscription-newsletter
+rss: []
+webcast_links: []
+platforms:
+- wcm
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://www.leslipfrancais.fr/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url
+  ''https://www.leslipfrancais.fr/investisseur'
+- 'https://www.leslipfrancais.fr/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.leslipfrancais.fr/investors/''
+
+  '
+- 'https://www.leslipfrancais.fr/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.leslipfrancais.fr/finance/''
+
+  Fo'
+requests: 7
+manual: {}

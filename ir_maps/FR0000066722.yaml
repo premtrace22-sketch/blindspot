@@ -1,0 +1,17 @@
+company: GUILLEMOT CORPORATION
+isin: FR0000066722
+checked_at: '2026-12-01T00:46:14+00:00'
+website: guillemot.com
+website_evidence: cited 8x in 9 filings
+ir_page: https://www.guillemot.com/
+pages:
+  reports: https://www.guillemot.com/2026/09/24/rapport-financier-semestriel-au-30-juin-2026/
+  webcasts: https://www.hercules.com/
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 1
+needs_js: false
+notes: []
+requests: 3
+manual: {}

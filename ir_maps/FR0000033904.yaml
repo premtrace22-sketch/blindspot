@@ -1,0 +1,25 @@
+company: JACQUET METALS SA
+isin: FR0000033904
+checked_at: '2026-12-01T00:48:38+00:00'
+website: jacquetmetals.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://www.jacquetmetals.com/
+pages:
+  press_releases: https://www.jacquetmetals.com/category/actualites/
+  reports: https://www.jacquetmetals.com/rapports/
+  presentations: https://www.jacquetmetals.com/presentations/
+  calendar: https://www.jacquetmetals.com/agenda-financier/
+  shareholding: https://www.jacquetmetals.com/actionnariat/
+  governance: https://www.jacquetmetals.com/
+  email_alerts: https://www.jacquetmetals.com/index.php/recevoir-les-communiques/
+rss:
+- https://www.jacquetmetals.com/category/actualites/feed/
+- https://www.jacquetmetals.com/comments/feed/
+- https://www.jacquetmetals.com/feed/
+webcast_links: []
+platforms: []
+pdf_links_seen: 156
+needs_js: false
+notes: []
+requests: 10
+manual: {}

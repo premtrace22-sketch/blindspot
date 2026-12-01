@@ -1,0 +1,39 @@
+company: WENDEL
+isin: FR0000121204
+checked_at: '2026-12-01T00:24:21+00:00'
+website: wendelgroup.com
+website_evidence: cited 26x in 32 filings
+ir_page: https://www.wendelgroup.com/espace-investisseurs/investor-days/
+pages:
+  press_releases: https://www.wendelgroup.com/espace-presse/
+  reports: https://www.wendelgroup.com/espace-investisseurs/publications/
+  presentations: https://www.wendelgroup.com/espace-investisseurs/investor-days/
+  calendar: https://www.wendelgroup.com/espace-investisseurs/agenda-financier/
+  webcasts: https://www.wendelgroup.com/espace-investisseurs/investor-days/
+  analyst_coverage: https://www.wendelgroup.com/espace-investisseurs/couverture-analystes/
+  shareholding: https://www.wendelgroup.com/a-propos/actionnariat/
+  governance: https://www.wendelgroup.com/a-propos/gouvernance/
+  email_alerts: https://mailchi.mp/wendelgroup.com/9vlyr6e9jj
+rss:
+- https://www.wendelgroup.com/comments/feed/
+- https://www.wendelgroup.com/feed/
+webcast_links:
+- https://edge.media-server.com/mmc/p/975rrwnp/
+- https://edge.media-server.com/mmc/p/cobs4jmp
+- https://edge.media-server.com/mmc/p/d9ixssqq/lan/fr
+- https://edge.media-server.com/mmc/p/fodrv3fu/lan/fr
+- https://edge.media-server.com/mmc/p/kqogtnbf
+- https://vimeo.com/894167537/219a0f0390?share=copy
+- https://vimeo.com/894170528/fd8741cc66?share=copy
+- https://www.ihstowers.com/support-and-info/media/press-releases/2022/ihs-towers-announces-carbon-reduction-roadmap-webcast-and-confer
+- https://www.youtube.com/user/GroupeWendel
+- https://www.youtube.com/watch?v=-CbBiUws29E
+platforms:
+- cision
+- globenewswire
+- investis
+pdf_links_seen: 898
+needs_js: false
+notes: []
+requests: 8
+manual: {}

@@ -1,0 +1,19 @@
+company: ARVERNE GROUP SA
+isin: FR001400JWR8
+checked_at: '2026-12-01T12:43:09+00:00'
+website: null
+website_evidence: no website in filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.groupe-arverne.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-arverne.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.arverne-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://arverne-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

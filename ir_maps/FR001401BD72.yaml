@@ -1,0 +1,16 @@
+company: N4 GROUP SACA
+isin: FR001401BD72
+checked_at: '2026-12-01T12:52:03+00:00'
+website: null
+website_evidence: cited 4x in 4 filings (domain does not contain the company name)
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- n4-group.com (from filings) does not name the company on its home page
+- 'no verified website: review by hand'
+manual: {}

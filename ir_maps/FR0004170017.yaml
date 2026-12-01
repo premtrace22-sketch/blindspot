@@ -1,0 +1,22 @@
+company: LNA SANTE
+isin: FR0004170017
+checked_at: '2026-12-01T00:15:04+00:00'
+website: lna-sante.com
+website_evidence: cited 13x in 13 filings
+ir_page: https://www.lna-sante.com/finance/
+pages:
+  press_releases: https://www.lna-sante.com/actualites/
+  reports: https://www.lna-sante.com/finance/informations-financieres/
+  shareholding: https://www.lna-sante.com/finance/actionnaires-ou-actionnariat/dividende/
+  governance: https://www.lna-sante.com/finance/assemblee-generale/
+rss:
+- https://www.lna-sante.com/feed/
+webcast_links:
+- https://www.youtube.com/@lnasante4025
+platforms:
+- investis
+pdf_links_seen: 726
+needs_js: false
+notes: []
+requests: 5
+manual: {}

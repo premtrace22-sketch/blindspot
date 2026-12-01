@@ -39,6 +39,10 @@ scripts/run python -m blindspot.daily                       # collect -> classif
 scripts/run python -m blindspot.backtest.event_study        # Q3 event study vs random-day control
 scripts/run python -m blindspot.situations.detect --events backtest   # situations board
 scripts/run python -m blindspot.situations.brief --manual <csv>       # Analyst + Red-team briefs
+scripts/run python -m blindspot.backtest.compare --dirs backtest_q2 backtest_q3   # quarters side by side
+scripts/run python -m blindspot.backtest.offers                       # offer deal table + base rates
+scripts/run python -m blindspot.sources.ir.mapper [--only-gaps]       # IR map -> ir_maps/*.yaml
+scripts/run python -m blindspot.sources.ir.report                     # docs/IR_MAP.md coverage
 ```
 
 ## Architecture map

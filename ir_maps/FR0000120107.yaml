@@ -1,0 +1,23 @@
+company: SAVENCIA SA
+isin: FR0000120107
+checked_at: '2026-12-01T00:19:18+00:00'
+website: savencia.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://savencia.com/informations-financieres/
+pages:
+  press_releases: https://savencia.com/communiques/
+  reports: https://savencia.com/informations-financieres/
+  calendar: https://savencia.com/agenda/
+  governance: https://savencia.com/assemblee-generale-2/
+  email_alerts: https://savencia.com/ligne_alerte_savencia/
+rss:
+- https://savencia.com/feed/
+webcast_links:
+- https://player.vimeo.com/video/1230856609?dnt=1&app_id=122963
+platforms:
+- cision
+pdf_links_seen: 225
+needs_js: false
+notes: []
+requests: 7
+manual: {}

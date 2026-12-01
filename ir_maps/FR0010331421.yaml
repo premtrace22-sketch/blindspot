@@ -1,0 +1,28 @@
+company: INNATE PHARMA SA
+isin: FR0010331421
+checked_at: '2026-12-01T00:13:19+00:00'
+website: innate-pharma.com
+website_evidence: cited 47x in 40 filings
+ir_page: https://investors.innate-pharma.com/English/investors/resources/investor-email-alerts/default.aspx
+pages:
+  press_releases: https://www.innate-pharma.com/media/all-press-releases
+  reports: https://www.innate-pharma.com/science/publications-presentations
+  presentations: https://www.innate-pharma.com/science/publications-presentations
+  calendar: https://www.innate-pharma.com/media/all-press-releases/innate-pharma-releases-its-2027-financial-calendar
+  webcasts: https://lifescievents.com/event/inz37gy/
+  analyst_coverage: https://investors.innate-pharma.com/English/investors/stock-info/analyst-coverage/default.aspx
+  governance: https://investors.innate-pharma.com/English/investors/governance/governance-documents/default.aspx
+  email_alerts: https://investors.innate-pharma.com/English/investors/resources/investor-email-alerts/default.aspx
+rss: []
+webcast_links:
+- https://www.innate-pharma.com/media/all-press-releases/innate-pharma-host-conference-call-and-webcast-september-17-first-half-2026-financial-results-and-business-update
+- https://www.q4inc.com/Powered-by-Q4/
+platforms:
+- investis
+- q4cdn
+- q4inc
+pdf_links_seen: 110
+needs_js: false
+notes: []
+requests: 8
+manual: {}

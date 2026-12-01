@@ -1,0 +1,24 @@
+company: LOUIS HACHETTE GROUP
+isin: FR001400TL40
+checked_at: '2026-12-01T00:15:08+00:00'
+website: louishachettegroup.com
+website_evidence: cited 6x in 8 filings
+ir_page: https://www.louishachettegroup.com/actionnaires-individuels/
+pages:
+  press_releases: https://www.louishachettegroup.com/communiques-de-presse-lhg/franck-godin-nomme-president-de-lagardere-publicite-news/
+  reports: https://www.louishachettegroup.com/rapports-annuels-2/
+  presentations: https://www.louishachettegroup.com/resultats-et-presentations-lhg/
+  calendar: https://www.louishachettegroup.com/agenda-financier/
+  analyst_coverage: https://www.louishachettegroup.com/couverture-analystes/
+  governance: https://www.louishachettegroup.com/gouvernance-lhg/
+rss:
+- https://www.louishachettegroup.com/comments/feed/
+- https://www.louishachettegroup.com/feed/
+webcast_links:
+- https://edge.media-server.com/mmc/p/idb2ggrt/
+platforms: []
+pdf_links_seen: 10
+needs_js: false
+notes: []
+requests: 7
+manual: {}

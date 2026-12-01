@@ -1,0 +1,23 @@
+company: ARCHOS
+isin: FR001400KO61
+checked_at: '2026-12-01T00:04:28+00:00'
+website: archos.com
+website_evidence: cited 5x in 5 filings
+ir_page: https://www.archos.com/investisseurs/
+pages:
+  reports: https://www.archos.com/informations-financieres/
+rss:
+- https://www.archos.com/comments/feed/
+- https://www.archos.com/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCI6zpM3dYvzMlwYtLJtKdOw
+- https://www.youtube.com/embed/V2nsydN5fx8?pip=1&playsinline=1
+- https://youtu.be/Mo2KNdH2TOg
+platforms:
+- boursorama
+- investis
+pdf_links_seen: 13
+needs_js: false
+notes: []
+requests: 4
+manual: {}

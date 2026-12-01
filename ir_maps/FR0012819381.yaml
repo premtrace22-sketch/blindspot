@@ -1,0 +1,31 @@
+company: GROUPE GUILLIN
+isin: FR0012819381
+checked_at: '2026-12-01T12:46:12+00:00'
+website: null
+website_evidence: cited 2x in 5 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.groupeguillin.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.groupeguillin.com/''
+
+  For more i'
+- 'https://groupeguillin.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://groupeguillin.com/''
+
+  For more infor'
+- 'https://www.guillin.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.guillin.fr/''
+
+  For more informat'
+- 'https://guillin.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://guillin.fr/''
+
+  For more information '
+- 'https://www.groupe-guillin.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-guillin.com/: ConnectTimeout timed out'
+- 'https://www.guillin-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://guillin-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

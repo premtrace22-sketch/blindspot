@@ -1,0 +1,38 @@
+company: EUROBIO-SCIENTIFIC
+isin: FR0013240934
+checked_at: '2026-12-01T12:44:10+00:00'
+website: null
+website_evidence: cited 10x in 10 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.eurobio-scientific.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.eurobio-scientific.com/''
+
+  For m'
+- 'https://eurobio-scientific.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://eurobio-scientific.com/''
+
+  For more '
+- 'https://www.eurobio.com/: ConnectTimeout timed out'
+- 'https://eurobio.com/: ConnectTimeout timed out'
+- 'https://www.eurobio.fr/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://eurobio.fr/: ConnectError [Errno 61] Connection refused'
+- 'https://www.eurobioscientific.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.eurobioscientific.com/''
+
+  For mo'
+- 'https://eurobioscientific.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://eurobioscientific.com/''
+
+  For more i'
+- 'https://www.eurobio-scientific.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.eurobio-scientific.fr/''
+
+  For mo'
+- 'https://eurobio-scientific.fr/: ConnectError [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal
+  error (_ssl.c:1011)'
+- 'https://www.groupe-eurobio.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-eurobio.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

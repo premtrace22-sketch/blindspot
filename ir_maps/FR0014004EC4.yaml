@@ -1,0 +1,22 @@
+company: PRECIA
+isin: FR0014004EC4
+checked_at: '2026-12-01T00:18:19+00:00'
+website: preciamolen.com
+website_evidence: cited 3x in 5 filings
+ir_page: https://www.preciamolen.com/en/investors
+pages:
+  press_releases: https://www.preciamolen.com/en/press-news
+  calendar: https://www.preciamolen.com/en/investors/financial-agenda
+  shareholding: https://www.preciamolen.com/en/investors/shareholding
+  governance: https://www.preciamolen.com/en/investors/corporate-governance
+rss: []
+webcast_links:
+- https://www.youtube.com/@PRECIAMOLENGroup/featured
+platforms:
+- cision
+- investis
+pdf_links_seen: 9
+needs_js: false
+notes: []
+requests: 5
+manual: {}

@@ -1,0 +1,24 @@
+company: BENETEAU
+isin: FR0000035164
+checked_at: '2026-12-01T00:05:26+00:00'
+website: beneteau-group.com
+website_evidence: cited 2x in 29 filings
+ir_page: https://finances.beneteau-group.com/accueil
+pages:
+  press_releases: https://finances.beneteau-group.com/accueil
+  reports: https://finances.beneteau-group.com/information-reglementee-3
+  calendar: https://finances.beneteau-group.com/information-reglementee-3#events_w3
+  shareholding: https://finances.beneteau-group.com/action
+  governance: https://www.beneteau-group.com/gouvernance/
+rss:
+- https://www.beneteau-group.com/feed/
+webcast_links:
+- https://www.youtube.com/@GroupeBeneteauChannel
+- https://www.youtube.com/channel/UCm6tOI-e9H_3GEtOkzUIVEg
+platforms:
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 7
+manual: {}

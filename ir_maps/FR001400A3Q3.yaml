@@ -1,0 +1,24 @@
+company: ICAPE HOLDING SA
+isin: FR001400A3Q3
+checked_at: '2026-12-01T00:12:53+00:00'
+website: icape-group.com
+website_evidence: cited 10x in 6 filings
+ir_page: https://www.icape-group.com/investors/
+pages:
+  press_releases: https://www.icape-group.com/press-releases/
+  reports: https://www.icape-group.com/documentation/
+  calendar: https://www.icape-group.com/trade-shows-and-events/
+  email_alerts: https://www-2.icape-group.com/newsletter
+rss:
+- https://www.icape-group.com/comments/feed/
+- https://www.icape-group.com/feed/
+webcast_links:
+- https://www.youtube.com/@icapegroup8483
+platforms:
+- euroland
+- investis
+pdf_links_seen: 3
+needs_js: false
+notes: []
+requests: 6
+manual: {}

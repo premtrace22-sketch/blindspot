@@ -1,0 +1,32 @@
+company: IPSOS
+isin: FR0000073298
+checked_at: '2026-12-01T00:13:41+00:00'
+website: ipsos.com
+website_evidence: cited 139x in 60 filings
+ir_page: https://www.ipsos.com/en/journee-investisseurs
+pages:
+  press_releases: https://www.ipsos.com/en/communiques-de-presse
+  reports: https://www.ipsos.com/en/regulated-informations/fr
+  presentations: https://www.ipsos.com/en/investor-day
+  calendar: https://www.ipsos.com/en/calendar
+  webcasts: https://www.ipsos.com/en/insights-hub?type=events_replay&topic=
+  governance: https://www.ipsos.com/en/governance
+  email_alerts: https://www.ipsos.com/en/our-alert-system
+rss: []
+webcast_links:
+- https://channel.royalcast.com/ipsos-en/#!/ipsos-en/20191107_1
+- https://channel.royalcast.com/ipsos-en/#!/ipsos-en/20220614_1
+- https://channel.royalcast.com/landingpage/ipsos-en/20220614_1/
+- https://channel.royalcast.com/landingpage/ipsos-en/20230614_1/
+- https://channel.royalcast.com/webcast/ipsos-en/20181107_1/
+- https://edge.media-server.com/mmc/p/uiuinzaf/
+- https://www.youtube.com/channel/UCkxEJvIUNWsjZvmB09yxU4A
+platforms:
+- cision
+- euroland
+- investis
+pdf_links_seen: 119
+needs_js: false
+notes: []
+requests: 8
+manual: {}

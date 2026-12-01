@@ -1,0 +1,21 @@
+company: HOPIUM SA
+isin: FR0014010QE1
+checked_at: '2026-12-01T00:48:04+00:00'
+website: hopium.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://www.hopium.com/carnet-de-lactionnaire
+pages:
+  press_releases: https://www.hopium.com/communiques-de-presse
+  reports: https://www.hopium.com/rapports-financiers
+  presentations: https://www.hopium.com/presentations
+rss: []
+webcast_links:
+- https://player.vimeo.com/api/player.js
+- https://player.vimeo.com/video/1037381471?h=7274fb262b&badge=0&autoplay=1&autopause=0&controls=1&loop=1&muted=1&player_id=0&app_id=58479
+platforms:
+- cision
+pdf_links_seen: 111
+needs_js: false
+notes: []
+requests: 6
+manual: {}

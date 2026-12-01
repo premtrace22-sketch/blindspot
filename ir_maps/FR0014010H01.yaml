@@ -1,0 +1,25 @@
+company: SEMCO TECHNOLOGIES SAS
+isin: FR0014010H01
+checked_at: '2026-12-01T12:53:26+00:00'
+website: semco-tech.com
+website_evidence: cited 20x in 21 filings
+ir_page: null
+pages:
+  press_releases: https://www.semco-tech.com/blog/
+  email_alerts: https://fr.surveymonkey.com/r/8CTNFR7?survey_format=CLASSIC&lang=en
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://www.semco-tech.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.semco-tech.com/investisseurs/'''
+- 'https://www.semco-tech.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.semco-tech.com/investors/''
+
+  For'
+- 'https://www.semco-tech.com/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.semco-tech.com/finance/''
+
+  For m'
+requests: 7
+manual: {}

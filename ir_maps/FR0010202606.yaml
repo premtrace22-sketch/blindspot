@@ -1,0 +1,21 @@
+company: SIDETRADE
+isin: FR0010202606
+checked_at: '2026-12-01T00:20:20+00:00'
+website: sidetrade.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://www.sidetrade.com/company/investors/
+pages:
+  press_releases: https://www.sidetrade.com/news/initiation-of-coverage-by-oddo-bhf/
+  reports: https://www.sidetrade.com/news/yearly-report-on-the-sidetrade-liquidity-contract-for-2018-2/
+  calendar: https://www.sidetrade.com/news/financial-calendar-2026/
+  analyst_coverage: https://www.sidetrade.com/news/midcap-partners-initiates-coverage-of-sidetrade/
+rss: []
+webcast_links:
+- https://www.youtube.com/user/SIDETRADE92/featured
+platforms:
+- investis
+pdf_links_seen: 31
+needs_js: false
+notes: []
+requests: 6
+manual: {}

@@ -1,0 +1,17 @@
+company: UBISOFT ENTERTAINMENT
+isin: FR0000054470
+checked_at: '2026-12-01T12:55:42+00:00'
+website: ubisoft.com
+website_evidence: cited 16x in 60 filings
+ir_page: null
+pages:
+  press_releases: https://www.ubisoft.com/news
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+requests: 7
+manual: {}

@@ -1,0 +1,28 @@
+company: BELGRANO
+isin: FR0000130692
+checked_at: '2026-12-01T00:05:17+00:00'
+website: belgranogroup.com
+website_evidence: cited 17x in 7 filings
+ir_page: https://belgranogroup.com/investisseurs/presentations-investisseurs/
+pages:
+  press_releases: https://belgranogroup.com/actualites/
+  presentations: https://belgranogroup.com/presentations-investisseurs/
+  calendar: https://belgranogroup.com/agenda/
+  webcasts: https://belgranogroup.com/replay-retrouvez-lassemblee-generale-extraordinaire-du-20-octobre-2026-en-video/
+  analyst_coverage: https://belgranogroup.com/couvertures-analystes/
+  shareholding: https://belgranogroup.com/chiffres-cles/#actionnaires
+  governance: https://belgranogroup.com/compagnie/gouvernance/
+  email_alerts: https://belgranogroup.com/compagnie/newsletter/
+rss:
+- https://belgranogroup.com/comments/feed/
+- https://belgranogroup.com/feed/
+webcast_links:
+- https://channel.royalcast.com/chargeurs/#!/chargeurs/20250409_1
+- https://www.youtube.com/channel/UC9R1cwGvepzgyvsm10uu24w
+platforms:
+- investis
+pdf_links_seen: 132
+needs_js: false
+notes: []
+requests: 8
+manual: {}

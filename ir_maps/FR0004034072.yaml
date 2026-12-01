@@ -1,0 +1,28 @@
+company: XILAM ANIMATION
+isin: FR0004034072
+checked_at: '2026-12-01T01:01:55+00:00'
+website: xilam.com
+website_evidence: cited 2x in 2 filings
+ir_page: https://xilam.com/espace-investisseurs/
+pages:
+  press_releases: https://xilam.com/actualites/
+  reports: https://xilam.com/information-reglementee/
+  presentations: https://xilam.com/espace-investisseurs/
+  calendar: https://xilam.com/calendrier-financier/
+  webcasts: https://xilam.com/2026/04/14/presentation-des-resultats-annuels-2025-replay/
+  governance: https://xilam.com/assemblee-generale/
+rss:
+- https://xilam.com/accueil/feed/
+- https://xilam.com/comments/feed/
+- https://xilam.com/feed/
+webcast_links:
+- https://player.vimeo.com/api/player.js
+- https://player.vimeo.com/video/1182905229?badge=0&autopause=0&player_id=0&app_id=58479
+- https://www.youtube.com/channel/UCFqgL7HJU8np9WhkPeqJR9g
+platforms:
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 9
+manual: {}

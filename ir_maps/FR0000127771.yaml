@@ -1,0 +1,27 @@
+company: VIVENDI SE
+isin: FR0000127771
+checked_at: '2026-12-01T12:56:01+00:00'
+website: vivendi.com
+website_evidence: cited 4x in 13 filings
+ir_page: https://www.vivendi.com/actionnaires-investisseurs/essentiel-actionnaires-investisseurs/
+pages:
+  press_releases: https://www.vivendi.com/presse/communiques-de-presse/
+  reports: https://www.vivendi.com/publications/rapport-financier-et-etats-financiers-condenses-non-audites-du-1er-semestre-clos-le-30-juin-2026/
+  presentations: https://www.vivendi.com/actionnaires-investisseurs/publications-financieres/publications-financieres-presentations-investisseurs/
+  calendar: https://www.vivendi.com/actionnaires-investisseurs/essentiel-actionnaires-investisseurs/#agenda
+  governance: https://www.vivendi.com/notre-groupe/gouvernance/directoire/
+rss: []
+webcast_links:
+- https://channel.royalcast.com/vivendien/#!/vivendien/20230727_1
+- https://channel.royalcast.com/vivendien/#!/vivendien/20231019_1
+- https://channel.royalcast.com/vivendien/#!/vivendien/20240307_1
+- https://channel.royalcast.com/vivendien/#!/vivendien/20240725_1
+- https://channel.royalcast.com/vivendien/#!/vivendien/20250306_1
+platforms:
+- cision
+- investis
+pdf_links_seen: 228
+needs_js: false
+notes: []
+requests: 7
+manual: {}

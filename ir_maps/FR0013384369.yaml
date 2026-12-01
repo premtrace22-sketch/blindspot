@@ -1,0 +1,22 @@
+company: BAIKOWSKI SAS
+isin: FR0013384369
+checked_at: '2026-12-01T00:05:11+00:00'
+website: baikowski.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://www.baikowski.com/en/shareholder-area/
+pages:
+  press_releases: https://www.baikowski.com/en/press-releases/
+  reports: https://www.baikowski.com/en/scientific-publications/
+  calendar: https://www.baikowski.com/en/investor-calendar/
+rss:
+- https://www.baikowski.com/en/comments/feed/
+- https://www.baikowski.com/en/feed/
+webcast_links:
+- https://www.youtube.com/channel/UC8ypcOZkT7RxGf5HC_aW70g
+platforms:
+- investis
+pdf_links_seen: 199
+needs_js: false
+notes: []
+requests: 6
+manual: {}

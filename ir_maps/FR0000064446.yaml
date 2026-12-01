@@ -1,0 +1,23 @@
+company: CATERING INTL SERVICES
+isin: FR0000064446
+checked_at: '2026-12-01T12:43:09+00:00'
+website: null
+website_evidence: no filing text on file
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.cateringintl.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://cateringintl.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.catering-intl.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://catering-intl.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.catering-intl.fr/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://catering-intl.fr/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.groupe-catering.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-catering.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

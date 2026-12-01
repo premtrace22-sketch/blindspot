@@ -1,0 +1,30 @@
+company: ANTIN INFRASTRUCTURE PARTNER
+isin: FR0014005AL0
+checked_at: '2026-12-01T00:04:18+00:00'
+website: antin-ip.com
+website_evidence: cited 9x in 17 filings
+ir_page: https://www.antin-ip.com/who-we-are/fund-investors
+pages:
+  press_releases: https://www.antin-ip.com/media/our-news
+  reports: https://www.antin-ip.com/shareholders/reports-presentations
+  presentations: https://www.antin-ip.com/shareholders/reports-presentations
+  governance: https://www.antin-ip.com/shareholders/governance
+rss: []
+webcast_links:
+- https://channel.royalcast.com/antin-ip/#!/antin-ip/20220324_1
+- https://channel.royalcast.com/antin-ip/#!/antin-ip/20220914_1
+- https://channel.royalcast.com/antin-ip/#!/antin-ip/20230323_1
+- https://channel.royalcast.com/antin-ip/#!/antin-ip/20230804_2
+- https://edge.media-server.com/mmc/p/2vafmgeb/
+- https://edge.media-server.com/mmc/p/akvd34bg/
+- https://edge.media-server.com/mmc/p/oeu887fh/#Webcast_5
+- https://edge.media-server.com/mmc/p/s8xzed5f/
+- https://edge.media-server.com/mmc/p/xry3q4x9/
+- https://edge.media-server.com/mmc/p/zrm2xuf9/
+platforms:
+- investis
+pdf_links_seen: 218
+needs_js: false
+notes: []
+requests: 6
+manual: {}

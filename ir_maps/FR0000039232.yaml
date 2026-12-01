@@ -1,0 +1,18 @@
+company: AUREA
+isin: FR0000039232
+checked_at: '2026-12-01T12:43:09+00:00'
+website: aurea-france.com
+website_evidence: cited 1x in 1 filings
+ir_page: null
+pages:
+  press_releases: https://www.aurea-france.com/fr/communiques-financiers/communiques-financiers-2.html
+  reports: https://www.aurea-france.com/fr/communiques-financiers/rapports-financiers.html
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 161
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+requests: 8
+manual: {}

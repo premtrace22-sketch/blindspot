@@ -1,0 +1,21 @@
+company: SMCP SA
+isin: FR0013214145
+checked_at: '2026-12-01T00:20:27+00:00'
+website: smcp.com
+website_evidence: cited 2x in 8 filings
+ir_page: https://www.smcp.com/fr/finance/
+pages:
+  press_releases: https://www.smcp.com/fr/smcp-communique-ventes-9m-2026/
+  reports: https://www.smcp.com/fr/finance/publications-evenements/
+  calendar: https://www.smcp.com/fr/finance/publications-evenements/
+  analyst_coverage: https://www.smcp.com/fr/finance/couverture-analystes/
+  shareholding: https://www.smcp.com/fr/finance/actionnariat/
+  governance: https://www.smcp.com/fr/finance/assemblee-generale/
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 34
+needs_js: false
+notes: []
+requests: 6
+manual: {}

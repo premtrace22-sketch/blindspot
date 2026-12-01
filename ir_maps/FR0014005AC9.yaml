@@ -1,0 +1,21 @@
+company: AFYREN SAS
+isin: FR0014005AC9
+checked_at: '2026-12-01T00:03:59+00:00'
+website: afyren.com
+website_evidence: cited 4x in 4 filings
+ir_page: https://afyren.com/investisseurs/
+pages:
+  press_releases: https://afyren.com/investisseurs/#presse
+  reports: https://afyren.com/investisseurs/#documentation
+  calendar: https://afyren.com/investisseurs/#agenda
+  analyst_coverage: https://afyren.com/blog/un-nouvel-analyste-financier-entame-le-suivi-de-laction-afyren-avec-une-recommandation-positive/
+  governance: https://afyren.com/operations-et-gouvernance/
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 98
+needs_js: false
+notes: []
+requests: 7
+manual: {}

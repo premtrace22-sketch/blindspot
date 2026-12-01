@@ -1,0 +1,31 @@
+company: SHOWROOMPRIVE
+isin: FR0013006558
+checked_at: '2026-12-01T00:20:08+00:00'
+website: showroomprivegroup.com
+website_evidence: cited 4x in 4 filings
+ir_page: https://investors.showroomprivegroup.com/index.php/fr/
+pages:
+  press_releases: https://investors.showroomprivegroup.com/index.php/fr/communiques
+  reports: https://investors.showroomprivegroup.com/index.php/fr/documentation/rapports-financiers
+  presentations: https://investors.showroomprivegroup.com/index.php/fr/documentation/presentations
+  calendar: https://investors.showroomprivegroup.com/index.php/fr/actionnaires/agenda-financier
+  webcasts: https://player.vimeo.com/progressive_redirect/playback/1012452740/rendition/540p/file.mp4?loc=external&signature=9c220d8c1c79edd58123b67cab471471b3ca57f70d43211f075c4669c8ab587f
+  shareholding: https://investors.showroomprivegroup.com/index.php/fr/actionnaires/actionnariat
+  governance: https://investors.showroomprivegroup.com/index.php/fr/qui-sommes-nous/gouvernance
+  email_alerts: https://investors.showroomprivegroup.com/index.php#ancre-36
+rss:
+- https://investors.showroomprivegroup.com/index.php/fr/?format=feed&type=rss
+- https://investors.showroomprivegroup.com/index.php/fr/communiques?format=feed&type=rss
+- https://investors.showroomprivegroup.com/index.php/fr/documentation/presentations?format=feed&type=rss
+- https://investors.showroomprivegroup.com/index.php/fr/documentation/rapports-financiers?format=feed&type=rss
+webcast_links:
+- https://player.vimeo.com/progressive_redirect/playback/1012452713/rendition/540p/file.mp4?loc=external&signature=aebd5800d0ce67960b764bc9444e5e12aea161913451e5344a01b23dbb6248d2
+- https://player.vimeo.com/progressive_redirect/playback/1012452740/rendition/540p/file.mp4?loc=external&signature=9c220d8c1c79edd58123b67cab471471b3ca57f70d43211f075c4669c8ab587f
+- https://www.youtube.com/channel/UCp_ZLtgSwP8e483MsqFQrfA
+platforms:
+- investis
+pdf_links_seen: 180
+needs_js: false
+notes: []
+requests: 9
+manual: {}

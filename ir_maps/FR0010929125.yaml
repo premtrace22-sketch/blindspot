@@ -1,0 +1,22 @@
+company: ID LOGISTICS GROUP
+isin: FR0010929125
+checked_at: '2026-12-01T00:12:54+00:00'
+website: id-logistics.com
+website_evidence: cited 2x in 12 filings
+ir_page: https://www.id-logistics.com/fr/investisseurs/
+pages:
+  press_releases: https://www.id-logistics.com/fr/document-type/actualites-financiere/
+  reports: https://www.id-logistics.com/fr/document-type/rapport-annuels/
+  presentations: https://www.id-logistics.com/fr/document-type/presentations-investisseurs/
+  governance: https://www.id-logistics.com/fr/groupe/gouvernance/
+rss: []
+webcast_links:
+- https://player.vimeo.com/api/player.js
+- https://player.vimeo.com/video/805448144?h=d7f18e1a27&autoplay=1&loop=1&autopause=0&muted=1&quality=auto&controls=1
+platforms:
+- investis
+pdf_links_seen: 156
+needs_js: false
+notes: []
+requests: 6
+manual: {}

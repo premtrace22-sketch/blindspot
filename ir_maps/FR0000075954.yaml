@@ -1,0 +1,20 @@
+company: RIBER SA
+isin: FR0000075954
+checked_at: '2026-12-01T00:18:42+00:00'
+website: riber.com
+website_evidence: cited 14x in 12 filings
+ir_page: https://www.riber.com/finance/shareholders/
+pages:
+  press_releases: https://www.riber.com/fr/investisseurs/actualites/communiques-de-presse/
+  reports: https://www.riber.com/financial_documents/riber-reports-improved-results-for-the-first-half-of-2026-2/
+  calendar: https://www.riber.com/finance/financial-news/agenda/
+  governance: https://www.riber.com/finance/governance/
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 13
+needs_js: false
+notes: []
+requests: 6
+manual: {}

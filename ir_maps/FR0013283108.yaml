@@ -1,0 +1,23 @@
+company: DELTA PLUS GROUP
+isin: FR0013283108
+checked_at: '2026-12-01T00:07:07+00:00'
+website: deltaplus.eu
+website_evidence: cited 2x in 4 filings
+ir_page: https://www.deltaplus.eu/investors
+pages:
+  press_releases: https://www.deltaplus.eu/investors
+  reports: https://www.deltaplus.eu/investors
+  presentations: https://www.deltaplus.eu/investors
+  calendar: https://www.deltaplus.eu/dp/events-scenic
+  webcasts: https://www.deltaplus.eu/investors
+  analyst_coverage: https://www.deltaplus.eu/investors
+rss: []
+webcast_links:
+- https://www.youtube.com/@DeltaPlusgroup
+platforms:
+- cision
+pdf_links_seen: 4
+needs_js: false
+notes: []
+requests: 8
+manual: {}

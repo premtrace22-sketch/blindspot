@@ -1,0 +1,24 @@
+company: LHYFE SAS
+isin: FR0014009YQ1
+checked_at: '2026-12-01T00:50:03+00:00'
+website: lhyfe.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://www.lhyfe.com/investors/
+pages:
+  press_releases: https://www.lhyfe.com/investors/financial-press-releases/
+  calendar: https://www.lhyfe.com/investors/financial-calendar/
+  shareholding: https://www.lhyfe.com/investors/share-shareholding/
+  governance: https://www.lhyfe.com/investors/general-meetings/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCI_A4EoI1vUL1NTJHST7asw
+platforms:
+- actusnews
+pdf_links_seen: 11
+needs_js: false
+notes:
+- 'https://www.lhyfe.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.lhyfe.com/investisseurs/''
+
+  For '
+requests: 7
+manual: {}

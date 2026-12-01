@@ -1,0 +1,33 @@
+company: MEDINCELL SA
+isin: FR0004065605
+checked_at: '2026-12-01T00:15:43+00:00'
+website: medincell.com
+website_evidence: cited 60x in 46 filings
+ir_page: https://www.medincell.com/category/investors/
+pages:
+  press_releases: https://www.medincell.com/news/
+  reports: https://www.medincell.com/regulated-information/
+  presentations: https://www.medincell.com/bepo-technology/#publications
+  calendar: https://www.medincell.com/category/investors/
+  webcasts: https://www.medincell.com/investor-webcast-oct-9-2026/
+  governance: https://www.medincell.com/general-meeting/
+rss:
+- https://www.medincell.com/category/investors/feed/
+webcast_links:
+- https://www.medincell.com/fr/webcast-investisseurs-9-oct-2026/
+- https://www.medincell.com/investor-webcast-oct-9-2026/
+- https://www.medincell.com/investor-webcast-oct-9-2026/#ajax-content-wrap
+- https://www.medincell.com/investor-webcast-oct-9-2026/#search-box
+- https://www.medincell.com/investor-webcast-oct-9-2026/#slide-out-widget-area
+- https://www.medincell.com/investor-webcast-weltruza-fda-approval/
+- https://www.medincell.com/wp-content/uploads/2026/10/Transcript-Medincell-Investor-Webcast-09-10-2026-ENG.pdf
+- https://www.youtube.com/@MedinCellBMFA
+- https://www.youtube.com/embed/UWdFG4Rcb6o
+- https://www.youtube.com/watch?v=FEz4-Bt9DIw
+platforms:
+- investis
+pdf_links_seen: 134
+needs_js: false
+notes: []
+requests: 8
+manual: {}

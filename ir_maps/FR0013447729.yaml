@@ -1,0 +1,34 @@
+company: VERALLIA
+isin: FR0013447729
+checked_at: '2026-12-01T00:23:33+00:00'
+website: verallia.com
+website_evidence: cited 28x in 12 filings
+ir_page: https://www.verallia.com/investisseurs/contacts-investisseurs/
+pages:
+  press_releases: https://www.verallia.com/actualites/communiques/
+  reports: https://www.verallia.com/publications/
+  presentations: https://www.verallia.com/investisseurs/webcasts-et-presentations/
+  calendar: https://www.verallia.com/investisseurs/agenda/
+  webcasts: https://www.verallia.com/investisseurs/webcasts-et-presentations/
+  analyst_coverage: https://www.verallia.com/investisseurs/analystes/
+  shareholding: https://www.verallia.com/investisseurs/actionnariat/
+  governance: https://www.verallia.com/notre-groupe/gouvernance/
+rss: []
+webcast_links:
+- https://channel.royalcast.com/landingpage/verallia/20231020_6/
+- https://channel.royalcast.com/landingpage/verallia/20240425_1/
+- https://channel.royalcast.com/landingpage/verallia/20240725_1/
+- https://channel.royalcast.com/landingpage/verallia/20250220_1/
+- https://channel.royalcast.com/landingpage/verallia/20250730_1/
+- https://channel.royalcast.com/verallia-fr/#!/verallia-fr/20240426_1
+- https://channel.royalcast.com/verallia-fr/#!/verallia-fr/20250425_1
+- https://channel.royalcast.com/verallia/#!/verallia/20240215_1
+- https://channel.royalcast.com/verallia/#!/verallia/20241023_1
+- https://channel.royalcast.com/verallia/#!/verallia/20250424_1
+platforms:
+- investis
+pdf_links_seen: 42
+needs_js: false
+notes: []
+requests: 8
+manual: {}

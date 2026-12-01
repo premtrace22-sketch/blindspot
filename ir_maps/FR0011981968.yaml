@@ -1,0 +1,26 @@
+company: WORLDLINE SA
+isin: FR0011981968
+checked_at: '2026-12-01T00:24:30+00:00'
+website: worldline.com
+website_evidence: cited 5x in 7 filings
+ir_page: https://investors.worldline.com/en/home
+pages:
+  press_releases: https://investors.worldline.com/en/home/news-events/financial-press-releases
+  reports: https://investors.worldline.com/en/home/results-reports
+  presentations: https://investors.worldline.com/en/home/news-events/capital-markets-day
+  calendar: https://investors.worldline.com/en/home/news-events/financial-calendar
+  webcasts: https://edge.media-server.com/mmc/p/wxyd8ys7/
+  analyst_coverage: https://investors.worldline.com/en/home/stock/analyst-coverage
+  shareholding: https://investors.worldline.com/en/home/stock/share-capital
+  governance: https://investors.worldline.com/en/home/news-events/general-meeting-of-shareholders
+rss: []
+webcast_links:
+- https://edge.media-server.com/mmc/p/wxyd8ys7/
+- https://www.youtube.com/user/WorldlineGlobal
+platforms:
+- wcm
+pdf_links_seen: 25
+needs_js: false
+notes: []
+requests: 8
+manual: {}

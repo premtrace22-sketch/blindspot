@@ -1,0 +1,25 @@
+company: PIERRE VACANCES
+isin: FR0000073041
+checked_at: '2026-12-01T00:18:05+00:00'
+website: groupepvcp.com
+website_evidence: cited 7x in 14 filings (domain does not contain the company name)
+ir_page: https://www.groupepvcp.com/finance/informations-financieres/
+pages:
+  press_releases: https://news.groupepvcp.com/
+  reports: https://www.groupepvcp.com/finance/informations-financieres/
+  calendar: https://www.groupepvcp.com/finance/agenda/
+  governance: https://www.groupepvcp.com/groupe/gouvernance/
+rss:
+- https://www.groupepvcp.com/finance/agenda/feed/
+- https://www.groupepvcp.com/finance/informations-financieres/feed/
+webcast_links:
+- https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgroupe-pvcp.engagestream.companywebcast.com%2Fresultats_annuels_2025&data=05%7C02%7CGraciette.Droza%40groupepvcp.com%7C0dd94a93987644a19d1708de30ee47cd%7C32d4887881e34a5a8e18888be6802ae0%7C0%7C0%7C639001997117828376%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=gUxF2pxxRWv%2F7iGyKgMgHmk%2BH6hjScVQ3xHzp2BHO2Q%3D&reserved=0
+platforms: []
+pdf_links_seen: 14
+needs_js: false
+notes:
+- 'https://news.groupepvcp.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://news.groupepvcp.com/''
+
+  For more inf'
+requests: 7
+manual: {}

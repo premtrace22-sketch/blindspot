@@ -1,0 +1,23 @@
+company: BILENDI
+isin: FR0004174233
+checked_at: '2026-12-01T00:41:13+00:00'
+website: bilendi.com
+website_evidence: cited 2x in 2 filings
+ir_page: https://www.bilendi.co.uk/investors
+pages:
+  press_releases: https://www.bilendi.co.uk/investors/#pressreleases
+  reports: https://www.bilendi.co.uk/investors/#regulatedinformation
+  calendar: https://www.bilendi.co.uk/investors/#financialcalendar
+  analyst_coverage: https://www.bilendi.co.uk/investors/#analystcoverage
+  governance: https://www.bilendi.co.uk/investors/#governance
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 2
+needs_js: false
+notes:
+- 'https://www.bilendi.co.uk/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.bilendi.co.uk/investisseurs/''
+
+  '
+requests: 6
+manual: {}

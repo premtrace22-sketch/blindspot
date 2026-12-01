@@ -1,0 +1,25 @@
+company: CASINO GUICHARD PERRACHON
+isin: FR001400OKR3
+checked_at: '2026-12-01T00:06:03+00:00'
+website: plesio.fr
+website_evidence: cited 10x in 13 filings (domain does not contain the company name)
+ir_page: https://www.plesio.fr/investisseurs/informations-financieres/
+pages:
+  press_releases: https://www.plesio.fr/fondation-groupe-casino/actualites/
+  reports: https://www.plesio.fr/investisseurs/informations-financieres/rapports-annuels/
+  presentations: https://www.plesio.fr/investisseurs/informations-financieres/presentations-investisseurs/
+  calendar: https://www.plesio.fr/investisseurs/agenda/
+  governance: https://www.plesio.fr/groupe/gouvernance/
+rss:
+- https://www.plesio.fr/comments/feed/
+- https://www.plesio.fr/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCQoU3pViNy4mcv6VeJ-iuyQ
+platforms:
+- investis
+- wcm
+pdf_links_seen: 171
+needs_js: false
+notes: []
+requests: 7
+manual: {}

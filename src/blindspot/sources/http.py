@@ -3,11 +3,13 @@ same domain, contact user agent, retries with backoff on transient errors."""
 
 from __future__ import annotations
 
+import ssl
 import time
 import urllib.robotparser
 from urllib.parse import urlsplit
 
 import httpx
+import truststore
 from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
 
 from blindspot import log
@@ -22,6 +24,10 @@ class RobotsDisallowed(Exception):
 def _transient(exc: BaseException) -> bool:
     if isinstance(exc, httpx.HTTPStatusError):
         return exc.response.status_code in (429, 500, 502, 503, 504)
+    if isinstance(exc, httpx.ConnectError) and any(
+        k in str(exc) for k in ("nodename nor servname", "Name or service not known", "CERTIFICATE")
+    ):
+        return False  # unknown host or bad certificate: retrying won't help
     return isinstance(exc, (httpx.TransportError, httpx.TimeoutException))
 
 
@@ -38,8 +44,11 @@ class PoliteClient:
         self.respect_robots = respect_robots
         self._last: dict[str, float] = {}
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+        # macOS trust store (truststore): fetches missing intermediate certificates that the
+        # bundled certifi list lacks (e.g. vivendi.com); verification stays on (D-045).
+        ctx = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
         self.client = httpx.Client(
-            headers={"User-Agent": user_agent}, timeout=timeout, follow_redirects=True
+            headers={"User-Agent": user_agent}, timeout=timeout, follow_redirects=True, verify=ctx
         )
         self.requests_made = 0
 

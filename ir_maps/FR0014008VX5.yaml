@@ -1,0 +1,25 @@
+company: EUROAPI SASU
+isin: FR0014008VX5
+checked_at: '2026-12-01T00:08:01+00:00'
+website: euroapi.com
+website_evidence: cited 2x in 7 filings
+ir_page: https://www.euroapi.com/en/investors/stock-information/becoming-a-shareholder
+pages:
+  press_releases: https://www.euroapi.com/en/press-releases
+  reports: https://www.euroapi.com/en/investors/regulatory-information/financial-reports
+  presentations: https://www.euroapi.com/en/investors/publications-and-events/investor-presentations
+  calendar: https://www.euroapi.com/en/media/events?field_date_range_end_value=1&field_ref_category_target_id=22
+  analyst_coverage: https://www.euroapi.com/en/investors/share-coverage/analyst-coverage
+  shareholding: https://www.euroapi.com/en/investors/stock-information/shareholding-structure
+  governance: https://www.euroapi.com/en/investors/regulatory-information/annual-general-meetings
+  email_alerts: https://www.euroapi.com/en/media/subscribe
+rss: []
+webcast_links:
+- https://www.euroapi.com/en/webcast-EUROAPI-updates-its-2022-financial-guidance
+platforms:
+- investis
+pdf_links_seen: 93
+needs_js: false
+notes: []
+requests: 7
+manual: {}

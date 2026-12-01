@@ -1,0 +1,26 @@
+company: HAFFNER ENERGY SA
+isin: FR0014007ND6
+checked_at: '2026-12-01T00:11:13+00:00'
+website: haffner-energy.com
+website_evidence: cited 3x in 30 filings
+ir_page: https://www.haffner-energy.com/shareholders-relations/
+pages:
+  press_releases: https://www.haffner-energy.com/newsroom/
+  reports: https://www.haffner-energy.com/financial-documentation/
+  calendar: https://www.haffner-energy.com/financial-calendar/
+  webcasts: https://vimeo.com/1247937895?share=copy&fl=sv&fe=ci
+  governance: https://www.haffner-energy.com/general-meetings/
+  email_alerts: https://www.haffner-energy.com/newsletter-investors/
+rss: []
+webcast_links:
+- https://vimeo.com/1205411232
+- https://vimeo.com/1216053549?share=copy&fl=sv&fe=ci
+- https://vimeo.com/1247937895
+- https://vimeo.com/1247937895?share=copy&fl=sv&fe=ci
+- https://www.youtube.com/@haffnerenergy3025
+platforms: []
+pdf_links_seen: 12
+needs_js: false
+notes: []
+requests: 6
+manual: {}

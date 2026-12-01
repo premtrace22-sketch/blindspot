@@ -1,0 +1,26 @@
+company: VOYAGEURS DU MONDE
+isin: FR0004045847
+checked_at: '2026-12-01T12:56:31+00:00'
+website: voyageursdumonde.fr
+website_evidence: cited 3x in 16 filings
+ir_page: null
+pages:
+  email_alerts: https://www.voyageursdumonde.fr/voyage-sur-mesure/newsletter
+rss: []
+webcast_links:
+- https://player.vimeo.com/api/player.js
+- https://player.vimeo.com/video/1008472910?background=1
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://www.voyageursdumonde.fr/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for
+  url ''https://www.voyageursdumonde.fr/investisse'
+- 'https://www.voyageursdumonde.fr/investors/: HTTPStatusError Client error ''404 Not Found'' for url
+  ''https://www.voyageursdumonde.fr/investors/'
+- 'https://www.voyageursdumonde.fr/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.voyageursdumonde.fr/finance/''
+
+  '
+requests: 6
+manual: {}

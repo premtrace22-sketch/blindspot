@@ -1,0 +1,19 @@
+company: 74SOFTWARE SA
+isin: FR0011040500
+checked_at: '2026-12-01T00:03:59+00:00'
+website: 74software.com
+website_evidence: cited 50x in 56 filings
+ir_page: https://www.74software.com/publications/shareholder-area
+pages:
+  reports: https://www.74software.com/publications/reports
+  calendar: https://www.74software.com/investor-relations/calendar
+  governance: https://www.74software.com/publications/shareholder-area/option-electronic-convening-notice-axway-software-general-meetings-shareholders
+  email_alerts: https://www.74software.com/publications/shareholder-area/subscribe-to-the-mailing-list
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 7
+needs_js: false
+notes: []
+requests: 5
+manual: {}

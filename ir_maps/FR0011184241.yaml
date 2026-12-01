@@ -1,0 +1,27 @@
+company: ADOCIA SAS
+isin: FR0011184241
+checked_at: '2026-12-01T00:03:59+00:00'
+website: adocia.com
+website_evidence: cited 38x in 35 filings
+ir_page: https://www.adocia.com/investors/
+pages:
+  press_releases: https://www.adocia.com/medias-publications/?_categories=press-releases&_press_type=general
+  reports: https://www.adocia.com/investors/regulated-information/
+  presentations: https://www.adocia.com/investors/events-and-presentations/
+  calendar: https://www.adocia.com/investors/events-and-presentations/
+  shareholding: https://www.adocia.com/share-capital-increase-of-adocia/
+  governance: https://www.adocia.com/investors/governance/
+rss:
+- https://www.adocia.com/comments/feed/
+- https://www.adocia.com/feed/
+- https://www.adocia.com/medias-publications/feed/
+webcast_links:
+- https://www.adocia.com/composants/uploads/2024/02/ADOCIA-Webcast-Resultats-financiers-T4-2023.pdf
+- https://www.adocia.com/composants/uploads/2026/06/PR-ADOCIA-Webcast-KOL-BC-Lispro-June-16-2026.pdf
+platforms:
+- investis
+pdf_links_seen: 211
+needs_js: false
+notes: []
+requests: 7
+manual: {}

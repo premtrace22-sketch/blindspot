@@ -1,0 +1,32 @@
+company: VIRIDIEN
+isin: FR001400PVN6
+checked_at: '2026-12-01T00:23:56+00:00'
+website: viridiengroup.com
+website_evidence: cited 22x in 23 filings
+ir_page: https://www.viridiengroup.com/investors/shareholders
+pages:
+  press_releases: https://www.viridiengroup.com/company/newsroom/press-release/viridien-announces-its-q3-2026-financial-results
+  reports: https://www.viridiengroup.com/investors/results-publications#universal-registration-document
+  presentations: https://www.viridiengroup.com/investors/results-publications
+  calendar: https://www.viridiengroup.com/investors/shareholder-services#financial-calendar
+  webcasts: https://edge.media-server.com/mmc/p/yp7dh2pc
+  analyst_coverage: https://www.viridiengroup.com/investors/shareholder-services#financial-analyst-coverage
+  governance: https://www.viridiengroup.com/investors/shareholders/general-meetings
+rss: []
+webcast_links:
+- https://edge.media-server.com/mmc/p/4jvnrudk/
+- https://edge.media-server.com/mmc/p/bhb82bdf/
+- https://edge.media-server.com/mmc/p/hivbqvw9
+- https://edge.media-server.com/mmc/p/mqg2vnhf/
+- https://edge.media-server.com/mmc/p/su57kebm/
+- https://edge.media-server.com/mmc/p/yp7dh2pc
+- https://edge.media-server.com/mmc/p/yp7dh2pc/
+- https://edge.media-server.com/mmc/p/zqy3bgpr/
+- https://register-conf.media-server.com/register/BI86574913e0e847faa23d522fcfcd7658
+- https://youtube.com/@weareviridien
+platforms: []
+pdf_links_seen: 250
+needs_js: false
+notes: []
+requests: 7
+manual: {}

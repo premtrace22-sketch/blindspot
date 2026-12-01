@@ -1,0 +1,35 @@
+company: GENSIGHT BIOLOGICS SA
+isin: FR0013183985
+checked_at: '2026-12-01T12:45:39+00:00'
+website: null
+website_evidence: cited 8x in 21 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.gensight-biologics.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.gensight-biologics.com/''
+
+  For m'
+- 'https://gensight-biologics.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://gensight-biologics.com/''
+
+  For more '
+- 'https://www.gensight.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.gensight.com/''
+
+  For more inform'
+- 'https://gensight.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://gensight.com/''
+
+  For more informatio'
+- 'https://www.gensight.fr/: ConnectError (''“parking.namebay.com” certificate name does not match input'',)'
+- 'https://gensight.fr/: ConnectError (''“parking.namebay.com” certificate name does not match input'',)'
+- 'https://www.gensight-biologics.fr/: ConnectError (''“parking.namebay.com” certificate name does not
+  match input'',)'
+- 'https://gensight-biologics.fr/: ConnectError (''“parking.namebay.com” certificate name does not match
+  input'',)'
+- 'https://www.groupe-gensight.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-gensight.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

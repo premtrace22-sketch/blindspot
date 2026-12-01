@@ -1,0 +1,29 @@
+company: MAUNA KEA TECHNOLOGIES
+isin: FR0010609263
+checked_at: '2026-12-01T00:52:15+00:00'
+website: maunakeatech.com
+website_evidence: cited 6x in 6 filings
+ir_page: https://www.maunakeatech.com/
+pages:
+  press_releases: https://www.maunakeatech.com/news/
+  reports: https://www.maunakeatech.com/governance/
+  presentations: https://www.maunakeatech.com/events-and-presentations/
+  calendar: https://www.maunakeatech.com/events/
+  analyst_coverage: https://www.maunakeatech.com/press-coverage/
+  governance: https://www.maunakeatech.com/governance/
+rss:
+- https://www.maunakeatech.com/comments/feed/
+- https://www.maunakeatech.com/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCtqJiifyGbRoUuNRYjKRxwQ
+- https://www.youtube.com/embed/5qtus35Dqvs?feature=oembed
+- https://youtu.be/7RKN37tpdyI
+- https://youtu.be/7Ucgg3oew98
+- https://youtu.be/fdN_HRTfy34
+platforms:
+- investis
+pdf_links_seen: 21
+needs_js: false
+notes: []
+requests: 6
+manual: {}

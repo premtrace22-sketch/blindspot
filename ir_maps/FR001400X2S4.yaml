@@ -1,0 +1,23 @@
+company: ATOS GROUP
+isin: FR001400X2S4
+checked_at: '2026-12-01T00:04:59+00:00'
+website: atosgroup.com
+website_evidence: cited 5x in 26 filings
+ir_page: https://www.atosgroup.com/en/investors/shareholders-letters
+pages:
+  press_releases: https://www.atosgroup.com/en/investors/financial-publications/financial-press-releases
+  reports: https://www.atosgroup.com/en/investors/regulated-information
+  calendar: https://www.atosgroup.com/en/investors/financial-calendar
+  analyst_coverage: https://www.atosgroup.com/en/investors/analysts-coverage
+  governance: https://www.atosgroup.com/en/investors/general-meetings
+rss: []
+webcast_links:
+- https://www.atosgroup.com/en/investors/financial-publications/financial-webcasts
+- https://www.youtube.com/user/Atos
+- https://youtu.be/c9m46M9Ti3Q
+platforms: []
+pdf_links_seen: 246
+needs_js: false
+notes: []
+requests: 6
+manual: {}

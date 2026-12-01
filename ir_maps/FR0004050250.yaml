@@ -1,0 +1,22 @@
+company: NEURONES
+isin: FR0004050250
+checked_at: '2026-12-01T00:16:12+00:00'
+website: neurones.net
+website_evidence: cited 36x in 19 filings
+ir_page: https://www.neurones.net/fr/finance/carnet-de-l-actionnaire/finance/bourse/resultats
+pages:
+  press_releases: https://www.neurones.net/fr/press-releases
+  reports: https://www.neurones.net/fr/publications
+  calendar: https://www.neurones.net/fr/calendrier
+  email_alerts: https://www.neurones.net/fr/abonnement
+rss:
+- https://www.neurones.net/fr/rss.xml
+webcast_links:
+- http://www.youtube.com/channel/UCXVTTTk2ZyVuE2Zc_zj4HZg
+- https://www.youtube.com/channel/UCXVTTTk2ZyVuE2Zc_zj4HZg
+platforms: []
+pdf_links_seen: 9
+needs_js: false
+notes: []
+requests: 6
+manual: {}

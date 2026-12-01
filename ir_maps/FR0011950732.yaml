@@ -1,0 +1,23 @@
+company: ELIOR GROUP
+isin: FR0011950732
+checked_at: '2026-12-01T00:07:26+00:00'
+website: eliorgroup.com
+website_evidence: cited 2x in 5 filings
+ir_page: https://www.eliorgroup.com/investors/elior-share/becoming-shareholder
+pages:
+  press_releases: https://www.eliorgroup.com/investors/elior-share/becoming-shareholder
+  reports: https://www.eliorgroup.com/investors/regulated-information/universal-registration-document-annual-report
+  calendar: https://www.eliorgroup.com/investors/financial-calendar-and-contact/financial-calendar
+  analyst_coverage: https://www.eliorgroup.com/investors/elior-share/analyst-coverage
+  shareholding: https://www.eliorgroup.com/investors/elior-share/capital-structure
+  governance: https://www.eliorgroup.com/our-group/governance
+rss: []
+webcast_links:
+- https://www.youtube.com/@Elior_Group
+platforms:
+- investis
+pdf_links_seen: 10
+needs_js: false
+notes: []
+requests: 6
+manual: {}

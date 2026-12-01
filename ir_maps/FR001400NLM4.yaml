@@ -1,0 +1,23 @@
+company: EMEIS SA
+isin: FR001400NLM4
+checked_at: '2026-12-01T00:07:29+00:00'
+website: emeis.com
+website_evidence: cited 75x in 29 filings
+ir_page: https://www.emeis.com/fr/investisseurs-actionnaires/espace-actionnaires/messages-aux-actionnaires
+pages:
+  press_releases: https://www.emeis.com/fr/presse/communiques-presse
+  reports: https://www.emeis.com/fr/nous-connaitre/toutes-publications
+  presentations: https://www.emeis.com/fr/investisseurs-actionnaires/informations-financieres-publications/resultats-presentations
+  calendar: https://www.emeis.com/fr/presse/agenda
+  governance: https://www.emeis.com/fr/nous-connaitre/notre-gouvernance
+rss: []
+webcast_links:
+- https://www.youtube.com/@emeisgroup
+- https://youtu.be/kLzoZm8REjs?si=t5l2kzgiXqACfXaD
+platforms:
+- investis
+pdf_links_seen: 16
+needs_js: false
+notes: []
+requests: 7
+manual: {}

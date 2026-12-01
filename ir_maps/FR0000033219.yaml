@@ -1,0 +1,18 @@
+company: ALTAREA
+isin: FR0000033219
+checked_at: '2026-12-01T00:04:16+00:00'
+website: altarea.com
+website_evidence: cited 3x in 22 filings
+ir_page: https://www.altarea.com/finance/laction/
+pages:
+  press_releases: https://www.altarea.com/newsroom/
+  reports: https://www.altarea.com/finance/publications-et-communiques/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCxVfc0coJQmSrItTft1rl_g
+platforms: []
+pdf_links_seen: 15
+needs_js: false
+notes: []
+requests: 5
+manual: {}

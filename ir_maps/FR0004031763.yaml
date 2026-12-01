@@ -1,0 +1,22 @@
+company: COHERIS SA
+isin: FR0004031763
+checked_at: '2026-12-01T00:41:53+00:00'
+website: coheris.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://corporate.coheris.com/
+pages:
+  press_releases: https://corporate.coheris.com/societe/portail-investisseurs/communiques-corporate/
+  reports: https://corporate.coheris.com/societe/portail-investisseurs/rapports-financiers/
+  calendar: https://corporate.coheris.com/societe/portail-investisseurs/calendrier-financier/
+  email_alerts: https://corporate.coheris.com/societe/portail-investisseurs/inscriptions-reglementees/
+rss:
+- https://corporate.coheris.com/comments/feed/
+- https://corporate.coheris.com/feed/
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 6
+needs_js: false
+notes: []
+requests: 7
+manual: {}

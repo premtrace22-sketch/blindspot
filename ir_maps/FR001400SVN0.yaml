@@ -1,0 +1,23 @@
+company: DRONE VOLT SACA
+isin: FR001400SVN0
+checked_at: '2026-12-01T00:42:42+00:00'
+website: dronevolt.com
+website_evidence: cited 104x in 47 filings
+ir_page: https://www.dronevolt.com/fr/investissement-drone-volt/
+pages:
+  press_releases: https://www.dronevolt.com/fr/investissement-drone-volt/documents/?t=CO
+  reports: https://www.dronevolt.com/fr/investissement-drone-volt/documents/?t=RA
+  calendar: https://www.dronevolt.com/fr/investissement-drone-volt/#1488725417825-2758920e-e7efd3eb-d2401a65-ffd6
+  governance: https://www.dronevolt.com/fr/investissement-drone-volt/documents/?t=AG
+rss:
+- https://www.dronevolt.com/fr/comments/feed/
+- https://www.dronevolt.com/fr/feed/
+webcast_links:
+- https://www.youtube.com/channel/UC2kx4MSvqkLTo-YO5OvgQ8w
+platforms:
+- investis
+pdf_links_seen: 448
+needs_js: false
+notes: []
+requests: 6
+manual: {}

@@ -1,0 +1,30 @@
+company: TRANSGENE SA
+isin: FR0005175080
+checked_at: '2026-12-01T00:22:40+00:00'
+website: transgene.com
+website_evidence: cited 11x in 6 filings
+ir_page: https://www.transgene.com/investors/
+pages:
+  press_releases: https://www.transgene.com/investors/
+  reports: https://www.transgene.com/investors/
+  presentations: https://www.transgene.com/portfolio/publications-en
+  calendar: https://www.transgene.com/investors/
+  webcasts: https://www.transgene.com/investors/
+  analyst_coverage: https://www.transgene.com/investors/
+  governance: https://www.transgene.com/investors/
+rss:
+- https://www.transgene.com/comments/feed/
+- https://www.transgene.com/feed/
+webcast_links:
+- https://edge.media-server.com/mmc/p/y64mb3pc
+- https://player.vimeo.com/video/1202483952?dnt=1&app_id=122963
+- https://vimeo.com/1152631623?width=640&height=480
+- https://www.transgene.com/webcasts/
+platforms:
+- investis
+- wcm
+pdf_links_seen: 264
+needs_js: false
+notes: []
+requests: 7
+manual: {}

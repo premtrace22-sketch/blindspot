@@ -1,0 +1,24 @@
+company: TIKEHAU CAPITAL
+isin: FR0013230612
+checked_at: '2026-12-01T00:22:29+00:00'
+website: tikehaucapital.com
+website_evidence: cited 51x in 60 filings
+ir_page: https://www.tikehaucapital.com/en/shareholders/credit-investors
+pages:
+  press_releases: https://www.tikehaucapital.com/en/views-and-insights
+  reports: https://www.tikehaucapital.com/en/shareholders/regulated-information
+  presentations: https://www.tikehaucapital.com/en/shareholders/capital-markets
+  calendar: https://www.tikehaucapital.com/en/shareholders/financial-calendar
+  analyst_coverage: https://www.tikehaucapital.com/en/shareholders/analyst-coverage
+  governance: https://www.tikehaucapital.com/en/shareholders/governance
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UC-8eVZa27TuYGEiCcs-o-iA
+- https://www.youtube.com/watch?v=3h0aWxd9Quk
+platforms:
+- investis
+pdf_links_seen: 700
+needs_js: false
+notes: []
+requests: 7
+manual: {}

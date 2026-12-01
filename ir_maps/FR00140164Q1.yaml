@@ -1,0 +1,26 @@
+company: RISING STONE SAS
+isin: FR00140164Q1
+checked_at: '2026-12-01T12:53:01+00:00'
+website: rising-stone.com
+website_evidence: cited 4x in 10 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://rising-stone.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://rising-stone.com/investisseurs/''
+
+  F'
+- 'https://rising-stone.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://rising-stone.com/investors/''
+
+  For m'
+- 'https://rising-stone.com/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://rising-stone.com/finance/''
+
+  For mor'
+requests: 7
+manual: {}

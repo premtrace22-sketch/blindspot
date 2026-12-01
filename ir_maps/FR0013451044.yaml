@@ -1,0 +1,22 @@
+company: HOFFMANN GREEN CEMENT TECHNO
+isin: FR0013451044
+checked_at: '2026-12-01T00:47:54+00:00'
+website: ciments-hoffmann.fr
+website_evidence: cited 2x in 2 filings
+ir_page: https://www.ciments-hoffmann.com/fr/investisseurs/
+pages:
+  press_releases: https://www.ciments-hoffmann.com/fr/investisseurs/communiques-de-presse/
+  reports: https://www.ciments-hoffmann.com/fr/investisseurs/informations-financieres/
+  calendar: https://www.ciments-hoffmann.com/fr/investisseurs/la-vie-du-titre/agenda-financier-hoffmann-green/
+  shareholding: https://www.ciments-hoffmann.com/fr/investisseurs/la-vie-du-titre/actionnariat-du-groupe-hoffmann-green/
+  governance: https://www.ciments-hoffmann.com/fr/investisseurs/la-gouvernance/
+rss: []
+webcast_links:
+- https://player.vimeo.com/video/1032261636?background=1
+platforms:
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 5
+manual: {}

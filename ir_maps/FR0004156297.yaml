@@ -1,0 +1,23 @@
+company: LINEDATA SERVICES
+isin: FR0004156297
+checked_at: '2026-12-01T00:14:53+00:00'
+website: linedata.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://www.linedata.com/lenders-and-lessors/equipment-finance
+pages:
+  press_releases: https://www.linedata.com/newsroom/news-press
+  reports: https://www.linedata.com/linedata-global-asset-management-survey-2023-key-findings-report
+  calendar: https://www.linedata.com/newsroom/events
+  governance: https://www.linedata.com/investor-relations/corporate-governance
+  email_alerts: https://linedata.integrityline.app/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCuRMSIEuquGhYne8lEjNU0Q
+- https://www.youtube.com/embed/ZCwRoPb962U?rel=0
+platforms:
+- cision
+pdf_links_seen: 2
+needs_js: false
+notes: []
+requests: 6
+manual: {}

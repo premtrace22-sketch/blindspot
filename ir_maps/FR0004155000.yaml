@@ -1,0 +1,18 @@
+company: GROUPE SFPI
+isin: FR0004155000
+checked_at: '2026-12-01T00:10:54+00:00'
+website: sfpi.fr
+website_evidence: name-based guess, company name found on the page
+ir_page: https://www.sfpi.fr/bourse-marseille/
+pages:
+  press_releases: https://www.sfpi.fr/actualites/
+rss:
+- https://www.sfpi.fr/comments/feed/
+- https://www.sfpi.fr/feed/
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 6
+manual: {}

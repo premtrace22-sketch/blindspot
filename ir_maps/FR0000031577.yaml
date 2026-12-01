@@ -1,0 +1,24 @@
+company: VIRBAC SA
+isin: FR0000031577
+checked_at: '2026-12-01T00:23:56+00:00'
+website: virbac.com
+website_evidence: cited 29x in 12 filings
+ir_page: https://corporate.virbac.com/home/investors/shareholders-area.html
+pages:
+  press_releases: https://corporate.virbac.com/home/news-media/news/pagecontent/toutes-les-actualites-presse-vir/virbac-over-320-million-investments-france.html
+  reports: https://corporate.virbac.com/home/investors/other-regulated-information.html
+  presentations: https://corporate.virbac.com/home/investors/analysts-investors-presentations.html
+  calendar: https://corporate.virbac.com/home/investors/financial-calendar.html
+  analyst_coverage: https://corporate.virbac.com/home/investors/analysts-investors-presentations.html
+  governance: https://corporate.virbac.com/home/investors/shareholders-area.html#PanelNav1-1-5
+rss: []
+webcast_links:
+- https://app.livestorm.co/virbac-france/virbac-2026-half-year-results-webcast
+- https://corporate.virbac.com/files/live/sites/virbac-corporate/files/contributed/7-Investors/02-Other%20information/2026/EN/AG/Video%20webcast%20of%20the%20annual%20general%20meeting.pdf
+- https://event.summitcast.com/view/avibSrFufLKeoLRAEgMxy6/guest_book?session_id=U4pRxb57ayLBmFDYur7eba
+platforms: []
+pdf_links_seen: 29
+needs_js: false
+notes: []
+requests: 8
+manual: {}

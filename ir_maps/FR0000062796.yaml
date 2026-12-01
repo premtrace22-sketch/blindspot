@@ -1,0 +1,19 @@
+company: MAISON POMMERY & ASSOCIES SA
+isin: FR0000062796
+checked_at: '2026-12-01T00:51:29+00:00'
+website: maisonpommery.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://www.maisonpommery.com/investisseurs-medias/
+pages:
+  press_releases: https://www.maisonpommery.com/publications-communiques/
+  shareholding: https://www.maisonpommery.com/investisseurs-medias/actionnariat/
+  governance: https://www.maisonpommery.com/investisseurs-medias/gouvernance/
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 22
+needs_js: false
+notes: []
+requests: 8
+manual: {}

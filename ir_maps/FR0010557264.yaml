@@ -1,0 +1,30 @@
+company: AB SCIENCE SA
+isin: FR0010557264
+checked_at: '2026-12-01T00:41:13+00:00'
+website: ab-science.com
+website_evidence: cited 20x in 26 filings
+ir_page: https://www.ab-science.com/fr/investisseurs/
+pages:
+  press_releases: https://www.ab-science.com/fr/communiques-de-presse/?univers=public
+  reports: https://www.ab-science.com/corporate-and-regulated-information/
+  calendar: https://www.ab-science.com/ab-science-provides-an-update-on-its-development-plan-and-financial-calendar-following-a-sponsor-good-clinical-practice-inspection/
+  webcasts: https://player.vimeo.com/video/1236161152
+rss:
+- https://www.ab-science.com/feed/
+- https://www.ab-science.com/fr/feed/
+webcast_links:
+- https://player.vimeo.com/video/1236161152
+- https://www.ab-science.com/fr/resume-du-webcast-sur-la-mastocytose-systemique-indolente/
+- https://www.ab-science.com/fr/summary-of-the-webcast-held-on-december-16-2024/
+- https://www.ab-science.com/fr/webcast-en-direct-le-jeudi-17-decembre-2020-sur-les-resultats-du-masitinib-dans-la-maladie-dalzheimer/
+- https://www.ab-science.com/fr/webcast-sur-le-masitinib-dans-lasthme-severe-le-lundi-2-decembre-2019/
+- https://www.ab-science.com/news-and-media/webcasts/
+platforms:
+- boursorama
+- cision
+- investis
+pdf_links_seen: 3
+needs_js: false
+notes: []
+requests: 7
+manual: {}

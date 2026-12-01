@@ -1,0 +1,21 @@
+company: ENTECH SACA
+isin: FR0014004362
+checked_at: '2026-12-01T00:43:12+00:00'
+website: entech-se.com
+website_evidence: cited 25x in 13 filings
+ir_page: https://entech-se.com/
+pages:
+  press_releases: https://entech-se.com/actualites/
+  calendar: https://entech-se.com/investisseurs/agenda-contact/
+  governance: https://entech-se.com/engagements/responsabilite-societale-dentreprise-rse/gouvernance/
+rss: []
+webcast_links:
+- https://player.vimeo.com/progressive_redirect/playback/866673412/rendition/1080p/file.mp4?loc=external&signature=ace0ef9ddaeba8076887c1afa137990b716314b11e9b2505de84f17c4446fc33#t=0.001
+- https://www.youtube.com/channel/UCsyxkQ8wICZlOAcpIOVxasw
+platforms:
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 5
+manual: {}

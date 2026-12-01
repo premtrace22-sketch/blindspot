@@ -1,0 +1,21 @@
+company: COMPAGNIE LEBON
+isin: FR0000121295
+checked_at: '2026-12-01T12:43:31+00:00'
+website: null
+website_evidence: no website in filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.lebon.fr/: ConnectError [Errno 61] Connection refused'
+- 'https://lebon.fr/: ConnectError [Errno 61] Connection refused'
+- 'https://www.groupe-lebon.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-lebon.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.lebon-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://lebon-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

@@ -1,0 +1,39 @@
+company: MAAT PHARMA SACA
+isin: FR0012634822
+checked_at: '2026-12-01T00:50:52+00:00'
+website: maatpharma.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://www.maatpharma.com/investors/
+pages:
+  press_releases: https://www.maatpharma.com/news/#press
+  reports: https://www.maatpharma.com/investors/#inforegle
+  presentations: https://www.maatpharma.com/investors/#presentations
+  calendar: https://www.maatpharma.com/investors/#presentations
+  webcasts: https://youtu.be/4RZEwUOYAcc?si=8cHFtu8cKJNQqF7I
+  analyst_coverage: https://www.maatpharma.com/news/#media
+  governance: https://www.maatpharma.com/investors/#inforegle
+  email_alerts: https://www.maatpharma.com/newsletter/
+rss:
+- https://www.maatpharma.com/feed/
+webcast_links:
+- https://www.maatpharma.com/investors-webcast-12-13-21/
+- https://www.youtube.com/watch?v=BUurrmBPGqQ
+- https://www.youtube.com/watch?v=ZL16e6lyFK0
+- https://www.youtube.com/watch?v=pUS9pdqJu7c
+- https://www.youtube.com/watch?v=t97VMatcbFc
+- https://youtu.be/4RZEwUOYAcc?si=8cHFtu8cKJNQqF7I
+- https://youtu.be/YSd2ZuvjxkY
+platforms:
+- boursorama
+- investis
+pdf_links_seen: 125
+needs_js: false
+notes:
+- 'https://www.pharma.com/: ConnectError [Errno 54] Connection reset by peer'
+- 'https://pharma.com/: ConnectTimeout timed out'
+- 'https://www.maat.com/: ConnectError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable
+  to get local '
+- 'https://maat.com/: ConnectError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable
+  to get local '
+requests: 9
+manual: {}

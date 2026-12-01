@@ -1,0 +1,16 @@
+company: GROUPE CRIT
+isin: FR0000036675
+checked_at: '2026-12-01T12:46:00+00:00'
+website: null
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'crit.fr (weak evidence: name not in domain, or a guess) has no investor-relations page: probably not
+  the corporate site; review by hand'
+manual: {}

@@ -1,0 +1,25 @@
+company: ROCHE BOBOIS SA
+isin: FR0013344173
+checked_at: '2026-12-01T00:18:58+00:00'
+website: finance-roche-bobois.com
+website_evidence: cited 4x in 4 filings
+ir_page: https://www.finance-roche-bobois.com/fr/informations-financieres/rapports/
+pages:
+  press_releases: https://www.finance-roche-bobois.com/fr/alerte-publication.html
+  reports: https://www.finance-roche-bobois.com/fr/informations-financieres/rapports/
+  presentations: https://www.finance-roche-bobois.com/fr/informations-financieres/presentation/
+  calendar: https://www.finance-roche-bobois.com/fr/bourse/agenda/
+  shareholding: https://www.finance-roche-bobois.com/fr/bourse/structure-du-capital.html
+  governance: https://www.finance-roche-bobois.com/fr/societe/gouvernance.html
+  email_alerts: https://www.finance-roche-bobois.com/fr/alerte-publication.html
+rss: []
+webcast_links:
+- https://www.youtube.com/watch?v=jkNrDghD_0c
+platforms:
+- actusnews
+- investis
+pdf_links_seen: 8
+needs_js: false
+notes: []
+requests: 7
+manual: {}

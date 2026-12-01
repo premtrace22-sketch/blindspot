@@ -1,0 +1,33 @@
+company: NOVACYT
+isin: FR0010397232
+checked_at: '2026-12-01T00:16:46+00:00'
+website: novacyt.com
+website_evidence: cited 28x in 15 filings
+ir_page: https://novacyt.com/investors/presentations/
+pages:
+  press_releases: https://novacyt.com/news/
+  reports: https://novacyt.com/investors/other-regulated-information/
+  presentations: https://novacyt.com/investors/presentations/
+  calendar: https://novacyt.com/investors/corporate-calendar/
+  governance: https://novacyt.com/investors/general-meetings/
+rss:
+- https://novacyt.com/investors/corporate-calendar/feed/
+- https://novacyt.com/investors/other-regulated-information/feed/
+- https://novacyt.com/investors/presentations/feed/
+webcast_links:
+- https://novacyt.com/wp-content/uploads/2024/04/Novacyt-2021-Investors-Webcast-Final-11.08.21-1.pdf
+- https://player.vimeo.com/video/1084565948?dnt=1&app_id=122963&controls=1&hd=1&autohide=1&autoplay=0
+- https://player.vimeo.com/video/1126125292?dnt=1&app_id=122963&controls=1&hd=1&autohide=1&autoplay=0
+- https://player.vimeo.com/video/1127804728?dnt=1&app_id=122963&controls=1&hd=1&autohide=1&autoplay=0
+- https://www.youtube.com/embed/0LbPWni0yGw?feature=oembed
+- https://www.youtube.com/embed/C3ni7eFYZcE?feature=oembed
+- https://www.youtube.com/embed/CFUwQ8dHbS0?feature=oembed
+- https://www.youtube.com/embed/H8gS9h_v2qE?feature=oembed
+- https://www.youtube.com/embed/Jc5kHZVhmr8?feature=oembed
+- https://www.youtube.com/embed/TXW7F46oNtg?feature=oembed
+platforms: []
+pdf_links_seen: 287
+needs_js: false
+notes: []
+requests: 8
+manual: {}

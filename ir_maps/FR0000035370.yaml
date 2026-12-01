@@ -1,0 +1,23 @@
+company: BASTIDE LE CONFORT MEDICAL
+isin: FR0000035370
+checked_at: '2026-12-01T00:05:14+00:00'
+website: bastide-groupe.fr
+website_evidence: cited 13x in 15 filings
+ir_page: https://bastide-groupe.fr/investisseurs/documentation/lettres-aux-actionnaires/
+pages:
+  press_releases: https://bastide-groupe.fr/investisseurs/laction-blcm/communiques-de-presse/
+  reports: https://bastide-groupe.fr/investisseurs/documentation/rapports-financiers/
+  presentations: https://bastide-groupe.fr/investisseurs/documentation/presentations/
+  governance: https://bastide-groupe.fr/nous-connaitre/gouvernance/
+rss:
+- https://bastide-groupe.fr/comments/feed/
+- https://bastide-groupe.fr/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCc1I0rnnFfqJGl4Edg4lV2w
+platforms:
+- investis
+pdf_links_seen: 232
+needs_js: false
+notes: []
+requests: 7
+manual: {}

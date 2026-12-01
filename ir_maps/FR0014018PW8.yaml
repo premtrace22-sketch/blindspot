@@ -1,0 +1,22 @@
+company: DATE DEVELOPPEMENT ET APPLIC
+isin: FR0014018PW8
+checked_at: '2026-12-01T00:42:23+00:00'
+website: date-bourse.com
+website_evidence: cited 2x in 3 filings
+ir_page: https://www.date-bourse.com/
+pages:
+  press_releases: https://www.boursier.com/actualites/news/introductions-d-a-t-e-candidat-pour-euronext-growth-991193.html
+  webcasts: https://www.youtube.com/watch?si=xlwf6b-dbquT5si_&v=PMFKutvAQQ4&feature=youtu.be
+rss: []
+webcast_links:
+- https://www.youtube.com/embed/-pCLEuJXl3Q?si=wG2P9AYM-VzdoD2t
+- https://www.youtube.com/embed/JwE9ZVo-Wlc?si=rrSYnFDtueP6lYnr
+- https://www.youtube.com/watch?si=xlwf6b-dbquT5si_&v=PMFKutvAQQ4&feature=youtu.be
+- https://www.youtube.com/watch?v=-pCLEuJXl3Q&t=110s
+- https://www.youtube.com/watch?v=JwE9ZVo-Wlc&t=3s
+platforms: []
+pdf_links_seen: 11
+needs_js: false
+notes: []
+requests: 2
+manual: {}

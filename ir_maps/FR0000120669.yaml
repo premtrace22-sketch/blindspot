@@ -1,0 +1,26 @@
+company: NORTH ATLANTIC ENERGIES
+isin: FR0000120669
+checked_at: '2026-12-01T00:16:28+00:00'
+website: northatlantic.fr
+website_evidence: cited 11x in 10 filings
+ir_page: https://northatlantic.fr/actionnaires/accueil/
+pages:
+  press_releases: https://northatlantic.fr/actionnaires/accueil/
+  reports: https://northatlantic.fr/actionnaires/communiques-et-informations-financieres/
+  presentations: https://northatlantic.fr/actionnaires/assemblee-generale/
+  calendar: https://northatlantic.fr/actionnaires/accueil/calendrier-financier-previsionnel-2026/
+  governance: https://northatlantic.fr/actionnaires/gouvernance/
+rss:
+- https://northatlantic.fr/feed/
+webcast_links:
+- https://edge.media-server.com/mmc/p/cazqipez
+- https://edge.media-server.com/mmc/p/sxhd2wxs
+- https://edge.media-server.com/mmc/p/xjwsnyqa
+- https://www.youtube.com/@NorthAtlanticenFrance
+platforms:
+- globenewswire
+pdf_links_seen: 163
+needs_js: false
+notes: []
+requests: 8
+manual: {}

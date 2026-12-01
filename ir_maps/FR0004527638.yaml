@@ -1,0 +1,23 @@
+company: EXEL INDUSTRIES SA-A SHS
+isin: FR0004527638
+checked_at: '2026-12-01T00:08:19+00:00'
+website: exel-industries.com
+website_evidence: cited 2x in 2 filings
+ir_page: https://www.exel-industries.com/espace-investisseurs/
+pages:
+  press_releases: https://www.exel-industries.com/actualites/
+  reports: https://www.exel-industries.com/publications-financieres/
+  presentations: https://www.exel-industries.com/events/communique-de-presse-sur-les-resultats-annuels-2025-2026-avant-bourse-et-presentation-aux-investisseurs/
+  governance: https://www.exel-industries.com/groupe/gouvernance/
+rss:
+- https://www.exel-industries.com/comments/feed/
+- https://www.exel-industries.com/feed/
+webcast_links: []
+platforms:
+- euroland
+- investis
+pdf_links_seen: 2
+needs_js: false
+notes: []
+requests: 6
+manual: {}

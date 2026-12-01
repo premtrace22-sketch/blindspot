@@ -1,0 +1,16 @@
+company: TRIGANO SA
+isin: FR0005691656
+checked_at: '2026-12-01T00:22:54+00:00'
+website: trigano.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://trigano.com/en/brands/our-services/finance/
+pages: {}
+rss:
+- https://trigano.com/en/brands/our-services/finance/feed/
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 4
+manual: {}

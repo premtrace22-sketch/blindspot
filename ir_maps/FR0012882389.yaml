@@ -1,0 +1,26 @@
+company: EQUASENS
+isin: FR0012882389
+checked_at: '2026-12-01T00:07:42+00:00'
+website: equasens.com
+website_evidence: cited 15x in 19 filings
+ir_page: https://equasens.com/investisseurs/espace-actionnaires/
+pages:
+  press_releases: https://equasens.com/actualites/
+  reports: https://equasens.com/investisseurs/information-reglementee/
+  presentations: https://equasens.com/le-groupe/
+  calendar: https://equasens.com/investisseurs/agenda/
+  governance: https://equasens.com/investisseurs/gouvernance/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCIjUi4OYqOoGO8aQNQJkySg
+- https://www.youtube.com/watch?v=G88rRzWeZmc&feature=youtu.be
+- https://youtu.be/aMZkff-dhCQ
+platforms:
+- eqs
+- investis
+- wcm
+pdf_links_seen: 135
+needs_js: false
+notes: []
+requests: 8
+manual: {}

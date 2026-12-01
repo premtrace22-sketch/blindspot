@@ -1,0 +1,27 @@
+company: MERSEN
+isin: FR0000039620
+checked_at: '2026-12-01T12:51:48+00:00'
+website: mersen.com
+website_evidence: cited 32x in 18 filings
+ir_page: null
+pages:
+  reports: https://uk.mersen.com/en/whistleblowing-contact-form-uk
+rss: []
+webcast_links:
+- https://www.youtube.com/user/MersenGroup
+platforms: []
+pdf_links_seen: 10
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://uk.mersen.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://uk.mersen.com/investisseurs/''
+
+  For '
+- 'https://uk.mersen.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://uk.mersen.com/investors/''
+
+  For more'
+- 'https://uk.mersen.com/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://uk.mersen.com/finance/''
+
+  For more i'
+requests: 8
+manual: {}

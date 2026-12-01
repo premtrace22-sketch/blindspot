@@ -1,0 +1,23 @@
+company: OSE IMMUNO
+isin: FR0012127173
+checked_at: '2026-12-01T00:17:45+00:00'
+website: ose-immuno.com
+website_evidence: cited 25x in 23 filings
+ir_page: https://www.ose-immuno.com/lettre-aux-actionnaires/
+pages:
+  press_releases: https://www.ose-immuno.com/communique-de-presse/
+  reports: https://www.ose-immuno.com/publications-scientifiques/
+  presentations: https://www.ose-immuno.com/notre-societe/#presentation
+  calendar: https://www.ose-immuno.com/agenda/
+  webcasts: https://bit.ly/3UpDfL8
+  email_alerts: https://www.ose-immuno.com/newsletters/
+rss: []
+webcast_links:
+- https://www.ose-immuno.com/wp-content/uploads/2026/08/OSE-PR_FR_260827_Lusvertikimab-KOL-webcast-2026-vdef.pdf
+platforms:
+- investis
+pdf_links_seen: 40
+needs_js: false
+notes: []
+requests: 7
+manual: {}

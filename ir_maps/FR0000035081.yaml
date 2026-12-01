@@ -1,0 +1,23 @@
+company: ICADE
+isin: FR0000035081
+checked_at: '2026-12-01T00:12:37+00:00'
+website: icade.fr
+website_evidence: cited 21x in 19 filings
+ir_page: https://www.icade.fr/finance/actionnaires
+pages:
+  press_releases: https://www.icade.fr/newsroom/actualites
+  reports: https://www.icade.fr/finance/publications
+  calendar: https://www.icade.fr/finance/agenda-financier
+  webcasts: https://icade.engagestream.euronext.com/q3_2026_results
+  analyst_coverage: https://www.icade.fr/finance/actionnaires/analystes
+  governance: https://www.icade.fr/finance/assemblee-generale
+  email_alerts: https://www.icade.fr/groupe/alerte-fraude
+rss: []
+webcast_links:
+- https://www.youtube.com/user/IcadeOfficiel
+platforms: []
+pdf_links_seen: 50
+needs_js: false
+notes: []
+requests: 6
+manual: {}

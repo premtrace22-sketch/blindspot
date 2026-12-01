@@ -1,0 +1,24 @@
+company: VETOQUINOL SA
+isin: FR0004186856
+checked_at: '2026-12-01T00:23:41+00:00'
+website: vetoquinol.com
+website_evidence: cited 16x in 8 filings
+ir_page: https://www.vetoquinol.com/fr/investisseurs
+pages:
+  press_releases: https://www.vetoquinol.com/fr/actualites
+  reports: https://www.vetoquinol.com/fr/publications?s=rapport%20des%20commissaires&items_per_page=10&f%5B0%5D=publication_type%3AAssembl%C3%A9es%20g%C3%A9n%C3%A9rales&_wrapper_format=html
+  calendar: https://www.vetoquinol.com/fr/investisseurs/agenda
+  shareholding: https://www.vetoquinol.com/fr/publications?s=&items_per_page=10&f%5B0%5D=publication_type%3ADroits%20de%20vote
+  governance: https://www.vetoquinol.com/fr/video-assemblee-generale-vetoquinol-sa-20-mai-2026-french
+rss: []
+webcast_links: []
+platforms:
+- boursorama
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.vetoquinol.com/fr/publications?s=rapport%20des%20commissaires&items_per_page=10&f%5B0%5D=publication_type%3AAssembl%C3%A9es%20g%C3%A9n%C3%A9rales&_wrapper_format=html:
+  HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.vetoquinol.com/fr/publications'
+requests: 6
+manual: {}

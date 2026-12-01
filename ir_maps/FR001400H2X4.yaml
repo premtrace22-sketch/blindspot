@@ -1,0 +1,22 @@
+company: TONNER DRONES
+isin: FR001400H2X4
+checked_at: '2026-12-01T01:00:01+00:00'
+website: tonnerdrones.com
+website_evidence: 'name-based guess: company name in the page title'
+ir_page: https://tonnerdrones.com/shareholders-general-meetings/
+pages:
+  press_releases: https://tonnerdrones.com/press-releases/
+  reports: https://tonnerdrones.com/regulated-information/
+  governance: https://tonnerdrones.com/shareholders-general-meetings/
+rss: []
+webcast_links: []
+platforms:
+- globenewswire
+- investis
+pdf_links_seen: 302
+needs_js: false
+notes:
+- 'https://www.tonner.fr/: ConnectError [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)'
+- robots.txt disallows https://tonner.fr/
+requests: 9
+manual: {}

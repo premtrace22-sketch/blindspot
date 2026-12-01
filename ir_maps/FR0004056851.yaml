@@ -1,0 +1,37 @@
+company: VALNEVA SE
+isin: FR0004056851
+checked_at: '2026-12-01T00:23:21+00:00'
+website: valneva.com
+website_evidence: cited 22x in 29 filings
+ir_page: https://valneva.com/investors/shareholder-structure/
+pages:
+  press_releases: https://valneva.com/media/press-releases/
+  reports: https://valneva.com/research-development/scientific-publications-2/
+  presentations: https://valneva.com/investors/corporate-presentations/
+  calendar: https://valneva.com/investors/calendar/
+  webcasts: https://valneva.com/investors/videos-and-webcasts/
+  analyst_coverage: https://valneva.com/investors/analysts/
+  shareholding: https://valneva.com/investors/shareholder-structure/
+  governance: https://valneva.com/investors/shareholder-structure/
+  email_alerts: https://www.youtube.com/channel/UCqg4kgG6Nk8BXaCfAowxR4Q
+rss:
+- https://valneva.com/comments/feed/
+- https://valneva.com/feed/
+- https://valneva.com/home/feed/
+webcast_links:
+- https://channel.royalcast.com/valnevafr/#!/valnevafr/20210623_1
+- https://channel.royalcast.com/webcast/valnevafr/20200617_1/
+- https://channel.royalcast.com/webcast/valnevafr/20201222_1
+- https://edge.media-server.com/mmc/p/4n8iegdt
+- https://edge.media-server.com/mmc/p/6wzgxkji/
+- https://edge.media-server.com/mmc/p/ck932u2n/
+- https://edge.media-server.com/mmc/p/hom3riyt/
+- https://edge.media-server.com/mmc/p/kkyrijxj
+- https://edge.media-server.com/mmc/p/mmuf83o5/
+- https://edge.media-server.com/mmc/p/odvcszsa
+platforms: []
+pdf_links_seen: 17
+needs_js: false
+notes: []
+requests: 9
+manual: {}

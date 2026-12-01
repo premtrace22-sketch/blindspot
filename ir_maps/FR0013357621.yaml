@@ -1,0 +1,21 @@
+company: WAVESTONE
+isin: FR0013357621
+checked_at: '2026-12-01T00:24:15+00:00'
+website: wavestone.com
+website_evidence: cited 4x in 43 filings
+ir_page: https://www.wavestone.com/en/investors/shareholders-handbook/
+pages:
+  press_releases: https://www.wavestone.com/en/who-we-are/news/
+  reports: https://www.wavestone.com/en/investors/regulated-information/
+  calendar: https://www.wavestone.com/en/investors/financial-calendar/
+  governance: https://www.wavestone.com/en/investors/general-meeting-documents/
+rss: []
+webcast_links:
+- https://www.youtube.com/c/wavestone
+platforms:
+- investis
+pdf_links_seen: 2
+needs_js: false
+notes: []
+requests: 6
+manual: {}

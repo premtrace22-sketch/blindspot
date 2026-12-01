@@ -1,0 +1,24 @@
+company: EURAZEO SE
+isin: FR0000121121
+checked_at: '2026-12-01T00:07:51+00:00'
+website: eurazeo.com
+website_evidence: cited 46x in 60 filings
+ir_page: https://www.eurazeo.com/fr/metiers/private-debt/asset-based-finance
+pages:
+  press_releases: https://www.eurazeo.com/fr/newsroom/communique-de-presse
+  reports: https://www.eurazeo.com/fr/publications/publications-institutionnelles
+  calendar: https://www.eurazeo.com/fr/shareholders/calendrier-financier
+  analyst_coverage: https://www.eurazeo.com/fr/shareholders/couverture-analystes
+  governance: https://www.eurazeo.com/fr/groupe/gouvernance-eurazeo
+  email_alerts: https://www.eurazeo.com/fr/metiers/private-debt/asset-based-finance
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCGMiQLwCUtUrHvuJRVzJFXQ
+- https://www.youtube.com/embed/DCaKHBLsPi4?si=ZpkTcLl7eu4W6s9h
+platforms:
+- investis
+pdf_links_seen: 10
+needs_js: false
+notes: []
+requests: 6
+manual: {}

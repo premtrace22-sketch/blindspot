@@ -1,0 +1,23 @@
+company: CEGEDIM SA
+isin: FR0000053506
+checked_at: '2026-12-01T00:06:13+00:00'
+website: cegedim.fr
+website_evidence: cited 34x in 22 filings
+ir_page: https://www.cegedim.fr/finance/profil/Pages/profil.aspx
+pages:
+  press_releases: https://www.cegedim.fr/finance/profil/Pages/profil.aspx#collapse_16
+  reports: https://www.cegedim.fr/finance/profil/Pages/profil.aspx#collapse_15
+  presentations: https://www.cegedim.fr/groupe/presentation/Pages/Presentation.aspx
+  calendar: https://www.cegedim.fr/finance/agenda/Pages/default.aspx
+  webcasts: https://www.cegedim.fr/finance/action/Pages/replay.aspx
+  shareholding: https://www.cegedim.fr/finance/action/Pages/actionnariat.aspx
+  governance: https://www.cegedim.fr/finance/profil/Pages/profil.aspx#collapse_13
+rss: []
+webcast_links:
+- https://www.cegedim.fr/webcast
+platforms: []
+pdf_links_seen: 10
+needs_js: false
+notes: []
+requests: 8
+manual: {}

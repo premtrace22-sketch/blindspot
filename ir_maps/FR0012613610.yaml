@@ -1,0 +1,22 @@
+company: PRODWAYS GROUP SA
+isin: FR0012613610
+checked_at: '2026-12-01T00:18:25+00:00'
+website: prodways-group.com
+website_evidence: cited 2x in 1 filings
+ir_page: https://www.prodways-group.com/investir-chez-prodways-group/finance-informations-financieres
+pages:
+  press_releases: https://www.prodways-group.com/investir-chez-prodways-group/finance-informations-financieres#cp
+  reports: https://www.prodways-group.com/investir-chez-prodways-group/finance-informations-financieres
+  calendar: https://www.prodways-group.com/blog
+  governance: https://www.prodways-group.com/gouvernance
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UC6u6xaaPGzLm78wefkwgdPg
+platforms:
+- actusnews
+- boursorama
+pdf_links_seen: 32
+needs_js: false
+notes: []
+requests: 6
+manual: {}

@@ -1,0 +1,30 @@
+company: CARVOLIX SA
+isin: FR0013333077
+checked_at: '2026-12-01T00:05:55+00:00'
+website: carvolix.eu
+website_evidence: cited 14x in 24 filings
+ir_page: https://www.carvolix.eu/investors/
+pages:
+  press_releases: https://www.carvolix.eu/news/
+  reports: https://www.carvolix.eu/investors/#regulated-information
+rss:
+- https://www.carvolix.eu/comments/feed/
+- https://www.carvolix.eu/feed/
+webcast_links:
+- https://player.vimeo.com/video/1009095336?h=6bb75b859f
+- https://player.vimeo.com/video/1009095336?h=6bb75b859f&autoplay=1
+- https://player.vimeo.com/video/1009095336?h=6bb75b859f&autoplay=1&loop=1&autopause=0&muted=1
+- https://player.vimeo.com/video/1017850078?h=635471cf57
+- https://player.vimeo.com/video/1022445420?h=28fe5fcf7d&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=0
+- https://player.vimeo.com/video/1034229217?h=2d0406f2cd
+- https://player.vimeo.com/video/1034229217?h=2d0406f2cd&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=0
+- https://player.vimeo.com/video/1097787403?h=cdc0b224be&badge=0&autopause=0&player_id=0&app_id=58479
+- https://player.vimeo.com/video/1156075952?h=03617ced37&badge=0&autopause=0&player_id=0&app_id=58479
+- https://player.vimeo.com/video/524338522?dnt=1&app_id=122963
+platforms:
+- investis
+pdf_links_seen: 99
+needs_js: false
+notes: []
+requests: 5
+manual: {}

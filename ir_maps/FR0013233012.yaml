@@ -1,0 +1,33 @@
+company: INVENTIVA SA
+isin: FR0013233012
+checked_at: '2026-12-01T00:13:34+00:00'
+website: inventivapharma.com
+website_evidence: cited 28x in 40 filings
+ir_page: https://inventivapharma.com/investors/governance/#shareholder-newsletter
+pages:
+  press_releases: https://inventivapharma.com/investors/news-events/#press-releases
+  reports: https://inventivapharma.com/our-science/#publications
+  calendar: https://inventivapharma.com/investors/news-events/#events
+  analyst_coverage: https://inventivapharma.com/investors/stocks/#analyst-coverage
+  governance: https://inventivapharma.com/investors/governance/#governance-documents
+  email_alerts: https://inventivapharma.com/investors/governance/#shareholder-newsletter
+rss: []
+webcast_links:
+- https://cc.webcasts.com/morg007/091426a_js/?entity=154_MKPHWWO
+- https://edge.media-server.com/mmc/p/utvoidph
+- https://inventivapharma.com/wp-content/uploads/inventiva-documents/Inventiva-PR-EN-Webcast-invitation-H1-2021-09-10-2021.pdf
+- https://inventivapharma.com/wp-content/uploads/inventiva-documents/Inventiva-PR-FY-2025-Results-Webcast-EN-03-23-2026.pdf
+- https://inventivapharma.com/wp-content/uploads/inventiva-documents/Inventiva-PR-LEGEND-Webcast-announcement-EN-03-13-2024-1.pdf
+- https://inventivapharma.com/wp-content/uploads/inventiva-documents/Inventiva-PR-Webcast-invitation-FY-2020-23-02-2021-EN.pdf
+- https://inventivapharma.com/wp-content/uploads/inventiva-documents/Inventiva-PR-Webcast-invitation-FY-2021-28-02-2022-EN.pdf
+- https://inventivapharma.com/wp-content/uploads/inventiva-documents/Inventiva-PR-Webcast-invitation-FY-2022-EN-17.03.2023.pdf
+- https://inventivapharma.com/wp-content/uploads/inventiva-documents/Inventiva-PR-Webcast-invitation-FY-2023-EN-03-22-2024.pdf
+- https://inventivapharma.com/wp-content/uploads/inventiva-documents/Inventiva-PR-Webcast-invitation-FY-2024-EN-03-19-2025-.pdf
+platforms:
+- cision
+- investis
+pdf_links_seen: 349
+needs_js: false
+notes: []
+requests: 7
+manual: {}

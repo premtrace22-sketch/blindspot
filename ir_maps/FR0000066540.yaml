@@ -1,0 +1,27 @@
+company: HERIGE
+isin: FR0000066540
+checked_at: '2026-12-01T12:46:35+00:00'
+website: null
+website_evidence: cited 2x in 2 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.herige-industries.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.herige-industries.fr/''
+
+  For mor'
+- 'https://herige-industries.fr/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://herige-industries.fr/''
+
+  For more in'
+- 'https://www.herige.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.hugedomains.com/domain_profile'
+- 'https://herige.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.hugedomains.com/domain_profile'
+- 'https://www.groupe-herige.com/: ConnectError [Errno 61] Connection refused'
+- 'https://groupe-herige.com/: ConnectError [Errno 61] Connection refused'
+- 'https://www.herige-group.com/: ConnectError [Errno 61] Connection refused'
+- 'https://herige-group.com/: ConnectError [Errno 61] Connection refused'
+- 'no verified website: review by hand'
+manual: {}

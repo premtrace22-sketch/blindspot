@@ -1,0 +1,20 @@
+company: ARGAN
+isin: FR0010481960
+checked_at: '2026-12-01T00:04:33+00:00'
+website: argan.fr
+website_evidence: cited 38x in 36 filings
+ir_page: https://www.argan.fr/
+pages:
+  press_releases: https://www.argan.fr/actualites/
+  presentations: https://www.argan.fr/
+  calendar: https://www.argan.fr/agenda/
+  governance: https://www.argan.fr/notre-gouvernance/
+rss: []
+webcast_links:
+- https://www.youtube.com/@arganlogistique/featured
+platforms: []
+pdf_links_seen: 3
+needs_js: false
+notes: []
+requests: 6
+manual: {}

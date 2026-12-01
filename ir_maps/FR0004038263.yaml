@@ -1,0 +1,20 @@
+company: PARROT SA
+isin: FR0004038263
+checked_at: '2026-12-01T00:56:00+00:00'
+website: parrot.com
+website_evidence: cited 9x in 10 filings
+ir_page: https://www.parrot.com/en/corporate
+pages:
+  press_releases: https://www.parrot.com/en/newsroom/enhanced-obstacle-avoidance-secure-flights
+  reports: https://www.parrot.com/en/corporate/reports
+  calendar: https://www.parrot.com/en/corporate/calendar-contact
+rss: []
+webcast_links:
+- https://www.youtube.com/parrot
+platforms:
+- cision
+pdf_links_seen: 9
+needs_js: false
+notes: []
+requests: 6
+manual: {}

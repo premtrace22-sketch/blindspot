@@ -1,0 +1,25 @@
+company: LACROIX GROUP
+isin: FR0000066607
+checked_at: '2026-12-01T00:14:19+00:00'
+website: lacroix-group.com
+website_evidence: cited 4x in 4 filings
+ir_page: https://www.lacroix-group.com/investors/
+pages:
+  press_releases: https://www.lacroix-group.com/news-medias/press-releases/
+  reports: https://www.lacroix-group.com/investors/publications-and-results/
+  calendar: https://www.lacroix-group.com/events/2027-financial-calendar/
+  governance: https://www.lacroix-group.com/investors/general-meetings/
+  email_alerts: https://www.lacroix-group.com/alert-procedure/
+rss:
+- https://www.lacroix-group.com/comments/feed/
+- https://www.lacroix-group.com/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCDMgHNzLLo0nbyX9SUE4SXg
+- https://www.youtube.com/watch?v=k62C4ncGZf8
+platforms:
+- investis
+pdf_links_seen: 41
+needs_js: false
+notes: []
+requests: 6
+manual: {}

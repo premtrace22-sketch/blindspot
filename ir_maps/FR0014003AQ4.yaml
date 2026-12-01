@@ -1,0 +1,23 @@
+company: EXPLOSIFS PROD. CHI
+isin: FR0014003AQ4
+checked_at: '2026-12-01T00:08:21+00:00'
+website: epc-groupe.com
+website_evidence: cited 45x in 23 filings (domain does not contain the company name)
+ir_page: https://www.epc-groupe.com/investisseurs
+pages:
+  press_releases: https://www.epc-groupe.com/actualites/une-edition-reussie-pour-le-seminaire-financier
+  reports: https://www.epc-groupe.com/actualites/epc-groupe-publie-son-rapport-de-durabilite-2025
+  calendar: https://www.epc-groupe.com/actualites/une-edition-reussie-pour-le-seminaire-financier
+  governance: https://www.epc-groupe.com/notre-gouvernance
+  email_alerts: https://www.epc-groupe.com/dispositif-d-alerte
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCWkqH-rDAQc49EYRUAyqxIA
+platforms:
+- actusnews
+- investis
+pdf_links_seen: 7
+needs_js: false
+notes: []
+requests: 6
+manual: {}

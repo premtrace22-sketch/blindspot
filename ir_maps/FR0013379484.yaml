@@ -1,0 +1,44 @@
+company: SOLUTIONS 30 SE
+isin: FR0013379484
+checked_at: '2026-12-01T12:53:57+00:00'
+website: solutions30.com
+website_evidence: cited 32x in 24 filings
+ir_page: null
+pages:
+  press_releases: https://solutions30.com/news/
+  reports: https://solutions30.com/regulated-information/
+  presentations: https://solutions30.com/financial-results-and-other-presentations/
+  calendar: https://solutions30.com/financial-calendar/
+  governance: https://solutions30.com/general-meeting/
+rss:
+- https://solutions30.com/comments/feed/
+- https://solutions30.com/feed/
+webcast_links:
+- https://channel.royalcast.com/landingpage/solutions30-en/20210127_1/
+- https://channel.royalcast.com/landingpage/solutions30-en/20210429_1/
+- https://channel.royalcast.com/landingpage/solutions30-en/20210728_1/
+- https://channel.royalcast.com/landingpage/solutions30-en/20210930_1
+- https://channel.royalcast.com/landingpage/solutions30-en/20211104_1/
+- https://channel.royalcast.com/landingpage/solutions30-en/20220427_1/
+- https://channel.royalcast.com/landingpage/solutions30-en/20220727_1/
+- https://channel.royalcast.com/landingpage/solutions30-en/20220928_1/
+- https://channel.royalcast.com/landingpage/solutions30-en/20240513_1/
+- https://channel.royalcast.com/landingpage/solutions30-en/20240918_1/
+platforms:
+- cision
+- globenewswire
+pdf_links_seen: 367
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://solutions30.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://solutions30.com/investisseurs/''
+
+  Fo'
+- 'https://solutions30.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://solutions30.com/investors/''
+
+  For mo'
+- 'https://solutions30.com/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://solutions30.com/finance/''
+
+  For more'
+requests: 11
+manual: {}

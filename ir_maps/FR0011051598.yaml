@@ -1,0 +1,31 @@
+company: AMOEBA SAS
+isin: FR0011051598
+checked_at: '2026-12-01T00:04:17+00:00'
+website: amoeba-nature.com
+website_evidence: cited 91x in 27 filings
+ir_page: https://amoeba-nature.com/investisseur/
+pages:
+  press_releases: https://amoeba-nature.com/investisseur/press-releases/
+  reports: https://amoeba-nature.com/investisseur/alerte-publication/
+  calendar: https://amoeba-nature.com/investisseur/agenda/
+  shareholding: https://amoeba-nature.com/investisseur/actionnariat/
+  governance: https://amoeba-nature.com/investisseur/gouvernance/
+  email_alerts: https://amoeba-nature.com/investisseur/alerte-publication/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCP4OFk376FMp8fzFigAryjA
+- https://www.youtube.com/embed/DbF0HNb7eow?feature=oembed
+- https://www.youtube.com/embed/HQRgfPkYIc8?feature=oembed
+- https://www.youtube.com/embed/IDntq82Jtnc?feature=oembed
+- https://www.youtube.com/embed/T0UmpBk0fuk?feature=oembed
+- https://www.youtube.com/embed/WbKWMc3qFjU?feature=oembed
+- https://www.youtube.com/embed/jaRCCp7EvEw?feature=oembed
+platforms:
+- actusnews
+- cision
+- investis
+pdf_links_seen: 31
+needs_js: false
+notes: []
+requests: 7
+manual: {}

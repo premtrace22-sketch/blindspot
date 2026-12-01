@@ -1,0 +1,29 @@
+company: ROCTOOL
+isin: FR0010523167
+checked_at: '2026-12-01T12:53:03+00:00'
+website: roctool.com
+website_evidence: cited 14x in 12 filings
+ir_page: null
+pages:
+  press_releases: https://www.roctool.com/news-releases/#press
+  calendar: https://www.roctool.com/news-releases/#event
+rss:
+- https://www.roctool.com/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCpQ7XUUp1dfrGZDXwGIBiyA
+platforms: []
+pdf_links_seen: 183
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://www.roctool.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.roctool.com/investisseurs/''
+
+  Fo'
+- 'https://www.roctool.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.roctool.com/investors/''
+
+  For mo'
+- 'https://www.roctool.com/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.roctool.com/finance/''
+
+  For more'
+requests: 8
+manual: {}

@@ -1,0 +1,26 @@
+company: CLARANOVA SE
+isin: FR0013426004
+checked_at: '2026-12-01T00:06:20+00:00'
+website: claranova.com
+website_evidence: cited 22x in 8 filings
+ir_page: https://www.claranova.com/espace-actionnaire/
+pages:
+  press_releases: https://www.claranova.com/actualites/
+  reports: https://www.claranova.com/publications?type=rapport-financier
+  presentations: https://www.claranova.com/publications?type=presentation
+  calendar: https://www.claranova.com/agenda-financier/
+  analyst_coverage: https://www.claranova.com/analystes/
+  governance: https://www.claranova.com/gouvernance/
+  email_alerts: https://whistleblowersoftware.com/secure/claranova
+rss:
+- https://www.claranova.com/actualites/feed/
+- https://www.claranova.com/agenda-financier/feed/
+- https://www.claranova.com/publications/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCPwjPMRjdeeTuNRx_pDCuWA
+platforms: []
+pdf_links_seen: 9
+needs_js: false
+notes: []
+requests: 7
+manual: {}

@@ -1,0 +1,27 @@
+company: HYDROGEN REFUELING SOLUTIONS
+isin: FR0014001PM5
+checked_at: '2026-12-01T00:12:33+00:00'
+website: hydrogen-group.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://hydrogen-group.com/investor/
+pages: {}
+rss:
+- https://hydrogen-group.com/comments/feed/
+- https://hydrogen-group.com/feed/
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.hydrogen.com/: ConnectError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:
+  Hostname mismatch, c'
+- 'https://hydrogen.com/: ConnectError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname
+  mismatch, c'
+- 'https://www.hydrogen.fr/: ConnectError [Errno 61] Connection refused'
+- 'https://hydrogen.fr/: ConnectError [Errno 61] Connection refused'
+- robots.txt disallows https://www.hydrogenrefueling.com/
+- robots.txt disallows https://hydrogenrefueling.com/
+- 'https://www.groupe-hydrogen.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-hydrogen.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+requests: 6
+manual: {}

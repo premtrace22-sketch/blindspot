@@ -1,0 +1,31 @@
+company: OVH GROUPE SA
+isin: FR0014005HJ9
+checked_at: '2026-12-01T12:52:36+00:00'
+website: ovhcloud.com
+website_evidence: cited 2x in 16 filings
+ir_page: null
+pages:
+  press_releases: https://corporate.ovhcloud.com/en-gb/newsroom/
+  reports: https://help.ovhcloud.com/csm/en-gb-documentation-web-cloud-phone-and-fax?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955&kb_category=98441955f49801102d4ca4d466a7fdc0
+  webcasts: https://labs.ovhcloud.com/en/conference-call-transcription/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCLWEoaU31tw3VpN2SHloSKg
+- https://www.youtube.com/user/OvhComOnVousHeberge?cbrd=1&ucbcb=1
+platforms:
+- cision
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://www.ovhcloud.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.ovhcloud.com/investisseurs/''
+
+  F'
+- 'https://www.ovhcloud.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.ovhcloud.com/investors/''
+
+  For m'
+- 'https://www.ovhcloud.com/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.ovhcloud.com/finance/''
+
+  For mor'
+requests: 12
+manual: {}

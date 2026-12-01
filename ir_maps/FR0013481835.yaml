@@ -1,0 +1,21 @@
+company: KLEA HOLDING
+isin: FR0013481835
+checked_at: '2026-12-01T12:48:21+00:00'
+website: kleapharma.com
+website_evidence: cited 2x in 2 filings
+ir_page: null
+pages:
+  press_releases: https://kleapharma.com/newsroom/
+  reports: https://kleapharma.com/report-drug-adverse-events/
+  calendar: https://kleapharma.com/report-drug-adverse-events/
+rss:
+- https://kleapharma.com/comments/feed/
+- https://kleapharma.com/feed/
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+requests: 10
+manual: {}

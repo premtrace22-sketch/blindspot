@@ -1,0 +1,22 @@
+company: ATEME SA
+isin: FR0011992700
+checked_at: '2026-12-01T00:04:44+00:00'
+website: ateme.com
+website_evidence: cited 15x in 17 filings
+ir_page: https://www.ateme.com/investor/
+pages:
+  press_releases: https://www.ateme.com/investor/financial-press-releases/
+  reports: https://www.ateme.com/investor/regulated-information/
+  calendar: https://www.ateme.com/investor/calendar/
+  governance: https://www.ateme.com/our-community/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UClyfwXnjMhmEeUmz8G-xESQ
+platforms:
+- actusnews
+- investis
+pdf_links_seen: 11
+needs_js: false
+notes: []
+requests: 6
+manual: {}

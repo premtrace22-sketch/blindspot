@@ -1,0 +1,25 @@
+company: SOCIETE BIC SA
+isin: FR0000120966
+checked_at: '2026-12-01T12:53:34+00:00'
+website: bic.com
+website_evidence: cited 34x in 26 filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://eu.bic.com/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://eu.bic.com/en-GB/investisseurs''
+
+  Fo'
+- 'https://eu.bic.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://eu.bic.com/en-GB/investors''
+
+  For mo'
+- 'https://eu.bic.com/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://eu.bic.com/en-GB/finance''
+
+  For more'
+requests: 7
+manual: {}

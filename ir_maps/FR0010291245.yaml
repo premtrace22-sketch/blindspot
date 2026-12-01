@@ -1,0 +1,31 @@
+company: VERIMATRIX SA
+isin: FR0010291245
+checked_at: '2026-12-01T00:23:34+00:00'
+website: verimatrix.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://investors.verimatrix.com/
+pages:
+  press_releases: https://investors.verimatrix.com/financial-press-release/
+  reports: https://docs.verimatrix.com/
+  presentations: https://investors.verimatrix.com/presentation-to-investors/
+  calendar: https://investors.verimatrix.com/financial-calendar/
+  shareholding: https://investors.verimatrix.com/shareholders/shareholding-structure/
+  governance: https://investors.verimatrix.com/shareholders/general-shareholders-meeting/
+rss:
+- https://investors.verimatrix.com/feed/
+webcast_links:
+- https://info.verimatrix.com/hubfs/Finance/Audio/2026/WebcastQ1%202026%20-%20avril.mp4
+- https://info.verimatrix.com/hubfs/Finance/Communiqu%C3%A9s%20de%20presse%20(FR)/2025/Webcast-VMX-24_04_2025.mp4
+- https://info.verimatrix.com/hubfs/Finance/Financial%20Results/Webcast/Q3%202025%20Revenue.mp4
+- https://info.verimatrix.com/hubfs/Finance/Press%20releases%20(EN)/2026/EN%202026%2009%2003%20Verimatrix%20and%20Kaltura%20Partnership.pdf
+- https://info.verimatrix.com/hubfs/Finance/Press%20releases%20(EN)/2026/Webcast%20H12026%20Revenue.pdf
+- https://info.verimatrix.com/hubfs/Investors/Verimatrix%20Webcast%20Q2%202025.mp4
+- https://www.youtube.com/@Verimatrix
+platforms:
+- cision
+- tradingview
+pdf_links_seen: 372
+needs_js: false
+notes: []
+requests: 9
+manual: {}

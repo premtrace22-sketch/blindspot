@@ -1,0 +1,19 @@
+company: STREAMWIDE
+isin: FR0010528059
+checked_at: '2026-12-01T00:21:32+00:00'
+website: streamwide.com
+website_evidence: cited 2x in 2 filings
+ir_page: https://www.streamwide.com/en/investors/
+pages:
+  email_alerts: https://www.streamwide.com/en/newsletter/
+rss:
+- https://www.streamwide.com/en/feed/
+webcast_links:
+- https://www.youtube.com/Streamwide
+platforms:
+- investis
+pdf_links_seen: 2
+needs_js: false
+notes: []
+requests: 3
+manual: {}

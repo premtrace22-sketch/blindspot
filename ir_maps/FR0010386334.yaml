@@ -1,0 +1,25 @@
+company: CLARIANE SE
+isin: FR0010386334
+checked_at: '2026-12-01T00:06:22+00:00'
+website: clariane.com
+website_evidence: cited 7x in 20 filings
+ir_page: https://www.clariane.com/espace-investisseurs/newsletter-actionnaires
+pages:
+  press_releases: https://www.clariane.com/espace-presse/communiques-de-presse
+  reports: https://www.clariane.com/espace-presse/dossiers-et-publications
+  presentations: https://www.clariane.com/espace-investisseurs/capital-markets-day
+  calendar: https://www.clariane.com/espace-investisseurs/agenda
+  shareholding: https://www.clariane.com/espace-presse/communiques-de-presse/communique-de-presse-a-la-suite-de-l-annonce-du-projet-de
+  governance: https://www.clariane.com/le-groupe/gouvernance
+  email_alerts: https://www.clariane.com/espace-investisseurs/newsletter-actionnaires
+rss: []
+webcast_links:
+- https://channel.royalcast.com/webcast/korianfr/20190920_1/
+- https://www.youtube.com/@clariane_group
+platforms:
+- investis
+pdf_links_seen: 20
+needs_js: false
+notes: []
+requests: 7
+manual: {}

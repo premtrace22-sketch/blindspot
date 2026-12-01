@@ -1,0 +1,32 @@
+company: MERCIALYS
+isin: FR0010241638
+checked_at: '2026-12-01T00:15:51+00:00'
+website: mercialys.fr
+website_evidence: cited 12x in 41 filings
+ir_page: https://www.mercialys.fr/investisseurs/l-action-mercialys/cours-de-bourse
+pages:
+  press_releases: https://www.mercialys.fr/publication/communiques/communiques-de-presse
+  reports: https://www.mercialys.fr/publication/informations-reglementees/rapports-financiers-semestriels
+  presentations: https://www.mercialys.fr/publication/presentations-financieres/resultats-annuels
+  calendar: https://www.mercialys.fr/investisseurs/agenda-financier/resultats-annuels-2026/calendar
+  webcasts: https://www.mercialys.fr/investisseurs/webcasts
+  analyst_coverage: https://www.mercialys.fr/investisseurs/l-action-mercialys/analystes
+  shareholding: https://www.mercialys.fr/investisseurs/l-action-mercialys/repartition-de-l-actionnariat
+  governance: https://www.mercialys.fr/strategie-gouvernance/gouvernance/comite-executif
+rss: []
+webcast_links:
+- https://channel.royalcast.com/landingpage/mercialysfr/20250429_1/
+- https://channel.royalcast.com/landingpage/mercialysfr/20250725_1/
+- https://channel.royalcast.com/mercialysfr/#!/mercialysfr/20210422_1
+- https://channel.royalcast.com/webcast/mercialysfr/20200423_1/
+- https://www.mercialys.fr/bundles/mercialysfront/js/webcasts.js?v=20261028b
+- https://www.mercialys.fr/investisseurs/webcasts
+- https://www.mercialys.fr/langue/en_EN?depuis=/investisseurs/webcasts
+platforms:
+- euroland
+- investis
+pdf_links_seen: 192
+needs_js: false
+notes: []
+requests: 8
+manual: {}

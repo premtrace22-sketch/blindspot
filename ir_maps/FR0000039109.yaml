@@ -1,0 +1,22 @@
+company: SECHE ENVIRONNEMENT
+isin: FR0000039109
+checked_at: '2026-12-01T00:19:53+00:00'
+website: groupe-seche.com
+website_evidence: cited 10x in 15 filings
+ir_page: https://www.groupe-seche.com/finance/investisseurs-et-analystes
+pages:
+  press_releases: https://www.groupe-seche.com/actualites/groupe
+  reports: https://www.groupe-seche.com/documents/documents-financiers
+  calendar: https://www.groupe-seche.com/evenements/agenda-groupe
+  analyst_coverage: https://www.groupe-seche.com/finance/investisseurs-et-analystes
+  governance: https://www.groupe-seche.com/le-groupe/gouvernance
+rss: []
+webcast_links:
+- https://www.groupe-seche.com/evenements/agenda-financier/resultats-annuels-2025-webcast-8h30
+platforms:
+- investis
+pdf_links_seen: 24
+needs_js: false
+notes: []
+requests: 6
+manual: {}

@@ -1,0 +1,20 @@
+company: GOLD BY GOLD
+isin: FR0011208693
+checked_at: '2026-12-01T00:10:19+00:00'
+website: goldbygold.com
+website_evidence: cited 6x in 3 filings
+ir_page: https://www.goldbygold.com/investisseurs
+pages:
+  press_releases: https://www.goldbygold.com/investisseurs/communiques-de-presse
+  calendar: https://www.goldbygold.com/investisseurs/agenda-financier
+  shareholding: https://www.goldbygold.com/investisseurs/titre-actionnariat
+rss: []
+webcast_links: []
+platforms:
+- actusnews
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 5
+manual: {}

@@ -1,0 +1,23 @@
+company: LOGIC INSTRUMENT
+isin: FR0000044943
+checked_at: '2026-12-01T12:48:50+00:00'
+website: null
+website_evidence: no website in filings
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.logicinstrument.com/: ConnectError [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal
+  error (_ssl.c:1011)'
+- 'https://logicinstrument.com/: ConnectError [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error
+  (_ssl.c:1011)'
+- 'https://www.logic-instrument.fr/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://logic-instrument.fr/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://www.groupe-logic.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'https://groupe-logic.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
+- 'no verified website: review by hand'
+manual: {}

@@ -1,0 +1,28 @@
+company: GENFIT
+isin: FR0004163111
+checked_at: '2026-12-01T12:45:20+00:00'
+website: genfit.com
+website_evidence: cited 92x in 31 filings
+ir_page: https://ir.genfit.com/
+pages:
+  press_releases: https://ir.genfit.com/press-releases
+  reports: https://ir.genfit.com/news-releases/news-release-details/genfit-reports-third-quarter-2026-financial-information-and
+  presentations: https://ir.genfit.com/events%26presentations/presentations
+  calendar: https://ir.genfit.com/financial-information/financial-calendar
+  analyst_coverage: https://ir.genfit.com/stock-information/analyst-coverage
+  governance: https://ir.genfit.com/governance/governance-overview
+  email_alerts: https://ir.genfit.com/resources/email-alerts
+rss: []
+webcast_links:
+- https://wsw.com/webcast/svb8/gnft/1620045
+- https://youtu.be/_vXsgWXpaV4
+platforms:
+- euroland
+- globenewswire
+- investis
+pdf_links_seen: 5
+needs_js: true
+notes:
+- 'genfit.com: home page did not show the name (cookie wall or script)'
+requests: 8
+manual: {}

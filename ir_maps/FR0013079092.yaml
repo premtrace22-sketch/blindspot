@@ -1,0 +1,22 @@
+company: WE CONNECT
+isin: FR0013079092
+checked_at: '2026-12-01T12:56:47+00:00'
+website: null
+website_evidence: no filing text on file
+ir_page: null
+pages: {}
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- 'https://www.connect.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.connect.com/''
+
+  For more informa'
+- 'https://www.groupe-connect.com/: ConnectError (''“*.dadapro.com” certificate name does not match input'',)'
+- 'https://groupe-connect.com/: ConnectError (''“*.dadapro.com” certificate name does not match input'',)'
+- 'https://www.connect-group.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.hugedomains.com/domain_profile'
+- 'https://connect-group.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://www.hugedomains.com/domain_profile'
+- 'no verified website: review by hand'
+manual: {}

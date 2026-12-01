@@ -1,0 +1,23 @@
+company: COMPAGNIE DES ALPES
+isin: FR0000053324
+checked_at: '2026-12-01T12:43:09+00:00'
+website: compagniedesalpes.com
+website_evidence: cited 3x in 11 filings
+ir_page: https://www.compagniedesalpes.com/finance/
+pages:
+  press_releases: https://www.compagniedesalpes.com/publications-et-communiques
+  reports: https://www.compagniedesalpes.com/publications-et-communiques
+  calendar: https://www.compagniedesalpes.com/finance/
+  governance: https://www.compagniedesalpes.com/la-gouvernance
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCboPEXyLanVapOxOiymPoUg
+platforms: []
+pdf_links_seen: 1
+needs_js: true
+notes:
+- 'compagniedesalpes.com: home page did not show the name (cookie wall or script)'
+- 'https://www.compagniedesalpes.com/investors/: HTTPStatusError Client error ''404 Not Found'' for url
+  ''https://www.compagniedesalpes.com/investor'
+requests: 9
+manual: {}

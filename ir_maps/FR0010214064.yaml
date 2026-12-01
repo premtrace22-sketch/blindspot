@@ -1,0 +1,19 @@
+company: GPE GROUPE PIZZORNO
+isin: FR0010214064
+checked_at: '2026-12-01T00:10:31+00:00'
+website: pizzorno.com
+website_evidence: cited 13x in 15 filings
+ir_page: https://www.pizzorno.com/investisseurs/
+pages:
+  press_releases: https://www.pizzorno.com/investisseurs/communiques-de-presse-financiers/
+  reports: https://www.pizzorno.com/investisseurs/publications-financieres/
+  governance: https://www.pizzorno.com/investisseurs/assemblee-generale/
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 82
+needs_js: false
+notes: []
+requests: 5
+manual: {}

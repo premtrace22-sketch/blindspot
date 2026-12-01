@@ -1,0 +1,30 @@
+company: WITBE.NET
+isin: FR0013143872
+checked_at: '2026-12-01T12:56:54+00:00'
+website: witbe.net
+website_evidence: cited 1x in 1 filings
+ir_page: null
+pages:
+  reports: https://www.witbe.net/smartgate/
+  calendar: https://www.witbe.net/use-cases/special-live-events/
+  webcasts: https://www.witbe.net/webinars/how-vodafone-tv-is-evolving-qa-automation-with-the-witbe-sdk/
+  analyst_coverage: https://www.witbe.net/smartgate/
+rss: []
+webcast_links:
+- https://youtube.com/c/WitbeOfficial
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes:
+- no investor-relations link found on the home page
+- 'https://www.witbe.net/investisseurs/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.witbe.net/investisseurs/''
+
+  For '
+- 'https://www.witbe.net/investors/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.witbe.net/investors/''
+
+  For more'
+- 'https://www.witbe.net/finance/: HTTPStatusError Client error ''404 Not Found'' for url ''https://www.witbe.net/finance/''
+
+  For more i'
+requests: 9
+manual: {}

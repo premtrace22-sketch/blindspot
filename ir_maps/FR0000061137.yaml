@@ -1,0 +1,20 @@
+company: BURELLE SA
+isin: FR0000061137
+checked_at: '2026-12-01T00:05:42+00:00'
+website: burelle.fr
+website_evidence: cited 2x in 1 filings
+ir_page: https://burelle.fr/
+pages:
+  press_releases: https://burelle.fr/publications/actualites/
+  reports: https://burelle.fr/publications/rapports-annuels/
+  calendar: https://burelle.fr/espace-actionnaires/agenda/
+  governance: https://burelle.fr/le-groupe/gouvernance/le-comite-burelle/
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 9
+needs_js: false
+notes: []
+requests: 7
+manual: {}

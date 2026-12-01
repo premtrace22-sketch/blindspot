@@ -1,0 +1,21 @@
+company: HEXAOM
+isin: FR0004159473
+checked_at: '2026-12-01T00:11:29+00:00'
+website: hexaom.fr
+website_evidence: cited 1x in 8 filings
+ir_page: https://www.hexaom.fr/investisseurs/informations-financieres/2026
+pages:
+  press_releases: https://www.hexaom.fr/nos-actualites/communiques-de-presse
+  reports: https://www.hexaom.fr/investisseurs/informations-financieres/2026
+  calendar: https://www.hexaom.fr/investisseurs/agenda
+  governance: https://www.hexaom.fr/le-groupe-hexaom/une-gouvernance-ouverte
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UC9jqr5qOjhky8nTLwAPs4PA
+platforms:
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 6
+manual: {}

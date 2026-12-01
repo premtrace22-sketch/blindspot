@@ -1,0 +1,23 @@
+company: FNAC DARTY SA
+isin: FR0011476928
+checked_at: '2026-12-01T00:08:46+00:00'
+website: fnacdarty.com
+website_evidence: cited 33x in 30 filings
+ir_page: https://www.fnacdarty.com/le-groupe/investisseurs/espace-actionnaires/
+pages:
+  press_releases: https://www.fnacdarty.com/newsroom/actualites/
+  reports: https://www.fnacdarty.com/newsroom/publications/?category_name=finance
+  presentations: https://www.fnacdarty.com/le-groupe/investisseurs/resultats-et-publications/presentation-investisseurs/
+  calendar: https://www.fnacdarty.com/newsroom/agenda/?category_name=finance
+  analyst_coverage: https://www.fnacdarty.com/investisseurs/action-fnac-darty/#couverture-analystes
+  shareholding: https://www.fnacdarty.com/investisseurs/action-fnac-darty/#structure-de-lactionnariat
+  governance: https://www.fnacdarty.com/le-groupe/investisseurs/espace-actionnaires/assemblees-generales/assemblee-generale-du-29-mai-2024/
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 130
+needs_js: false
+notes: []
+requests: 7
+manual: {}

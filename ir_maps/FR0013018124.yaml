@@ -1,0 +1,28 @@
+company: NICOX SA
+isin: FR0013018124
+checked_at: '2026-12-01T00:16:26+00:00'
+website: nicox.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://www.nicox.com/investors/shareholder-meetings/
+pages:
+  press_releases: https://www.nicox.com/news-and-events/
+  reports: https://www.nicox.com/pipeline-markets-and-science#publications
+  presentations: https://www.nicox.com/investors/financial-and-regulatory-information#corporate-presentation
+  calendar: https://www.nicox.com/news-and-events/
+  webcasts: https://www.nicox.com/wp-content/uploads/Broadcast-live-and-record-in-audio-format-of-the-Ordinary-general-meeting-and-Extraordinary-General-Meeting-of-April-28-2021-in-French-Nicox.com_.html
+  governance: https://www.nicox.com/wp-content/uploads/Broadcast-live-and-record-in-audio-format-of-the-Ordinary-general-meeting-and-Extraordinary-General-Meeting-of-April-28-2021-in-French-Nicox.com_.html
+  email_alerts: https://www.nicox.com/contact-us#alerts
+rss:
+- https://www.nicox.com/comments/feed/
+- https://www.nicox.com/feed/
+webcast_links:
+- https://edge.media-server.com/mmc/p/66k3pkxr
+- https://edge.media-server.com/mmc/p/qw7cxxij
+- https://www.youtube.com/watch?v=InUn7Ba06Jo
+platforms:
+- investis
+pdf_links_seen: 337
+needs_js: false
+notes: []
+requests: 8
+manual: {}

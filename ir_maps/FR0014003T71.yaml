@@ -1,0 +1,22 @@
+company: OMER-DECUGIS & CIE SACA
+isin: FR0014003T71
+checked_at: '2026-12-01T00:17:29+00:00'
+website: omerdecugis.com
+website_evidence: cited 6x in 2 filings
+ir_page: https://omerdecugis.com/investisseurs/espace-actionnaires/
+pages:
+  press_releases: https://omerdecugis.com/investisseurs/actualites-financieres/
+  reports: https://omerdecugis.com/publications/
+  calendar: https://omerdecugis.com/investisseurs/agenda-financier/
+  governance: https://omerdecugis.com/groupe/gouvernance/
+rss: []
+webcast_links:
+- https://www.youtube.com/channel/UCKUgPMrJvzx_aJzsYXTjSoA
+platforms:
+- actusnews
+- investis
+pdf_links_seen: 104
+needs_js: false
+notes: []
+requests: 7
+manual: {}

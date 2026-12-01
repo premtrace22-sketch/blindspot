@@ -1,0 +1,20 @@
+company: PEUGEOT INVEST
+isin: FR0000064784
+checked_at: '2026-12-01T00:18:03+00:00'
+website: peugeot-invest.com
+website_evidence: cited 1x in 8 filings
+ir_page: https://www.peugeot-invest.com/finance
+pages:
+  press_releases: https://www.peugeot-invest.com/medias#actualites
+  reports: https://www.peugeot-invest.com/telecharger/9
+  governance: https://www.peugeot-invest.com/finance/assemblee-generale/993
+  email_alerts: https://www.peugeot-invest.com/newsletter
+rss: []
+webcast_links: []
+platforms:
+- investis
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 5
+manual: {}

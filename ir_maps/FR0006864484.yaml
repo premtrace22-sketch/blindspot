@@ -1,0 +1,19 @@
+company: LAURENT-PERRIER
+isin: FR0006864484
+checked_at: '2026-12-01T00:14:34+00:00'
+website: finance-groupelp.com
+website_evidence: cited 7x in 12 filings (domain does not contain the company name)
+ir_page: https://www.finance-groupelp.com/fr/lettre-aux-actionnaires
+pages:
+  press_releases: https://www.finance-groupelp.com/fr/publications/communiques
+  reports: https://www.finance-groupelp.com/fr/publications/information-reglementee
+  shareholding: https://www.finance-groupelp.com/fr/geographie-de-lactionnariat-au-31-mars-2026
+  governance: https://www.finance-groupelp.com/fr/publications/assemblee-generale
+rss: []
+webcast_links: []
+platforms: []
+pdf_links_seen: 15
+needs_js: false
+notes: []
+requests: 5
+manual: {}

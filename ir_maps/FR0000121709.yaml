@@ -1,0 +1,35 @@
+company: SEB SA
+isin: FR0000121709
+checked_at: '2026-12-01T00:19:35+00:00'
+website: groupeseb.com
+website_evidence: cited 10x in 12 filings
+ir_page: https://www.groupeseb.com/fr/espace-actionnaires
+pages:
+  press_releases: https://www.groupeseb.com/fr/finance/actualites-financi%C3%A8res
+  reports: https://www.groupeseb.com/fr/rapport-dactivite
+  presentations: https://www.groupeseb.com/fr/informations-financi%C3%A8res-et-pr%C3%A9sentations#content
+  calendar: https://www.groupeseb.com/fr/finance/agenda-et-publications
+  webcasts: https://seb.engagestream.euronext.com/2026-third-quarter-results
+  analyst_coverage: https://www.groupeseb.com/fr/couverture-et-consensus
+  shareholding: https://www.groupeseb.com/fr/espace-actionnaires
+  governance: https://www.groupeseb.com/fr/gouvernance
+  email_alerts: https://www.groupeseb.com/fr/inscription-newsletter
+rss: []
+webcast_links:
+- https://channel.royalcast.com/landingpage/seb-en/20210121_1/
+- https://channel.royalcast.com/landingpage/seb-en/20210422_1/
+- https://channel.royalcast.com/landingpage/seb-en/20211026_1/
+- https://channel.royalcast.com/landingpage/seb-en/20220125_1/
+- https://channel.royalcast.com/landingpage/seb-en/20220428_1/
+- https://channel.royalcast.com/landingpage/seb-en/20221024_1/
+- https://channel.royalcast.com/landingpage/seb-en/20230130_1/
+- https://channel.royalcast.com/landingpage/seb-en/20230223_1/
+- https://channel.royalcast.com/landingpage/seb-en/20230428_1/
+- https://channel.royalcast.com/landingpage/seb-en/20230727_1/
+platforms:
+- investis
+pdf_links_seen: 220
+needs_js: false
+notes: []
+requests: 7
+manual: {}

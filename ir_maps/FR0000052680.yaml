@@ -1,0 +1,28 @@
+company: OENEO
+isin: FR0000052680
+checked_at: '2026-12-01T00:17:12+00:00'
+website: oeneo.com
+website_evidence: cited 8x in 8 filings
+ir_page: https://oeneo.com/espace-investisseurs/?annee=2026
+pages:
+  press_releases: https://oeneo.com/espace-investisseurs/?annee=2026#publications0
+  reports: https://oeneo.com/espace-investisseurs/?annee=2026#publications5
+  presentations: https://oeneo.com/espace-investisseurs/?annee=2026#publications4
+  calendar: https://oeneo.com/espace-investisseurs/?annee=2026#bloc-agenda
+  shareholding: https://oeneo.com/espace-investisseurs/?annee=2026#box-actionnariat
+  governance: https://oeneo.com/le-groupe-oeneo/#gouvernance
+rss:
+- https://oeneo.com/comments/feed/
+- https://oeneo.com/feed/
+webcast_links:
+- https://player.vimeo.com/api/player.js?ver=4.7.40
+- https://www.youtube.com/iframe_api?ver=4.7.40
+- https://www.youtube.com/watch?v=mRV4ea6RFgg
+platforms:
+- actusnews
+- investis
+pdf_links_seen: 78
+needs_js: false
+notes: []
+requests: 8
+manual: {}

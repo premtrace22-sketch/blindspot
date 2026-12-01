@@ -1,0 +1,26 @@
+company: KALRAY SADIR
+isin: FR0010722819
+checked_at: '2026-12-01T00:13:58+00:00'
+website: kalrayinc.com
+website_evidence: cited 7x in 11 filings
+ir_page: https://www.kalrayinc.com/investors/
+pages:
+  press_releases: https://www.kalrayinc.com/investors-information/financial-press-releases/
+  reports: https://www.kalrayinc.com/investors-information/regulated-information/
+  presentations: https://www.kalrayinc.com/investors-information/investor-presentations/
+  calendar: https://www.kalrayinc.com/investors-information/financial-calendar/
+  governance: https://www.kalrayinc.com/investors-information/annual-general-meetings/
+  email_alerts: https://www.kalrayinc.com/subscription
+rss:
+- https://www.kalrayinc.com/comments/feed/
+- https://www.kalrayinc.com/feed/
+webcast_links:
+- https://www.youtube.com/channel/UCuQHD7KHKQ9lL2WGcFYGHEQ
+platforms:
+- actusnews
+- investis
+pdf_links_seen: 11
+needs_js: false
+notes: []
+requests: 7
+manual: {}

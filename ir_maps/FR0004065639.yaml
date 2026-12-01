@@ -1,0 +1,17 @@
+company: NSE
+isin: FR0004065639
+checked_at: '2026-12-01T00:17:05+00:00'
+website: nse.com
+website_evidence: name-based guess, company name found on the page
+ir_page: https://nse.com/investing-in-the-japanese-stock-market-a-comprehensive-guide-for-international-investors/
+pages: {}
+rss:
+- https://nse.com/comments/feed/
+- https://nse.com/feed/
+webcast_links: []
+platforms: []
+pdf_links_seen: 0
+needs_js: false
+notes: []
+requests: 4
+manual: {}

@@ -1,0 +1,21 @@
+company: FRANCAISE ENERGIE
+isin: FR0013030152
+checked_at: '2026-12-01T00:45:05+00:00'
+website: francaisedelenergie.fr
+website_evidence: cited 51x in 20 filings
+ir_page: https://www.francaisedelenergie.fr/
+pages:
+  press_releases: https://www.francaisedelenergie.fr/actualites/
+  reports: https://www.francaisedelenergie.fr/investisseurs/information-reglementee/
+rss: []
+webcast_links:
+- https://www.youtube.com/@fdefrancaisedelenergie8239
+platforms:
+- actusnews
+- boursorama
+- investis
+pdf_links_seen: 4
+needs_js: false
+notes: []
+requests: 4
+manual: {}
