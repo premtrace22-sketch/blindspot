@@ -8,6 +8,7 @@ pages:
   press_releases: https://www.maisonpommery.com/publications-communiques/
   shareholding: https://www.maisonpommery.com/investisseurs-medias/actionnariat/
   governance: https://www.maisonpommery.com/investisseurs-medias/gouvernance/
+  reports: https://www.maisonpommery.com/publications-communiques/
 rss: []
 webcast_links: []
 platforms:
@@ -17,3 +18,7 @@ needs_js: false
 notes: []
 requests: 8
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  prompt: ir_pages.v1

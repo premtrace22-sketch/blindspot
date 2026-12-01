@@ -8,6 +8,7 @@ pages:
   reports: https://www.idi.fr/fr/investisseurs/information-reglementee
   calendar: https://www.idi.fr/fr/investisseurs/agenda
   governance: https://www.idi.fr/fr/le-groupe-idi/gouvernance
+  press_releases: https://www.idi.fr/investisseurs/espace-presse
 rss: []
 webcast_links: []
 platforms:
@@ -18,3 +19,7 @@ needs_js: false
 notes: []
 requests: 6
 manual: {}
+llm_filled:
+  categories:
+  - press_releases
+  prompt: ir_pages.v1

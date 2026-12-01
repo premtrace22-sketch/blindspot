@@ -1,23 +1,22 @@
 company: FLEURY MICHON SA
 isin: FR0000074759
-checked_at: '2026-12-01T12:44:44+00:00'
-website: null
-website_evidence: no website in filings
-ir_page: null
-pages: {}
+checked_at: '2026-12-01T13:40:45+00:00'
+website: fleurymichon.fr
+website_evidence: 'proposed by the LLM; guess verified: company name in the page title'
+ir_page: https://www.fleurymichon.fr/informations-financieres-relation-investisseurs-finance
+pages:
+  press_releases: https://www.fleurymichon.fr/actualites
+  reports: https://www.fleurymichon.fr/informations-financieres-relation-investisseurs-finance
+  governance: https://www.fleurymichon.fr/nos-resultats
+  email_alerts: https://www.fleurymichon.fr/dispositif-dalerte
 rss: []
-webcast_links: []
-platforms: []
-pdf_links_seen: 0
+webcast_links:
+- https://www.youtube.com/channel/UCWLOyXHsZDvkfxk2LLrnBXQ
+platforms:
+- boursorama
+- investis
+pdf_links_seen: 4
 needs_js: false
-notes:
-- 'https://www.fleurymichon.com/: ConnectTimeout timed out'
-- 'https://fleurymichon.com/: ConnectTimeout timed out'
-- 'https://www.fleury-michon.com/: ConnectTimeout timed out'
-- 'https://fleury-michon.com/: ConnectTimeout timed out'
-- 'https://www.fleury-michon.fr/: ConnectTimeout timed out'
-- 'https://fleury-michon.fr/: ConnectTimeout timed out'
-- 'https://www.groupe-fleury.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
-- 'https://groupe-fleury.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
-- 'no verified website: review by hand'
+notes: []
+requests: 5
 manual: {}

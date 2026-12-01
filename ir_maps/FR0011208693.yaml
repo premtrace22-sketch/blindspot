@@ -8,6 +8,8 @@ pages:
   press_releases: https://www.goldbygold.com/investisseurs/communiques-de-presse
   calendar: https://www.goldbygold.com/investisseurs/agenda-financier
   shareholding: https://www.goldbygold.com/investisseurs/titre-actionnariat
+  reports: https://www.goldbygold.com/investisseurs/documents-financiers
+  governance: https://www.goldbygold.com/investisseurs/assemblees-generales
 rss: []
 webcast_links: []
 platforms:
@@ -18,3 +20,8 @@ needs_js: false
 notes: []
 requests: 5
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  - governance
+  prompt: ir_pages.v1

@@ -25,4 +25,5 @@ notes:
   input'',)'
 - 'https://imerys-group.com/: ConnectError (''“*.dnsmadeeasy.com” certificate name does not match input'',)'
 - 'no verified website: review by hand'
+- 'LLM proposed imerys.com: not verified on the site (ir_website.v1)'
 manual: {}

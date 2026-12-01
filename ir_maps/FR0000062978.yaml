@@ -10,6 +10,8 @@ pages:
   calendar: https://dekuple.com/expertise/event/
   governance: https://dekuple.com/gouvernance/
   email_alerts: https://investor.dekuple.com/#alert
+  reports: https://investor.dekuple.com/investisseurs/actualites-documents-presentations/
+  shareholding: https://investor.dekuple.com/investisseurs/actionnaires/
 rss: []
 webcast_links:
 - http://www.youtube.com/channel/UCzpAYPsSoHnd-mMleYgLHMg
@@ -21,3 +23,8 @@ needs_js: false
 notes: []
 requests: 8
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  - shareholding
+  prompt: ir_pages.v1

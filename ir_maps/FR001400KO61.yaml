@@ -6,6 +6,7 @@ website_evidence: cited 5x in 5 filings
 ir_page: https://www.archos.com/investisseurs/
 pages:
   reports: https://www.archos.com/informations-financieres/
+  press_releases: https://www.archos.com/informations-financieres/
 rss:
 - https://www.archos.com/comments/feed/
 - https://www.archos.com/feed/
@@ -21,3 +22,7 @@ needs_js: false
 notes: []
 requests: 4
 manual: {}
+llm_filled:
+  categories:
+  - press_releases
+  prompt: ir_pages.v1

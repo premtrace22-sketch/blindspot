@@ -6,6 +6,7 @@ website_evidence: cited 2x in 2 filings
 ir_page: https://www.streamwide.com/en/investors/
 pages:
   email_alerts: https://www.streamwide.com/en/newsletter/
+  press_releases: https://www.streamwide.com/en/media-center/?media_category=39
 rss:
 - https://www.streamwide.com/en/feed/
 webcast_links:
@@ -17,3 +18,7 @@ needs_js: false
 notes: []
 requests: 3
 manual: {}
+llm_filled:
+  categories:
+  - press_releases
+  prompt: ir_pages.v1

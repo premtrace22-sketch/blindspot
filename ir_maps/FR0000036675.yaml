@@ -1,16 +1,20 @@
 company: GROUPE CRIT
 isin: FR0000036675
-checked_at: '2026-12-01T12:46:00+00:00'
-website: null
-website_evidence: 'name-based guess: company name in the page title'
-ir_page: null
-pages: {}
+checked_at: '2026-12-01T13:38:48+00:00'
+website: groupe-crit.com
+website_evidence: 'proposed by the LLM; guess verified: company name in the page title'
+ir_page: https://www.groupe-crit.com/fr/infos_annuel.php
+pages:
+  press_releases: https://www.groupe-crit.com/fr/presse2026.php
+  reports: https://www.groupe-crit.com/fr/infos_finance.php
+  presentations: https://www.groupe-crit.com/fr/infos_pres_financieres.php
+  calendar: https://www.groupe-crit.com/fr/infos_agenda.php
+  governance: https://www.groupe-crit.com/fr/infos_autres.php
 rss: []
 webcast_links: []
 platforms: []
-pdf_links_seen: 0
+pdf_links_seen: 83
 needs_js: false
-notes:
-- 'crit.fr (weak evidence: name not in domain, or a guess) has no investor-relations page: probably not
-  the corporate site; review by hand'
+notes: []
+requests: 7
 manual: {}

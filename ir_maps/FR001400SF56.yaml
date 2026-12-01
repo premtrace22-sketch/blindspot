@@ -13,4 +13,5 @@ needs_js: false
 notes:
 - ldc.fr (from filings) does not name the company on its home page
 - 'no verified website: review by hand'
+- 'LLM proposed groupe-ldc.com: not verified on the site (ir_website.v1)'
 manual: {}

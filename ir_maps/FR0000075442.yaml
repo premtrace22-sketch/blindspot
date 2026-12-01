@@ -1,16 +1,21 @@
 company: GROUPE LDLC
 isin: FR0000075442
-checked_at: '2026-12-01T12:46:19+00:00'
-website: null
-website_evidence: 'name-based guess: company name in the page title'
-ir_page: null
-pages: {}
+checked_at: '2026-12-01T13:40:46+00:00'
+website: groupe-ldlc.com
+website_evidence: 'proposed by the LLM; guess verified: company name in the page title'
+ir_page: https://www.groupe-ldlc.com/contact-investisseurs/
+pages:
+  press_releases: https://www.groupe-ldlc.com/publications-financieres/communiques-de-presse/
+  reports: https://www.groupe-ldlc.com/publications-financieres/rapports-financiers-extra-financiers/
+  presentations: https://www.groupe-ldlc.com/presentation-du-groupe/
+  calendar: https://www.groupe-ldlc.com/publications-financieres/calendrier-financier/
+  governance: https://www.groupe-ldlc.com/gouvernance/
 rss: []
 webcast_links: []
-platforms: []
-pdf_links_seen: 0
+platforms:
+- investis
+pdf_links_seen: 10
 needs_js: false
-notes:
-- 'ldlc.com (weak evidence: name not in domain, or a guess) has no investor-relations page: probably not
-  the corporate site; review by hand'
+notes: []
+requests: 7
 manual: {}

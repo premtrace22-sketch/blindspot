@@ -9,6 +9,7 @@ pages:
   presentations: https://www.argan.fr/
   calendar: https://www.argan.fr/agenda/
   governance: https://www.argan.fr/notre-gouvernance/
+  reports: https://www.argan.fr/informations-reglementees/
 rss: []
 webcast_links:
 - https://www.youtube.com/@arganlogistique/featured
@@ -18,3 +19,7 @@ needs_js: false
 notes: []
 requests: 6
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  prompt: ir_pages.v1

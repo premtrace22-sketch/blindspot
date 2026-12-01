@@ -301,3 +301,20 @@ def test_http_no_retry_on_unknown_host():
     assert not _transient(httpx.ConnectError("[Errno 8] nodename nor servname provided"))
     assert _transient(httpx.ConnectError("[Errno 54] Connection reset by peer"))
     assert _transient(httpx.ReadTimeout("timed out"))
+
+
+def test_llm_fill_only_uses_listed_links():
+    from blindspot.sources.ir.llm_fill import PageChoice, apply_choice, clean_domain
+
+    assert clean_domain("https://www.Groupe-TF1.fr/investisseurs") == "groupe-tf1.fr"
+    assert clean_domain("not a domain") is None
+    links = [("https://acme.fr/finance/", "Finance"), ("https://acme.fr/finance/cp", "Communiqués")]
+    m = {"ir_page": None, "pages": {"reports": "https://acme.fr/docs"}}
+    filled = apply_choice(
+        m, PageChoice(ir_page=1, press_releases=2, reports=1, calendar=9), links, "v1"
+    )
+    assert m["ir_page"] == "https://acme.fr/finance/"
+    assert m["pages"]["press_releases"] == "https://acme.fr/finance/cp"
+    assert m["pages"]["reports"] == "https://acme.fr/docs"  # rules-found page kept
+    assert "calendar" not in m["pages"]  # index 9 is not in the list: ignored
+    assert filled == ["ir_page", "press_releases"]

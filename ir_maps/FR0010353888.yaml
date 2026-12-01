@@ -7,6 +7,8 @@ ir_page: https://mgi-fr.com/societe/investisseurs/
 pages:
   press_releases: https://mgi-fr.com/actualites/communiques/
   calendar: https://mgi-fr.com/actualites/agenda/
+  reports: https://mgi-fr.com/societe/investisseurs/documents/
+  governance: https://mgi-fr.com/societe/investisseurs/assemblees-generales/
 rss:
 - https://mgi-fr.com/comments/feed/
 - https://mgi-fr.com/feed/
@@ -18,3 +20,8 @@ needs_js: false
 notes: []
 requests: 6
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  - governance
+  prompt: ir_pages.v1

@@ -1,22 +1,35 @@
 company: MEDIAN TECHNOLOGIES
 isin: FR0011049824
-checked_at: '2026-12-01T12:51:41+00:00'
-website: null
-website_evidence: 'name-based guess: company name in the page title'
-ir_page: null
-pages: {}
-rss: []
-webcast_links: []
-platforms: []
-pdf_links_seen: 0
+checked_at: '2026-12-01T13:42:13+00:00'
+website: mediantechnologies.com
+website_evidence: 'proposed by the LLM; guess verified: company name in the page title'
+ir_page: https://mediantechnologies.com/investors/
+pages:
+  press_releases: https://mediantechnologies.com/investors/#press-releases-and-corporate-update
+  calendar: https://mediantechnologies.com/investors/#financial-agenda
+  analyst_coverage: https://mediantechnologies.com/investors/#analyst-coverage
+  shareholding: https://mediantechnologies.com/investors/#shareholding-structure
+  governance: https://mediantechnologies.com/about-us/
+rss:
+- https://mediantechnologies.com/comments/feed/
+- https://mediantechnologies.com/feed/
+webcast_links:
+- https://www.youtube.com/user/MEDIANTechnologies
+platforms:
+- cision
+pdf_links_seen: 5
 needs_js: false
 notes:
-- 'https://www.mediantechnologies.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://mediantechnologies.com/''
-
-  For more '
-- 'https://mediantechnologies.com/: HTTPStatusError Client error ''403 Forbidden'' for url ''https://mediantechnologies.com/''
-
-  For more '
-- 'median.com (weak evidence: name not in domain, or a guess) has no investor-relations page: probably
-  not the corporate site; review by hand'
+- 'https://mediantechnologies.com/investors/#investor-contacts: HTTPStatusError Client error ''403 Forbidden''
+  for url ''https://mediantechnologies.com/investors/#'
+- 'https://mediantechnologies.com/investors/#press-releases-and-corporate-update: HTTPStatusError Client
+  error ''403 Forbidden'' for url ''https://mediantechnologies.com/investors/#'
+- 'https://mediantechnologies.com/investors/#financial-agenda: HTTPStatusError Client error ''403 Forbidden''
+  for url ''https://mediantechnologies.com/investors/#'
+requests: 6
 manual: {}
+llm_filled:
+  categories:
+  - ir_page
+  - governance
+  prompt: ir_pages.v1

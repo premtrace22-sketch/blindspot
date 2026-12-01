@@ -30,4 +30,5 @@ notes:
 - 'https://www.nexity-group.com/: ConnectTimeout timed out'
 - 'https://nexity-group.com/: ConnectTimeout timed out'
 - 'no verified website: review by hand'
+- 'LLM proposed groupe.nexity.fr, nexity.fr: not verified on the site (ir_website.v1)'
 manual: {}

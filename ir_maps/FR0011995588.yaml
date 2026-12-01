@@ -20,4 +20,5 @@ notes:
 - 'https://www.voltalia-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
 - 'https://voltalia-group.com/: ConnectError [Errno 8] nodename nor servname provided, or not known'
 - 'no verified website: review by hand'
+- 'LLM proposed voltalia.com: not verified on the site (ir_website.v1)'
 manual: {}

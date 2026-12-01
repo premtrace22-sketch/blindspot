@@ -14,4 +14,5 @@ notes:
 - 'https://www.maurel.fr/: ConnectTimeout timed out'
 - 'maurelprom.com (weak evidence: name not in domain, or a guess) has no investor-relations page: probably
   not the corporate site; review by hand'
+- 'LLM proposed mauretprom.com: not verified on the site (ir_website.v1)'
 manual: {}

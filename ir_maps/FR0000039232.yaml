@@ -3,10 +3,11 @@ isin: FR0000039232
 checked_at: '2026-12-01T12:43:09+00:00'
 website: aurea-france.com
 website_evidence: cited 1x in 1 filings
-ir_page: null
+ir_page: https://www.aurea-france.com/fr/communiques-financiers.html
 pages:
   press_releases: https://www.aurea-france.com/fr/communiques-financiers/communiques-financiers-2.html
   reports: https://www.aurea-france.com/fr/communiques-financiers/rapports-financiers.html
+  governance: https://www.aurea-france.com/fr/communiques-financiers/assemblees-generales.html
 rss: []
 webcast_links: []
 platforms: []
@@ -16,3 +17,8 @@ notes:
 - no investor-relations link found on the home page
 requests: 8
 manual: {}
+llm_filled:
+  categories:
+  - ir_page
+  - governance
+  prompt: ir_pages.v1

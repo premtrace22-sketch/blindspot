@@ -8,6 +8,7 @@ pages:
   press_releases: https://www.lumibird.com/actualites/
   calendar: https://www.lumibird.com/finance-agenda/
   analyst_coverage: https://www.lumibird.com/finance-consensus-analystes/
+  reports: https://www.lumibird.com/finance-informations-reglementees-2026/
 rss:
 - https://www.lumibird.com/comments/feed/
 - https://www.lumibird.com/feed/
@@ -19,3 +20,7 @@ needs_js: false
 notes: []
 requests: 5
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  prompt: ir_pages.v1

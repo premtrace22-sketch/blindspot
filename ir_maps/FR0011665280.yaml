@@ -1,20 +1,21 @@
 company: FIGEAC-AERO
 isin: FR0011665280
-checked_at: '2026-12-01T12:44:19+00:00'
-website: null
-website_evidence: 'name-based guess: company name in the page title'
-ir_page: null
-pages: {}
+checked_at: '2026-12-01T13:42:23+00:00'
+website: figeac-aero.com
+website_evidence: 'proposed by the LLM; guess verified: company name in the page title'
+ir_page: https://www.figeac-aero.com/fr/categorie/espace-investisseurs
+pages:
+  press_releases: https://www.figeac-aero.com/fr/categorie/espace-investisseurs/communiques-de-presse
+  reports: https://www.figeac-aero.com/fr/categorie/espace-investisseurs/documents-et-publications
+  calendar: https://www.figeac-aero.com/fr/categorie/espace-investisseurs/agenda
+  governance: https://www.figeac-aero.com/fr/gouvernance
 rss: []
-webcast_links: []
-platforms: []
-pdf_links_seen: 0
+webcast_links:
+- https://www.youtube.com/channel/UCYZdGf_WjIXI9fdpZES1gZw
+platforms:
+- investis
+pdf_links_seen: 5
 needs_js: false
-notes:
-- 'https://www.figeac.com/: ConnectError [Errno 61] Connection refused'
-- 'https://figeac.com/: ConnectError [Errno 61] Connection refused'
-- 'https://www.figeac.fr/: ConnectError [Errno 61] Connection refused'
-- 'https://figeac.fr/: ConnectError [Errno 61] Connection refused'
-- 'figeacaero.com (weak evidence: name not in domain, or a guess) has no investor-relations page: probably
-  not the corporate site; review by hand'
+notes: []
+requests: 6
 manual: {}

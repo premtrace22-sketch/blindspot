@@ -8,6 +8,8 @@ pages:
   reports: https://www.viel.com/publications/
   calendar: https://www.viel.com/publications/agenda-financier/
   governance: https://www.viel.com/espace-actionnaires/assemblee-generale/
+  presentations: https://www.viel.com/finance/presentations/
+  shareholding: https://www.viel.com/espace-actionnaires/capital/
 rss:
 - https://www.viel.com/feed/
 webcast_links: []
@@ -18,3 +20,8 @@ needs_js: false
 notes: []
 requests: 5
 manual: {}
+llm_filled:
+  categories:
+  - presentations
+  - shareholding
+  prompt: ir_pages.v1

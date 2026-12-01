@@ -9,6 +9,7 @@ pages:
   calendar: https://www.witbe.net/use-cases/special-live-events/
   webcasts: https://www.witbe.net/webinars/how-vodafone-tv-is-evolving-qa-automation-with-the-witbe-sdk/
   analyst_coverage: https://www.witbe.net/smartgate/
+  press_releases: https://www.witbe.net/press/
 rss: []
 webcast_links:
 - https://youtube.com/c/WitbeOfficial
@@ -28,3 +29,7 @@ notes:
   For more i'
 requests: 9
 manual: {}
+llm_filled:
+  categories:
+  - press_releases
+  prompt: ir_pages.v1

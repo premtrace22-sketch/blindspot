@@ -24,4 +24,5 @@ notes:
 - 'https://www.herige-group.com/: ConnectError [Errno 61] Connection refused'
 - 'https://herige-group.com/: ConnectError [Errno 61] Connection refused'
 - 'no verified website: review by hand'
+- 'LLM proposed herige.com, herige.fr: not verified on the site (ir_website.v1)'
 manual: {}

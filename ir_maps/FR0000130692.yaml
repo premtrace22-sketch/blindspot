@@ -13,6 +13,7 @@ pages:
   shareholding: https://belgranogroup.com/chiffres-cles/#actionnaires
   governance: https://belgranogroup.com/compagnie/gouvernance/
   email_alerts: https://belgranogroup.com/compagnie/newsletter/
+  reports: https://belgranogroup.com/informations-reglementees/
 rss:
 - https://belgranogroup.com/comments/feed/
 - https://belgranogroup.com/feed/
@@ -26,3 +27,7 @@ needs_js: false
 notes: []
 requests: 8
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  prompt: ir_pages.v1

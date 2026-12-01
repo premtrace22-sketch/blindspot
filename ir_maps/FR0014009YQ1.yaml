@@ -9,6 +9,7 @@ pages:
   calendar: https://www.lhyfe.com/investors/financial-calendar/
   shareholding: https://www.lhyfe.com/investors/share-shareholding/
   governance: https://www.lhyfe.com/investors/general-meetings/
+  reports: https://www.lhyfe.com/investors/financial-documents/
 rss: []
 webcast_links:
 - https://www.youtube.com/channel/UCI_A4EoI1vUL1NTJHST7asw
@@ -22,3 +23,7 @@ notes:
   For '
 requests: 7
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  prompt: ir_pages.v1

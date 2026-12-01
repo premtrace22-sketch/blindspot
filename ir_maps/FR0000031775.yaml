@@ -13,6 +13,7 @@ pages:
   shareholding: https://www.vicat.com/investisseurs/actionnaires#structure-actionnariat
   governance: https://www.vicat.com/investisseurs/gouvernance
   email_alerts: https://www.vicat.com/a-propos-de-nous/vision/lancer-une-alerte
+  reports: https://www.vicat.com/investisseurs/informations-reglementees
 rss: []
 webcast_links:
 - https://www.vicat.com/sites/default/files/2026-10/20261026_Webcast_invitation_Chiffre%20d%27affaires%20T3%202026_Vicat.pdf
@@ -24,3 +25,7 @@ needs_js: false
 notes: []
 requests: 7
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  prompt: ir_pages.v1

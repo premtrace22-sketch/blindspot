@@ -7,6 +7,8 @@ ir_page: https://www.aton-group.com/shareholder-webinar/
 pages:
   press_releases: https://www.aton-group.com/insights-news/
   calendar: https://www.aton-group.com/insights-news/events/
+  reports: https://www.aton-group.com/documents/
+  webcasts: https://www.aton-group.com/shareholder-webinar/
 rss:
 - https://www.aton-group.com/comments/feed/
 - https://www.aton-group.com/feed/
@@ -20,3 +22,8 @@ needs_js: false
 notes: []
 requests: 5
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  - webcasts
+  prompt: ir_pages.v1

@@ -253,13 +253,16 @@ def map_company(cfg, isin: str, company: str, hint: dict) -> dict:
         "needs_js": False,
         "notes": [],
     }
+    proposed = list(hint.get("proposed") or [])  # LLM proposals: checked like guesses (D-046)
     candidates = [hint["website"]] if hint.get("website") else []
-    candidates += [g for g in guesses(company) if g not in candidates]
+    candidates += [d for d in proposed if d not in candidates]
+    if not proposed:
+        candidates += [g for g in guesses(company) if g not in candidates]
     home = None
     for dom in candidates[:6]:
         site = Site(http, dom)
         got = site.fetch(f"https://www.{dom}/") or site.fetch(f"https://{dom}/")
-        guessed = dom != hint.get("website")
+        guessed = dom != hint.get("website") or bool(proposed)
         strong = not guessed and "does not contain" not in (hint.get("evidence") or "")
         if got and strong and not names_company(got[1], company):
             # cited often in its own filings and the domain carries its name: keep it
@@ -271,7 +274,11 @@ def map_company(cfg, isin: str, company: str, hint: dict) -> dict:
         ):
             home, m["website"] = (site, got), dom
             if guessed:
-                m["website_evidence"] = "name-based guess: company name in the page title"
+                m["website_evidence"] = (
+                    "proposed by the LLM; guess verified: company name in the page title"
+                    if dom in proposed
+                    else "name-based guess: company name in the page title"
+                )
             break
         if got and dom == hint.get("website"):
             m["notes"].append(f"{dom} (from filings) does not name the company on its home page")

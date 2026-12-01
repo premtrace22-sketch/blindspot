@@ -3,13 +3,14 @@ isin: FR0013379484
 checked_at: '2026-12-01T12:53:57+00:00'
 website: solutions30.com
 website_evidence: cited 32x in 24 filings
-ir_page: null
+ir_page: https://solutions30.com/the-shares/
 pages:
   press_releases: https://solutions30.com/news/
   reports: https://solutions30.com/regulated-information/
   presentations: https://solutions30.com/financial-results-and-other-presentations/
   calendar: https://solutions30.com/financial-calendar/
   governance: https://solutions30.com/general-meeting/
+  webcasts: https://solutions30.com/webinar/
 rss:
 - https://solutions30.com/comments/feed/
 - https://solutions30.com/feed/
@@ -42,3 +43,8 @@ notes:
   For more'
 requests: 11
 manual: {}
+llm_filled:
+  categories:
+  - ir_page
+  - webcasts
+  prompt: ir_pages.v1

@@ -9,6 +9,7 @@ pages:
   calendar: https://www.74software.com/investor-relations/calendar
   governance: https://www.74software.com/publications/shareholder-area/option-electronic-convening-notice-axway-software-general-meetings-shareholders
   email_alerts: https://www.74software.com/publications/shareholder-area/subscribe-to-the-mailing-list
+  press_releases: https://www.74software.com/publications/all-the-publications
 rss: []
 webcast_links: []
 platforms: []
@@ -17,3 +18,7 @@ needs_js: false
 notes: []
 requests: 5
 manual: {}
+llm_filled:
+  categories:
+  - press_releases
+  prompt: ir_pages.v1

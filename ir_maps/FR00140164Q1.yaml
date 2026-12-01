@@ -4,7 +4,8 @@ checked_at: '2026-12-01T12:53:01+00:00'
 website: rising-stone.com
 website_evidence: cited 4x in 10 filings
 ir_page: null
-pages: {}
+pages:
+  press_releases: https://rising-stone.com/presse/
 rss: []
 webcast_links: []
 platforms:
@@ -24,3 +25,7 @@ notes:
   For mor'
 requests: 7
 manual: {}
+llm_filled:
+  categories:
+  - press_releases
+  prompt: ir_pages.v1

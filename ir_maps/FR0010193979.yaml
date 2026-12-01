@@ -9,6 +9,7 @@ pages:
   presentations: https://www.cboterritoria.com/fr/presentation-du-groupe
   analyst_coverage: https://www.cboterritoria.com/fr/notes-danalystes
   governance: https://www.cboterritoria.com/fr/gouvernance
+  reports: https://www.cboterritoria.com/fr/documents-financiers
 rss: []
 webcast_links:
 - http://www.youtube.com/channel/UCLQnt0D0_V3ZJaSPnyw1udg
@@ -31,3 +32,7 @@ notes:
   get local '
 requests: 5
 manual: {}
+llm_filled:
+  categories:
+  - reports
+  prompt: ir_pages.v1

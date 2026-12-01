@@ -7,6 +7,7 @@ ir_page: https://www.guillemot.com/
 pages:
   reports: https://www.guillemot.com/2026/09/24/rapport-financier-semestriel-au-30-juin-2026/
   webcasts: https://www.hercules.com/
+  press_releases: https://www.guillemot.com/category/annee-en-cours/
 rss: []
 webcast_links: []
 platforms: []
@@ -15,3 +16,7 @@ needs_js: false
 notes: []
 requests: 3
 manual: {}
+llm_filled:
+  categories:
+  - press_releases
+  prompt: ir_pages.v1
